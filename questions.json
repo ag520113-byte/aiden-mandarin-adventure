@@ -119,9 +119,10 @@
      "ep": 1,
      "level_up": false,
      "type": "sound_detective",
-     "badge": "Quiz · Question 1/4",
-     "prompt_en": "Question one. In Mandarin, which letter sounds like Aussie car?",
-     "prompt_zh": "",
+     "mouth_shape": "a",
+     "badge": "Vowel 1/6 · a",
+     "prompt_en": "Which Mandarin vowel opens your mouth wide, like Aussie car?",
+     "prompt_zh": "邊個普通話韻母要張大個口，似澳洲英文 car？",
      "prompt_audio": "e1_q1a.mp3",
      "stimulus": {
       "kind": "picture",
@@ -151,8 +152,8 @@
       }
      ],
      "answer_index": 0,
-     "explanation_en": "It's a! Mouth wide open, like car.",
-     "explanation_short": "",
+     "explanation_en": "It's a! Open your mouth wide with your tongue low, like at the dentist.",
+     "explanation_short": "a · Mouth WIDE open, tongue low · 嘴巴張大",
      "explanation_audio": "e1_q1b.mp3",
      "pause_s": 226.05,
      "answer_start_s": 230.75,
@@ -164,16 +165,61 @@
      "ep": 1,
      "level_up": false,
      "type": "sound_detective",
-     "badge": "Quiz · Question 2/4",
-     "prompt_en": "Question two. Listen! Which vowel did you hear? Remember Aussie her!",
-     "prompt_zh": "",
-     "prompt_audio": "e1_q2a.mp3",
+     "mouth_shape": "o",
+     "badge": "Vowel 2/6 · o",
+     "prompt_en": "Listen! Your lips make a round ring like Aussie more. Which vowel is this?",
+     "prompt_zh": "聽吓！嘴唇圓到似個圈，似 more，係邊個韻母？",
+     "prompt_audio": "e1_v5_q2a.mp3",
      "stimulus": {
       "kind": "listen",
-      "audio": "e1_q2z.mp3",
-      "pinyin": "é",
-      "hanzi": "鵝",
-      "english": "goose"
+      "audio": "e1_v5_q2z.mp3",
+      "pinyin": "ō",
+      "hanzi": "",
+      "english": "vowel o"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": "a",
+       "reveal_label": ""
+      },
+      {
+       "id": "o",
+       "label": "o",
+       "reveal_label": ""
+      },
+      {
+       "id": "i",
+       "label": "i",
+       "reveal_label": ""
+      },
+      {
+       "id": "u",
+       "label": "u",
+       "reveal_label": ""
+      }
+     ],
+     "answer_index": 1,
+     "explanation_en": "It's o! Round your lips like a ring, like Aussie more or door.",
+     "explanation_short": "o · Lips round like a ring · 嘴唇圓圓",
+     "explanation_audio": "e1_v5_q2b.mp3"
+    },
+    {
+     "id": "ep1_q3",
+     "ep": 1,
+     "level_up": false,
+     "type": "sound_detective",
+     "mouth_shape": "e",
+     "badge": "Vowel 3/6 · e",
+     "prompt_en": "Listen! Relax your mouth and smile gently with your lips open. Which vowel did you hear?",
+     "prompt_zh": "聽吓！嘴唇放鬆微微一笑、輕輕張開，係邊個韻母？",
+     "prompt_audio": "e1_v5_q3a.mp3",
+     "stimulus": {
+      "kind": "listen",
+      "audio": "e1_v5_q3z.mp3",
+      "pinyin": "ē",
+      "hanzi": "",
+      "english": "vowel e"
      },
      "options": [
       {
@@ -192,32 +238,29 @@
        "reveal_label": ""
       },
       {
-       "id": "u",
-       "label": "u",
+       "id": "i",
+       "label": "i",
        "reveal_label": ""
       }
      ],
      "answer_index": 2,
-     "explanation_en": "It's e! Like her, with no R.",
-     "explanation_short": "",
-     "explanation_audio": "e1_q2b.mp3",
-     "pause_s": 244.12,
-     "answer_start_s": 250.8,
-     "resume_s": 255.35,
-     "timing_source": "script.py timeline.build()"
+     "explanation_en": "It's e! Relax your mouth, smile gently with lips open, and lift the back of your tongue.",
+     "explanation_short": "e · Relaxed gentle smile, lips open · 嘴唇放鬆微笑",
+     "explanation_audio": "e1_v5_q3b.mp3"
     },
     {
-     "id": "ep1_q3",
+     "id": "ep1_q4",
      "ep": 1,
      "level_up": false,
      "type": "sound_detective",
-     "badge": "Quiz · Question 3/4",
-     "prompt_en": "Question three. Which vowel sounds like see, NOT sit?",
-     "prompt_zh": "",
+     "mouth_shape": "i",
+     "badge": "Vowel 4/6 · i",
+     "prompt_en": "Which vowel makes a big wide smile like bee, NOT sit?",
+     "prompt_zh": "邊個韻母要笑到大大，似英文 bee？",
      "prompt_audio": "e1_q3a.mp3",
      "stimulus": {
       "kind": "picture",
-      "emoji": "❓",
+      "emoji": "🐝",
       "name": "bee"
      },
      "options": [
@@ -243,29 +286,70 @@
       }
      ],
      "answer_index": 2,
-     "explanation_en": "It's i! Big cheesy smile!",
-     "explanation_short": "",
-     "explanation_audio": "e1_q3b.mp3",
-     "pause_s": 260.08,
-     "answer_start_s": 264.78,
-     "resume_s": 269.47,
-     "timing_source": "script.py timeline.build()"
+     "explanation_en": "It's i! Big wide cheesy smile with your teeth close together, like bee!",
+     "explanation_short": "i · Big wide smile, teeth close · 笑到大大",
+     "explanation_audio": "e1_q3b.mp3"
     },
     {
-     "id": "ep1_q4",
+     "id": "ep1_q5",
      "ep": 1,
      "level_up": false,
      "type": "sound_detective",
-     "badge": "Quiz · Question 4/4",
-     "prompt_en": "Last one! Listen. Say see with moon lips. Which special vowel is this?",
-     "prompt_zh": "",
-     "prompt_audio": "e1_q4a.mp3",
+     "mouth_shape": "u",
+     "badge": "Vowel 5/6 · u",
+     "prompt_en": "Listen! Push your lips forward into a tiny round oo. Which vowel is this?",
+     "prompt_zh": "聽吓！嘴唇向前突出圓成細圈，係邊個韻母？",
+     "prompt_audio": "e1_v5_q5a.mp3",
      "stimulus": {
       "kind": "listen",
-      "audio": "e1_q4z.mp3",
-      "pinyin": "yú",
-      "hanzi": "魚",
-      "english": "fish"
+      "audio": "e1_v5_q5z.mp3",
+      "pinyin": "ū",
+      "hanzi": "",
+      "english": "vowel u"
+     },
+     "options": [
+      {
+       "id": "o",
+       "label": "o",
+       "reveal_label": ""
+      },
+      {
+       "id": "e",
+       "label": "e",
+       "reveal_label": ""
+      },
+      {
+       "id": "i",
+       "label": "i",
+       "reveal_label": ""
+      },
+      {
+       "id": "u",
+       "label": "u",
+       "reveal_label": ""
+      }
+     ],
+     "answer_index": 3,
+     "explanation_en": "It's u! Push your lips forward into a tiny round oo, like kangaroo!",
+     "explanation_short": "u · Lips pushed forward, tiny round oo · 嘴唇前突",
+     "explanation_audio": "e1_v5_q5b.mp3"
+    },
+    {
+     "id": "ep1_q6",
+     "ep": 1,
+     "level_up": false,
+     "type": "sound_detective",
+     "mouth_shape": "iu",
+     "badge": "Vowel 6/6 · ü",
+     "prompt_en": "Listen! Say ee, keep your tongue still, and round your lips into a tiny O. Which special vowel is this?",
+     "prompt_zh": "聽吓！先講 ee、舌頭唔郁、嘴唇圓成細圈，係邊個特別韻母？",
+     "prompt_audio": "e1_v5_q6a.mp3",
+     "stimulus": {
+      "kind": "listen",
+      "audio": "e1_v5_q6z.mp3",
+      "pinyin": "ǖ",
+      "hanzi": "",
+      "english": "vowel ü"
      },
      "options": [
       {
@@ -290,13 +374,232 @@
       }
      ],
      "answer_index": 2,
-     "explanation_en": "It's ü! See plus moon lips, like a fish!",
-     "explanation_short": "",
-     "explanation_audio": "e1_q4b.mp3",
-     "pause_s": 277.94,
-     "answer_start_s": 284.54,
-     "resume_s": 291.59,
-     "timing_source": "script.py timeline.build()"
+     "explanation_en": "It's ü! Say ee, keep your tongue still, and round your lips into a tiny O!",
+     "explanation_short": "ü · Say 'ee', keep tongue still, round lips · 先讀 ee 再嘟圓",
+     "explanation_audio": "e1_v5_q6b.mp3"
+    },
+    {
+     "id": "ep1_q7",
+     "ep": 1,
+     "level_up": true,
+     "type": "door_ab",
+     "mouth_shape": "feel",
+     "badge": "Level Up · Smile vs Round",
+     "prompt_en": "Level up! Listen to A and B. Which one uses a big wide smile?",
+     "prompt_zh": "升級！聽吓 A 同 B，邊個要笑到大大？",
+     "prompt_audio": "e1_v5_q7a.mp3",
+     "stimulus": {
+      "kind": "listen",
+      "audio": "e1_v5_q7z.mp3",
+      "pinyin": "ī  ·  ū",
+      "hanzi": "",
+      "english": "A or B?"
+     },
+     "options": [
+      {
+       "id": "A",
+       "label": "Door A",
+       "reveal_label": "ī (wide smile)"
+      },
+      {
+       "id": "B",
+       "label": "Door B",
+       "reveal_label": "ū (round lips)"
+      }
+     ],
+     "answer_index": 0,
+     "explanation_en": "Door A! ī uses a big wide smile, while ū pushes your lips forward.",
+     "explanation_short": "A = ī (wide smile) · B = ū (round lips)",
+     "explanation_audio": "e1_v5_q7b.mp3"
+    },
+    {
+     "id": "ep1_q8",
+     "ep": 1,
+     "level_up": true,
+     "type": "door_ab",
+     "mouth_shape": "iu",
+     "badge": "Level Up · u vs ü",
+     "prompt_en": "Level up! Both have tiny round lips. Which one is the special vowel ü: A or B?",
+     "prompt_zh": "升級！兩個都係圓嘴，邊個係特別韻母 ü：A 定 B？",
+     "prompt_audio": "e1_v5_q8a.mp3",
+     "stimulus": {
+      "kind": "listen",
+      "audio": "e1_v5_q8z.mp3",
+      "pinyin": "ū  ·  ǖ",
+      "hanzi": "",
+      "english": "A or B?"
+     },
+     "options": [
+      {
+       "id": "A",
+       "label": "Door A",
+       "reveal_label": "ū (back tongue)"
+      },
+      {
+       "id": "B",
+       "label": "Door B",
+       "reveal_label": "ǖ (ee + round lips)"
+      }
+     ],
+     "answer_index": 1,
+     "explanation_en": "Door B! For ü, start with ee and round your lips without moving your tongue.",
+     "explanation_short": "B = ü (ee + tiny round lips)",
+     "explanation_audio": "e1_v5_q8b.mp3"
+    },
+    {
+     "id": "ep1_q9",
+     "ep": 1,
+     "level_up": true,
+     "type": "sound_detective",
+     "mouth_shape": "feel",
+     "badge": "Mouth Detective · 1/2",
+     "prompt_en": "Feel your lips! Which vowel needs a big wide smile with your teeth close together?",
+     "prompt_zh": "摸吓嘴唇！邊個韻母要笑到大大、牙齒埋近？",
+     "prompt_audio": "e1_v5_q9a.mp3",
+     "stimulus": {
+      "kind": "none"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": "a",
+       "reveal_label": ""
+      },
+      {
+       "id": "o",
+       "label": "o",
+       "reveal_label": ""
+      },
+      {
+       "id": "i",
+       "label": "i",
+       "reveal_label": ""
+      },
+      {
+       "id": "u",
+       "label": "u",
+       "reveal_label": ""
+      }
+     ],
+     "answer_index": 2,
+     "explanation_en": "It's i! Stretch your lips into a big cheesy smile: ee!",
+     "explanation_short": "i · Big wide smile · 笑到大大",
+     "explanation_audio": "e1_v5_q9b.mp3"
+    },
+    {
+     "id": "ep1_q10",
+     "ep": 1,
+     "level_up": true,
+     "type": "sound_detective",
+     "mouth_shape": "feel",
+     "badge": "Mouth Detective · 2/2",
+     "prompt_en": "Feel your jaw! Which vowel opens your mouth the widest, like at the dentist?",
+     "prompt_zh": "感受吓下巴！邊個韻母張口張到最大，似睇牙醫？",
+     "prompt_audio": "e1_v5_q10a.mp3",
+     "stimulus": {
+      "kind": "none"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": "a",
+       "reveal_label": ""
+      },
+      {
+       "id": "e",
+       "label": "e",
+       "reveal_label": ""
+      },
+      {
+       "id": "i",
+       "label": "i",
+       "reveal_label": ""
+      },
+      {
+       "id": "ü",
+       "label": "ü",
+       "reveal_label": ""
+      }
+     ],
+     "answer_index": 0,
+     "explanation_en": "It's a! Drop your jaw and open wide: ahh!",
+     "explanation_short": "a · Mouth WIDE open · 嘴巴張大",
+     "explanation_audio": "e1_v5_q10b.mp3"
+    },
+    {
+     "id": "ep1_q11",
+     "ep": 1,
+     "level_up": true,
+     "type": "door_ab",
+     "mouth_shape": "e",
+     "badge": "Level Up · o vs e",
+     "prompt_en": "Level up! Which one has relaxed smiling lips for e, NOT round lips for o: A or B?",
+     "prompt_zh": "升級！邊個係嘴唇放鬆微笑嘅 e，唔係圓嘴 o：A 定 B？",
+     "prompt_audio": "e1_v5_q11a.mp3",
+     "stimulus": {
+      "kind": "listen",
+      "audio": "e1_v5_q11z.mp3",
+      "pinyin": "ō  ·  ē",
+      "hanzi": "",
+      "english": "A or B?"
+     },
+     "options": [
+      {
+       "id": "A",
+       "label": "Door A",
+       "reveal_label": "ō (round ring)"
+      },
+      {
+       "id": "B",
+       "label": "Door B",
+       "reveal_label": "ē (relaxed smile)"
+      }
+     ],
+     "answer_index": 1,
+     "explanation_en": "Door B! For e, relax your mouth and smile gently with your lips open.",
+     "explanation_short": "B = e (relaxed gentle smile)",
+     "explanation_audio": "e1_v5_q11b.mp3"
+    },
+    {
+     "id": "ep1_q12",
+     "ep": 1,
+     "level_up": true,
+     "type": "pinyin_tiles",
+     "mouth_shape": "iu",
+     "badge": "Final Boss · All 6 Vowels",
+     "prompt_en": "Pattern time! a, o, e, i, u... what is the 6th simple vowel?",
+     "prompt_zh": "搵規律！a、o、e、i、u⋯⋯第 6 個單韻母係邊個？",
+     "prompt_audio": "e1_v5_q12a.mp3",
+     "stimulus": {
+      "kind": "text",
+      "text": "a  o  e  i  u  ?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "label": "a",
+       "reveal_label": ""
+      },
+      {
+       "id": "o",
+       "label": "o",
+       "reveal_label": ""
+      },
+      {
+       "id": "u",
+       "label": "u",
+       "reveal_label": ""
+      },
+      {
+       "id": "ü",
+       "label": "ü",
+       "reveal_label": ""
+      }
+     ],
+     "answer_index": 3,
+     "explanation_en": "ü! You just unlocked all six Mandarin simple vowels: a, o, e, i, u, ü!",
+     "explanation_short": "a · o · e · i · u · ü — all 6 unlocked!",
+     "explanation_audio": "e1_v5_q12b.mp3"
     }
    ],
    "vocab": [
@@ -589,13 +892,13 @@
      "level_up": false,
      "type": "sound_detective",
      "badge": "Episode 1 Memory Check · 1/2",
-     "prompt_en": "Which vowel is like Aussie \"car\"?",
-     "prompt_zh": "邊個韻母似澳洲英文 car？",
+     "prompt_en": "Memory Check! Which vowel makes round lips like Aussie \"door\"?",
+     "prompt_zh": "溫習！邊個韻母嘴唇圓圓，似英文 door？",
      "prompt_audio": "e2_R1a.mp3",
      "stimulus": {
       "kind": "picture",
-      "emoji": "🚗",
-      "name": "car"
+      "emoji": "🚪",
+      "name": "door"
      },
      "options": [
       {
@@ -604,8 +907,8 @@
        "reveal_label": ""
       },
       {
-       "id": "e",
-       "label": "e",
+       "id": "o",
+       "label": "o",
        "reveal_label": ""
       },
       {
@@ -619,61 +922,53 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 0,
-     "explanation_en": "It's a, because your mouth opens wide, like car!",
-     "explanation_short": "Mouth WIDE open, like \"car\" · 嘴巴張大",
+     "answer_index": 1,
+     "explanation_en": "It's o! Round your lips like a ring, like door!",
+     "explanation_short": "o · Lips round like a ring · 嘴唇圓圓",
      "explanation_audio": "e2_R1x.mp3",
      "pause_s": 41.61,
      "answer_start_s": 51.04,
      "resume_s": 55.55,
-     "timing_source": "script.py timeline.build()"
+     "timing_source": "script.py timeline.build()",
+     "mouth_shape": "o"
     },
     {
      "id": "ep2_R2",
      "ep": 2,
      "level_up": false,
-     "type": "sound_detective",
+     "type": "door_ab",
      "badge": "Episode 1 Memory Check · 2/2",
-     "prompt_en": "Listen! Which vowel is this?",
-     "prompt_zh": "聽吓！係邊個韻母？",
+     "prompt_en": "Memory Check! Listen to A and B. Which one opens your mouth WIDE like at the dentist?",
+     "prompt_zh": "溫習！聽吓 A 同 B，邊個要張大個口似睇牙醫？",
      "prompt_audio": "e2_R2a.mp3",
      "stimulus": {
       "kind": "listen",
       "audio": "e2_R2z.mp3",
-      "pinyin": "yú",
-      "hanzi": "魚",
-      "english": "fish"
+      "pinyin": "ā  ·  ō",
+      "hanzi": "",
+      "english": "A or B?"
      },
      "options": [
       {
-       "id": "u",
-       "label": "u",
-       "reveal_label": ""
+       "id": "A",
+       "label": "Door A",
+       "reveal_label": "ā (mouth wide open)"
       },
       {
-       "id": "i",
-       "label": "i",
-       "reveal_label": ""
-      },
-      {
-       "id": "ü",
-       "label": "ü",
-       "reveal_label": ""
-      },
-      {
-       "id": "e",
-       "label": "e",
-       "reveal_label": ""
+       "id": "B",
+       "label": "Door B",
+       "reveal_label": "ō (round lips)"
       }
      ],
-     "answer_index": 2,
-     "explanation_en": "It's ü, because it's see with moon lips, like a fish!",
-     "explanation_short": "see + moon lips = ü · 小魚嘴",
+     "answer_index": 0,
+     "explanation_en": "Door A! ā opens your mouth wide, while ō makes round lips like a ring!",
+     "explanation_short": "A = ā (wide open) · B = ō (round ring)",
      "explanation_audio": "e2_R2x.mp3",
      "pause_s": 60.11,
      "answer_start_s": 72.3,
      "resume_s": 76.71,
-     "timing_source": "script.py timeline.build()"
+     "timing_source": "script.py timeline.build()",
+     "mouth_shape": "feel"
     },
     {
      "id": "ep2_q1",
@@ -688,7 +983,7 @@
       "kind": "listen",
       "audio": "e2_q1z.mp3",
       "pinyin": "ǎ",
-      "hanzi": "a 三聲",
+      "hanzi": "",
       "english": "tone 3"
      },
      "options": [
@@ -738,25 +1033,25 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e2_q1lz.mp3",
-      "pinyin": "yí  ·  yǐ",
-      "hanzi": "姨　椅",
+      "pinyin": "í  ·  ǐ",
+      "hanzi": "",
       "english": "A or B?"
      },
      "options": [
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "yí"
+       "reveal_label": "í (Tone 2 · rises)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "yǐ"
+       "reveal_label": "ǐ (Tone 3 · dips)"
       }
      ],
      "answer_index": 0,
-     "explanation_en": "A! yí goes up. yǐ dips down.",
-     "explanation_short": "A! yí goes up. yǐ dips down.",
+     "explanation_en": "Door A! Tone 2 rises up like a question, while Tone 3 dips down low.",
+     "explanation_short": "A = í (rises) · B = ǐ (dips)",
      "explanation_audio": "e2_q1la.mp3",
      "pause_s": 226.07,
      "answer_start_s": 230.52,
@@ -775,9 +1070,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e2_q2z.mp3",
-      "pinyin": "yú",
-      "hanzi": "魚",
-      "english": "fish"
+      "pinyin": "ǘ",
+      "hanzi": "",
+      "english": "tone 2"
      },
      "options": [
       {
@@ -806,8 +1101,8 @@
       }
      ],
      "answer_index": 1,
-     "explanation_en": "It goes up, like what? So it's tone two: yú, fish!",
-     "explanation_short": "Goes UP like a question = Tone 2 · 向上升",
+     "explanation_en": "It climbs up like a question! Tone 2: ǘ!",
+     "explanation_short": "Tone 2 · climbs up · 第二聲上升",
      "explanation_audio": "e2_q2x.mp3",
      "pause_s": 240.13,
      "answer_start_s": 250.97,
@@ -820,11 +1115,15 @@
      "level_up": true,
      "type": "sound_detective",
      "badge": "Detective Case 2/6 · LEVEL UP",
-     "prompt_en": "Level up! Which vowel was it? Check your lips!",
-     "prompt_zh": "升級！係邊個韻母？摸吓嘴唇！",
+     "prompt_en": "Level up! Which vowel was that? Check your lips!",
+     "prompt_zh": "升級！啱啱係邊個韻母？摸吓嘴唇！",
      "prompt_audio": "e2_q2L.mp3",
      "stimulus": {
-      "kind": "none"
+      "kind": "listen",
+      "audio": "e2_q2z.mp3",
+      "pinyin": "ǘ",
+      "hanzi": "",
+      "english": "vowel ü"
      },
      "options": [
       {
@@ -849,13 +1148,14 @@
       }
      ],
      "answer_index": 2,
-     "explanation_en": "ü! See with moon lips, fish lips!",
-     "explanation_short": "ü! See with moon lips, fish lips!",
+     "explanation_en": "It's ü! Say ee, keep your tongue still, and round your lips into a tiny O!",
+     "explanation_short": "ü · Say 'ee', keep tongue still, round lips · 先讀 ee 再嘟圓",
      "explanation_audio": "e2_q2la.mp3",
      "pause_s": 261.13,
      "answer_start_s": 264.33,
      "resume_s": 268.72,
-     "timing_source": "script.py timeline.build()"
+     "timing_source": "script.py timeline.build()",
+     "mouth_shape": "feel"
     },
     {
      "id": "ep2_q3",
@@ -869,9 +1169,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e2_q3z.mp3",
-      "pinyin": "wǔ",
-      "hanzi": "五",
-      "english": "five"
+      "pinyin": "ǔ",
+      "hanzi": "",
+      "english": "tone 3"
      },
      "options": [
       {
@@ -900,8 +1200,8 @@
       }
      ],
      "answer_index": 2,
-     "explanation_en": "Yes, it dips! Tone three: wǔ, five!",
-     "explanation_short": "Dips low = Tone 3 · 沉落去",
+     "explanation_en": "Yes, it dips down low and bounces back up! Tone 3: ǔ!",
+     "explanation_short": "Tone 3 · dips low · 第三聲落再上",
      "explanation_audio": "e2_q3x.mp3",
      "pause_s": 273.79,
      "answer_start_s": 284.94,
@@ -914,31 +1214,31 @@
      "level_up": true,
      "type": "door_ab",
      "badge": "Detective Case 3/6 · LEVEL UP",
-     "prompt_en": "Level up! Which one means five: A or B?",
-     "prompt_zh": "升級！邊個係「五」：A 定 B？",
+     "prompt_en": "Level up! Which one dips down low like a valley: A or B?",
+     "prompt_zh": "升級！邊個係落到谷底再上嘅第三聲：A 定 B？",
      "prompt_audio": "e2_q3L.mp3",
      "stimulus": {
       "kind": "listen",
       "audio": "e2_q3lz.mp3",
-      "pinyin": "wú  ·  wǔ",
-      "hanzi": "無　五",
+      "pinyin": "ú  ·  ǔ",
+      "hanzi": "",
       "english": "A or B?"
      },
      "options": [
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "wú"
+       "reveal_label": "ú (Tone 2 · rises)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "wǔ"
+       "reveal_label": "ǔ (Tone 3 · dips)"
       }
      ],
      "answer_index": 1,
-     "explanation_en": "B! wǔ dips, and means five. wú goes up.",
-     "explanation_short": "B! wǔ dips, and means five. wú goes up.",
+     "explanation_en": "Door B! Tone 3 dips down low like a valley, while Tone 2 rises up.",
+     "explanation_short": "A = ú (rises) · B = ǔ (dips)",
      "explanation_audio": "e2_q3la.mp3",
      "pause_s": 293.96,
      "answer_start_s": 298.42,
@@ -999,31 +1299,31 @@
      "level_up": true,
      "type": "door_ab",
      "badge": "Detective Case 4/6 · LEVEL UP",
-     "prompt_en": "Level up! Which one is goose: A or B?",
-     "prompt_zh": "升級！邊個係「鵝」：A 定 B？",
+     "prompt_en": "Level up! Listen to A and B. Which one climbs UP like a question?",
+     "prompt_zh": "升級！聽吓 A 同 B，邊個係向上升嘅第二聲？",
      "prompt_audio": "e2_q4L.mp3",
      "stimulus": {
       "kind": "listen",
       "audio": "e2_q4lz.mp3",
       "pinyin": "é  ·  è",
-      "hanzi": "鵝　餓",
+      "hanzi": "",
       "english": "A or B?"
      },
      "options": [
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "é"
+       "reveal_label": "é (Tone 2 · rises)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "è"
+       "reveal_label": "è (Tone 4 · drops)"
       }
      ],
      "answer_index": 0,
-     "explanation_en": "A! é goes up: goose. è chops down: hungry.",
-     "explanation_short": "A! é goes up: goose. è chops down: hungry.",
+     "explanation_en": "Door A! Tone 2 rises up like a question, while Tone 4 drops sharply down.",
+     "explanation_short": "A = é (Tone 2) · B = è (Tone 4)",
      "explanation_audio": "e2_q4la.mp3",
      "pause_s": 335.59,
      "answer_start_s": 340.07,
@@ -1042,9 +1342,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e2_q5z.mp3",
-      "pinyin": "yī",
-      "hanzi": "衣",
-      "english": "clothes"
+      "pinyin": "ī",
+      "hanzi": "",
+      "english": "tone 1"
      },
      "options": [
       {
@@ -1073,8 +1373,8 @@
       }
      ],
      "answer_index": 0,
-     "explanation_en": "It stays flat and high, like a robot. Tone one: yī!",
-     "explanation_short": "Flat and high = Tone 1 · 高平",
+     "explanation_en": "It stays flat and high, like a robot! Tone 1: ī!",
+     "explanation_short": "Tone 1 · flat & high · 第一聲高平",
      "explanation_audio": "e2_q5x.mp3",
      "pause_s": 351.1,
      "answer_start_s": 362.19,
@@ -1093,25 +1393,25 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e2_q5lz.mp3",
-      "pinyin": "yī  ·  yí",
-      "hanzi": "衣　姨",
+      "pinyin": "ī  ·  í",
+      "hanzi": "",
       "english": "A or B?"
      },
      "options": [
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "yī"
+       "reveal_label": "ī (Tone 1 · flat)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "yí"
+       "reveal_label": "í (Tone 2 · rises)"
       }
      ],
      "answer_index": 1,
-     "explanation_en": "B! yí goes up, like a question.",
-     "explanation_short": "B! yí goes up, like a question.",
+     "explanation_en": "Door B! Tone 2 climbs up like a question, while Tone 1 stays flat and high.",
+     "explanation_short": "A = ī (flat) · B = í (rises)",
      "explanation_audio": "e2_q5la.mp3",
      "pause_s": 372.64,
      "answer_start_s": 377.05,
@@ -1130,40 +1430,41 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e2_q6z.mp3",
-      "pinyin": "yǔ",
-      "hanzi": "雨",
-      "english": "rain"
+      "pinyin": "ǚ",
+      "hanzi": "",
+      "english": "vowel ü tone 3"
      },
      "options": [
       {
-       "id": "yū",
-       "label": "yū",
+       "id": "ǖ",
+       "label": "ǖ",
        "reveal_label": ""
       },
       {
-       "id": "yú",
-       "label": "yú",
+       "id": "ǘ",
+       "label": "ǘ",
        "reveal_label": ""
       },
       {
-       "id": "yǔ",
-       "label": "yǔ",
+       "id": "ǚ",
+       "label": "ǚ",
        "reveal_label": ""
       },
       {
-       "id": "yù",
-       "label": "yù",
+       "id": "ǜ",
+       "label": "ǜ",
        "reveal_label": ""
       }
      ],
      "answer_index": 2,
-     "explanation_en": "Fish lips, and it dips. So it's yǔ, rain!",
-     "explanation_short": "Fish lips + dip = yǔ · 雨",
+     "explanation_en": "Say ee with tiny round lips, and dip low: Tone 3, ǚ!",
+     "explanation_short": "ü + Tone 3 dip = ǚ",
      "explanation_audio": "e2_q6x.mp3",
      "pause_s": 386.95,
      "answer_start_s": 396.47,
      "resume_s": 400.91,
-     "timing_source": "script.py timeline.build()"
+     "timing_source": "script.py timeline.build()",
+     "mouth_shape": "iu"
     },
     {
      "id": "ep2_q6L",
@@ -1171,27 +1472,38 @@
      "level_up": true,
      "type": "pinyin_tiles",
      "badge": "Detective Case 6/6 · LEVEL UP",
-     "prompt_en": "Level up! Does yǔ mean rain or fish?",
-     "prompt_zh": "升級！yǔ 係雨定魚？",
+     "prompt_en": "Level up! Pattern time: ā, á, ǎ... which tone mark comes next?",
+     "prompt_zh": "升級！搵規律：ā、á、ǎ⋯⋯下一個係邊個聲調？",
      "prompt_audio": "e2_q6L.mp3",
      "stimulus": {
-      "kind": "none"
+      "kind": "text",
+      "text": "ā   á   ǎ   ?"
      },
      "options": [
       {
-       "id": "rain 雨",
-       "label": "rain 雨",
+       "id": "ā",
+       "label": "ā",
        "reveal_label": ""
       },
       {
-       "id": "fish 魚",
-       "label": "fish 魚",
+       "id": "á",
+       "label": "á",
+       "reveal_label": ""
+      },
+      {
+       "id": "ǎ",
+       "label": "ǎ",
+       "reveal_label": ""
+      },
+      {
+       "id": "à",
+       "label": "à",
        "reveal_label": ""
       }
      ],
-     "answer_index": 0,
-     "explanation_en": "Rain! Fish is yú, it goes up.",
-     "explanation_short": "Rain! Fish is yú, it goes up.",
+     "answer_index": 3,
+     "explanation_en": "à! Tone 4 drops sharply down, finishing all four tones: 1, 2, 3, 4!",
+     "explanation_short": "ā (1) · á (2) · ǎ (3) · à (4)",
      "explanation_audio": "e2_q6la.mp3",
      "pause_s": 404.46,
      "answer_start_s": 407.66,
@@ -1407,9 +1719,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e3_R1z.mp3",
-      "pinyin": "yǐ",
-      "hanzi": "椅",
-      "english": "chair"
+      "pinyin": "ǒ",
+      "hanzi": "o 三聲",
+      "english": "tone 3"
      },
      "options": [
       {
@@ -1438,8 +1750,8 @@
       }
      ],
      "answer_index": 2,
-     "explanation_en": "It dips down, then up. Tone three. It means chair!",
-     "explanation_short": "Dips low, then up = Tone 3 · 沉落再上",
+     "explanation_en": "It dips down low and bounces up! Tone 3: ǒ!",
+     "explanation_short": "Tone 3 · dips low · 第三聲",
      "explanation_audio": "e3_R1x.mp3",
      "pause_s": 18.45,
      "answer_start_s": 26.88,
@@ -1457,7 +1769,7 @@
      "prompt_audio": "e3_R2p.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "wú"
+      "text": "á"
      },
      "options": [
       {
@@ -1486,8 +1798,8 @@
       }
      ],
      "answer_index": 1,
-     "explanation_en": "The mark goes up, like a slide. Tone two!",
-     "explanation_short": "Mark goes UP = Tone 2 · 符號向上",
+     "explanation_en": "The mark climbs up from left to right! That's Tone 2: á!",
+     "explanation_short": "Tone 2 · climbs up · 第二聲",
      "explanation_audio": "e3_R2x.mp3",
      "pause_s": 40.59,
      "answer_start_s": 48.13,
@@ -1539,7 +1851,8 @@
      "pause_s": 215.67,
      "answer_start_s": 226.19,
      "resume_s": 231.69,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "puff"
     },
     {
      "id": "ep3_q1L",
@@ -1561,12 +1874,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "pà 怕"
+       "reveal_label": "pà (scared)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "bà 爸"
+       "reveal_label": "bà (dad)"
       }
      ],
      "answer_index": 1,
@@ -1737,12 +2050,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "mǎ 馬"
+       "reveal_label": "mǎ (horse)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "mā 媽"
+       "reveal_label": "mā (mum)"
       }
      ],
      "answer_index": 0,
@@ -1926,7 +2239,8 @@
      "pause_s": 378.08,
      "answer_start_s": 378.78,
      "resume_s": 383.87,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "iu"
     },
     {
      "id": "ep3_q6",
@@ -1995,19 +2309,19 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "fú 福"
+       "reveal_label": "fú (good luck)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "fà 髮"
+       "reveal_label": "fà (hair)"
       }
      ],
      "answer_index": 1,
      "explanation_en": "B! It chops down. That one means hair.",
      "explanation_short": "B! It chops down. That one means hair.",
      "explanation_audio": "e3_q6Lx.mp3",
-     "pause_s": 410.0,
+     "pause_s": 410,
      "answer_start_s": 414.33,
      "resume_s": 420.13,
      "timing_source": "subs.srt"
@@ -2431,13 +2745,15 @@
      "level_up": false,
      "type": "sound_detective",
      "badge": "ROUND 1/8",
-     "prompt_en": "Which vowel sounds like Aussie \"car\"?",
-     "prompt_zh": "邊個韻母似澳洲英文 car？",
+     "prompt_en": "Listen! Relax your mouth with a gentle smile. Which vowel is this?",
+     "prompt_zh": "聽吓！嘴唇放鬆微微一笑，係邊個韻母？",
      "prompt_audio": "e4_q1a.mp3",
      "stimulus": {
-      "kind": "picture",
-      "emoji": "🚗",
-      "name": "car"
+      "kind": "listen",
+      "audio": "e4_q1z.mp3",
+      "pinyin": "ē",
+      "hanzi": "婀",
+      "english": "vowel e"
      },
      "options": [
       {
@@ -2461,14 +2777,15 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 0,
-     "explanation_en": "It's a, because the mouth opens wide, just like car!",
-     "explanation_short": "Wide-open mouth, like \"car\" = a",
+     "answer_index": 2,
+     "explanation_en": "It's e! Relax your mouth and smile gently with your lips open.",
+     "explanation_short": "e · Relaxed gentle smile · 嘴唇放鬆微笑",
      "explanation_audio": "e4_q1x.mp3",
      "pause_s": 113.24,
      "answer_start_s": 119.28,
      "resume_s": 122.46,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "e"
     },
     {
      "id": "ep4_q1L",
@@ -2476,37 +2793,39 @@
      "level_up": true,
      "type": "pinyin_tiles",
      "badge": "ROUND 1/8 · LEVEL UP",
-     "prompt_en": "Level up! Which word has the car sound?",
-     "prompt_zh": "升級！邊個字有 car 嘅音？",
+     "prompt_en": "Level up! Which word means dad?",
+     "prompt_zh": "升級！邊個詞係「爸爸」？",
      "prompt_audio": "e4_q1L.mp3",
      "stimulus": {
-      "kind": "none"
+      "kind": "picture",
+      "emoji": "👨",
+      "name": "dad"
      },
      "options": [
       {
-       "id": "mō",
-       "label": "mō",
+       "id": "bō",
+       "label": "bō",
        "reveal_label": ""
       },
       {
-       "id": "mā",
-       "label": "mā",
+       "id": "bà",
+       "label": "bà",
        "reveal_label": ""
       },
       {
-       "id": "mī",
-       "label": "mī",
+       "id": "bī",
+       "label": "bī",
        "reveal_label": ""
       },
       {
-       "id": "mū",
-       "label": "mū",
+       "id": "bū",
+       "label": "bū",
        "reveal_label": ""
       }
      ],
      "answer_index": 1,
-     "explanation_en": "mā! It has a, the car sound.",
-     "explanation_short": "mā! It has a, the car sound.",
+     "explanation_en": "bà! Gentle b plus wide-open a, dropping down in Tone 4: bà means dad!",
+     "explanation_short": "bà · dad · 爸爸",
      "explanation_audio": "e4_q1la.mp3",
      "pause_s": 127.17,
      "answer_start_s": 127.87,
@@ -2519,15 +2838,15 @@
      "level_up": false,
      "type": "sound_detective",
      "badge": "ROUND 2/8",
-     "prompt_en": "Listen! Which vowel?",
-     "prompt_zh": "聽吓！邊個韻母？",
+     "prompt_en": "Listen! Your lips make a round ring. Which vowel is this?",
+     "prompt_zh": "聽吓！嘴唇圓成一個圈，係邊個韻母？",
      "prompt_audio": "e4_q2a.mp3",
      "stimulus": {
       "kind": "listen",
       "audio": "e4_q2z.mp3",
-      "pinyin": "yú",
-      "hanzi": "魚",
-      "english": "fish"
+      "pinyin": "ó",
+      "hanzi": "哦",
+      "english": "vowel o"
      },
      "options": [
       {
@@ -2541,8 +2860,8 @@
        "reveal_label": ""
       },
       {
-       "id": "ü",
-       "label": "ü",
+       "id": "o",
+       "label": "o",
        "reveal_label": ""
       },
       {
@@ -2552,13 +2871,14 @@
       }
      ],
      "answer_index": 2,
-     "explanation_en": "It's ü, because it's see with round lips: yú, fish!",
-     "explanation_short": "see + round lips = ü · 小魚嘴",
+     "explanation_en": "It's o! Lips round like a ring, like Aussie more!",
+     "explanation_short": "o · Lips round like a ring · 嘴唇圓圓",
      "explanation_audio": "e4_q2x.mp3",
      "pause_s": 132.32,
      "answer_start_s": 141.81,
      "resume_s": 145.48,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "o"
     },
     {
      "id": "ep4_q2L",
@@ -2571,10 +2891,10 @@
      "prompt_audio": "e4_q2L.mp3",
      "stimulus": {
       "kind": "listen",
-      "audio": "e4_q2lz.mp3",
-      "pinyin": "yú",
-      "hanzi": "魚",
-      "english": null
+      "audio": "e4_q2z.mp3",
+      "pinyin": "ó",
+      "hanzi": "哦",
+      "english": "tone 2"
      },
      "options": [
       {
@@ -2603,8 +2923,8 @@
       }
      ],
      "answer_index": 1,
-     "explanation_en": "Tone two! yú goes up, like a question.",
-     "explanation_short": "Tone two! yú goes up, like a question.",
+     "explanation_en": "Tone 2! It climbs up like a question: ó!",
+     "explanation_short": "Tone 2 · climbs up · 第二聲",
      "explanation_audio": "e4_q2la.mp3",
      "pause_s": 147.88,
      "answer_start_s": 151.42,
@@ -2623,9 +2943,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e4_q3z.mp3",
-      "pinyin": "pó",
-      "hanzi": "婆",
-      "english": "granny"
+      "pinyin": "bā",
+      "hanzi": "八",
+      "english": "eight"
      },
      "options": [
       {
@@ -2649,14 +2969,15 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "It flies! Big puff, so it's p: pó, granny.",
-     "explanation_short": "BIG puff = p · 大啖氣",
+     "answer_index": 0,
+     "explanation_en": "It's b! Only a tiny, gentle breath — no big puff of air: bā, eight!",
+     "explanation_short": "b · gentle breath · 輕輕少少氣",
      "explanation_audio": "e4_q3x.mp3",
      "pause_s": 157.02,
      "answer_start_s": 165.52,
      "resume_s": 168.86,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "gentle"
     },
     {
      "id": "ep4_q3L",
@@ -2712,7 +3033,7 @@
      "prompt_audio": "e4_q4a.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "wǔ"
+      "text": "ǔ"
      },
      "options": [
       {
@@ -2741,8 +3062,8 @@
       }
      ],
      "answer_index": 2,
-     "explanation_en": "It's tone three, because the mark dips like a V!",
-     "explanation_short": "Mark dips like a V = Tone 3",
+     "explanation_en": "The little V mark dips down and comes back up! That's Tone 3: ǔ!",
+     "explanation_short": "Tone 3 · dips low · 第三聲",
      "explanation_audio": "e4_q4x.mp3",
      "pause_s": 181.93,
      "answer_start_s": 188.03,
@@ -2755,31 +3076,31 @@
      "level_up": true,
      "type": "door_ab",
      "badge": "ROUND 4/8 · LEVEL UP",
-     "prompt_en": "Level up! Which one means five: A or B?",
-     "prompt_zh": "升級！邊個係「五」：A 定 B？",
+     "prompt_en": "Level up! Listen to A and B. Which one dips down low in Tone 3?",
+     "prompt_zh": "升級！聽吓 A 同 B，邊個係落到低嘅第三聲？",
      "prompt_audio": "e4_q4L.mp3",
      "stimulus": {
       "kind": "listen",
       "audio": "e4_q4lz.mp3",
-      "pinyin": "wú · wǔ",
-      "hanzi": "無　五",
-      "english": null
+      "pinyin": "bá  ·  bǎ",
+      "hanzi": "拔　把",
+      "english": "A or B?"
      },
      "options": [
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "wú 無"
+       "reveal_label": "bá (Tone 2 · rises)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "wǔ 五"
+       "reveal_label": "bǎ (Tone 3 · dips)"
       }
      ],
      "answer_index": 1,
-     "explanation_en": "B! wǔ dips down. That's five.",
-     "explanation_short": "B! wǔ dips down. That's five.",
+     "explanation_en": "Door B! bǎ dips down low in Tone 3, while bá climbs up in Tone 2.",
+     "explanation_short": "A = bá (Tone 2) · B = bǎ (Tone 3)",
      "explanation_audio": "e4_q4la.mp3",
      "pause_s": 195.61,
      "answer_start_s": 199.91,
@@ -2934,8 +3255,8 @@
      "level_up": true,
      "type": "pinyin_tiles",
      "badge": "ROUND 6/8 · LEVEL UP",
-     "prompt_en": "Level up! Which is NOT real this time?",
-     "prompt_zh": "升級！今次邊個唔係真嘅？",
+     "prompt_en": "Level up! Which one is NOT a real Mandarin syllable?",
+     "prompt_zh": "升級！今次邊個唔係真正嘅普通話音節？",
      "prompt_audio": "e4_q6L.mp3",
      "stimulus": {
       "kind": "none"
@@ -2952,8 +3273,8 @@
        "reveal_label": ""
       },
       {
-       "id": "fǐ",
-       "label": "fǐ",
+       "id": "mü",
+       "label": "mü",
        "reveal_label": ""
       },
       {
@@ -2963,8 +3284,8 @@
       }
      ],
      "answer_index": 2,
-     "explanation_en": "fǐ! f never teams up with i.",
-     "explanation_short": "fǐ! f never teams up with i.",
+     "explanation_en": "mü is NOT real! Remember, b, p, m, f can never join with ü!",
+     "explanation_short": "b, p, m, f never join ü!",
      "explanation_audio": "e4_q6la.mp3",
      "pause_s": 246.97,
      "answer_start_s": 247.68,
@@ -3028,37 +3349,41 @@
      "level_up": true,
      "type": "picture_pick",
      "badge": "ROUND 7/8 · LEVEL UP",
-     "prompt_en": "Level up! Which picture is bā?",
-     "prompt_zh": "升級！邊幅圖係 bā？",
+     "prompt_en": "Level up! Which picture is bǐ?",
+     "prompt_zh": "升級！邊幅圖係 bǐ？",
      "prompt_audio": "e4_q7L.mp3",
      "stimulus": {
       "kind": "none"
      },
      "options": [
       {
-       "id": "dad",
+       "id": "bà",
        "label": "bà",
-       "emoji": "👨"
+       "emoji": "👨",
+       "reveal_label": ""
       },
       {
-       "id": "bubbles",
-       "label": "b",
-       "emoji": "🫧"
+       "id": "bǐ",
+       "label": "bǐ",
+       "emoji": "✏️",
+       "reveal_label": ""
       },
       {
-       "id": "octopus",
-       "label": "bā",
-       "emoji": "🐙"
+       "id": "mǎ",
+       "label": "mǎ",
+       "emoji": "🐴",
+       "reveal_label": ""
       },
       {
-       "id": "popcorn",
-       "label": "p",
-       "emoji": "🍿"
+       "id": "fà",
+       "label": "fà",
+       "emoji": "💇",
+       "reveal_label": ""
       }
      ],
-     "answer_index": 2,
-     "explanation_en": "The octopus! bā is eight, like its eight legs.",
-     "explanation_short": "The octopus! bā is eight, like its eight legs.",
+     "answer_index": 1,
+     "explanation_en": "bǐ is a pencil or pen! Great blending!",
+     "explanation_short": "bǐ · pen/pencil · 筆",
      "explanation_audio": "e4_q7la.mp3",
      "pause_s": 267.77,
      "answer_start_s": 268.47,
@@ -3077,35 +3402,35 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e4_q8z.mp3",
-      "pinyin": "fú",
-      "hanzi": "福",
-      "english": "good luck"
+      "pinyin": "pà",
+      "hanzi": "怕",
+      "english": "scared"
      },
      "options": [
       {
-       "id": "pú",
-       "label": "pú",
+       "id": "bà",
+       "label": "bà",
        "reveal_label": ""
       },
       {
-       "id": "fù",
-       "label": "fù",
+       "id": "pá",
+       "label": "pá",
        "reveal_label": ""
       },
       {
-       "id": "fú",
-       "label": "fú",
+       "id": "pà",
+       "label": "pà",
        "reveal_label": ""
       },
       {
-       "id": "fǔ",
-       "label": "fǔ",
+       "id": "pǎ",
+       "label": "pǎ",
        "reveal_label": ""
       }
      ],
      "answer_index": 2,
-     "explanation_en": "It's fú, good luck! f, u, and tone two.",
-     "explanation_short": "f + u + Tone 2 = fú · 福",
+     "explanation_en": "pà! Big puff p, wide-open a, and sharp Tone 4 drop: pà means scared!",
+     "explanation_short": "p (big puff) + à (Tone 4) = pà",
      "explanation_audio": "e4_q8x.mp3",
      "pause_s": 276.61,
      "answer_start_s": 287.84,
@@ -3118,38 +3443,38 @@
      "level_up": true,
      "type": "pinyin_tiles",
      "badge": "FINAL 8/8 · LEVEL UP",
-     "prompt_en": "Level up! Pattern time. ā, á, ǎ... what comes next?",
-     "prompt_zh": "升級！規律題：ā、á、ǎ……下一個係乜？",
+     "prompt_en": "Level up! Pattern time: ō, ó, ǒ... what comes next?",
+     "prompt_zh": "升級！搵規律：ō、ó、ǒ⋯⋯下一個係咩？",
      "prompt_audio": "e4_q8L.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "ā  á  ǎ  ?"
+      "text": "ō   ó   ǒ   ?"
      },
      "options": [
       {
-       "id": "ā",
-       "label": "ā",
+       "id": "ō",
+       "label": "ō",
        "reveal_label": ""
       },
       {
-       "id": "á",
-       "label": "á",
+       "id": "ó",
+       "label": "ó",
        "reveal_label": ""
       },
       {
-       "id": "à",
-       "label": "à",
+       "id": "ò",
+       "label": "ò",
        "reveal_label": ""
       },
       {
-       "id": "a",
-       "label": "a",
+       "id": "o",
+       "label": "o",
        "reveal_label": ""
       }
      ],
      "answer_index": 2,
-     "explanation_en": "à! Tones one, two, three, so next is tone four.",
-     "explanation_short": "à! Tones one, two, three, so next is tone four.",
+     "explanation_en": "ò! Tone 4 drops sharply down, finishing the 4-tone pattern!",
+     "explanation_short": "ō · ó · ǒ · ò",
      "explanation_audio": "e4_q8la.mp3",
      "pause_s": 296.94,
      "answer_start_s": 297.64,
@@ -3473,7 +3798,7 @@
    "video": {
     "url": "",
     "url_note": "PLACEHOLDER: paste a direct, CORS-friendly .mp4 URL. If empty or not controllable, run practice-round fallback.",
-    "duration_s": 326.0,
+    "duration_s": 326,
     "hub_asset_name": "aiden-mandarin-ep5.mp4",
     "local_file": "/workspace/aidan-mandarin/ep5/ep5_v1/aiden_mandarin_ep5_v1.mp4",
     "on_public_hub": true
@@ -3491,9 +3816,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e5_R1z.mp3",
-      "pinyin": "mǐ",
-      "hanzi": "米",
-      "english": "rice"
+      "pinyin": "mǎ",
+      "hanzi": "馬",
+      "english": "horse"
      },
      "options": [
       {
@@ -3517,9 +3842,9 @@
        "emoji": "👨"
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "It's rice, because mǐ is m plus a smiley ǐ!",
-     "explanation_short": "m + ǐ = mǐ = rice 米",
+     "answer_index": 0,
+     "explanation_en": "mǎ! Dipping Tone 3 means horse!",
+     "explanation_short": "mǎ · horse · 馬",
      "explanation_audio": "e5_R1x.mp3",
      "pause_s": 15.93,
      "answer_start_s": 25.04,
@@ -3551,8 +3876,8 @@
        "reveal_label": ""
       },
       {
-       "id": "fǐ",
-       "label": "fǐ",
+       "id": "pü",
+       "label": "pü",
        "reveal_label": ""
       },
       {
@@ -3562,8 +3887,8 @@
       }
      ],
      "answer_index": 2,
-     "explanation_en": "It's fǐ, because f never teams up with i!",
-     "explanation_short": "f never goes with i",
+     "explanation_en": "pü is NOT real! Remember b, p, m, f never join ü!",
+     "explanation_short": "pü is NOT real!",
      "explanation_audio": "e5_R2x.mp3",
      "pause_s": 32.96,
      "answer_start_s": 37.81,
@@ -3615,7 +3940,8 @@
      "pause_s": 172.51,
      "answer_start_s": 181.32,
      "resume_s": 184.68,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "puff"
     },
     {
      "id": "ep5_q1L",
@@ -3637,12 +3963,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "tù 兔"
+       "reveal_label": "tù (rabbit)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "dù 肚"
+       "reveal_label": "dù (tummy)"
       }
      ],
      "answer_index": 1,
@@ -3815,12 +4141,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "lǜ 綠"
+       "reveal_label": "lǜ (green)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "nǚ 女"
+       "reveal_label": "nǚ (girl)"
       }
      ],
      "answer_index": 0,
@@ -4384,9 +4710,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e6_R1z.mp3",
-      "pinyin": "tù",
-      "hanzi": "兔",
-      "english": "rabbit"
+      "pinyin": "dà",
+      "hanzi": "大",
+      "english": "big"
      },
      "options": [
       {
@@ -4410,14 +4736,15 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "It flies, so it's t: tù, rabbit!",
-     "explanation_short": "BIG puff = t",
+     "answer_index": 0,
+     "explanation_en": "It's d! Gentle breath, no big puff of air: dà means big!",
+     "explanation_short": "d · gentle breath · dà (big)",
      "explanation_audio": "e6_R1x.mp3",
      "pause_s": 13.12,
      "answer_start_s": 21.92,
      "resume_s": 24.65,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "gentle"
     },
     {
      "id": "ep6_R2",
@@ -4508,7 +4835,8 @@
      "pause_s": 188.07,
      "answer_start_s": 196.67,
      "resume_s": 199.63,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "puff"
     },
     {
      "id": "ep6_q1L",
@@ -4530,12 +4858,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "kù 酷"
+       "reveal_label": "kù (cool)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "gǔ 鼓"
+       "reveal_label": "gǔ (drum)"
       }
      ],
      "answer_index": 1,
@@ -4706,12 +5034,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "gē 歌"
+       "reveal_label": "gē (song)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "hē 喝"
+       "reveal_label": "hē (drink)"
       }
      ],
      "answer_index": 1,
@@ -4894,7 +5222,7 @@
      "explanation_audio": "e6_q5la.mp3",
      "pause_s": 300.28,
      "answer_start_s": 300.98,
-     "resume_s": 304.0,
+     "resume_s": 304,
      "timing_source": "subs.srt"
     },
     {
@@ -5323,9 +5651,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e7_R1z.mp3",
-      "pinyin": "kǎ",
-      "hanzi": "卡",
-      "english": "card"
+      "pinyin": "hē",
+      "hanzi": "喝",
+      "english": "drink"
      },
      "options": [
       {
@@ -5349,14 +5677,15 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "It flies, so it's k: kǎ, card!",
-     "explanation_short": "BIG puff = k",
+     "answer_index": 2,
+     "explanation_en": "It's h! Soft airy h from the back of your throat: hē means drink!",
+     "explanation_short": "h · airy throat sound · hē (drink)",
      "explanation_audio": "e7_R1x.mp3",
      "pause_s": 14.97,
      "answer_start_s": 23.97,
      "resume_s": 26.55,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "puff"
     },
     {
      "id": "ep7_R2",
@@ -5447,7 +5776,8 @@
      "pause_s": 200.47,
      "answer_start_s": 209.49,
      "resume_s": 213.72,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "puff"
     },
     {
      "id": "ep7_q1L",
@@ -5469,12 +5799,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "qī 七"
+       "reveal_label": "qī (seven)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "jī 雞"
+       "reveal_label": "jī (chicken)"
       }
      ],
      "answer_index": 1,
@@ -5645,12 +5975,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "jī 雞"
+       "reveal_label": "jī (chicken)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "qī 七"
+       "reveal_label": "qī (seven)"
       }
      ],
      "answer_index": 1,
@@ -5703,7 +6033,7 @@
      "explanation_audio": "e7_q4x.mp3",
      "pause_s": 277.7,
      "answer_start_s": 284.89,
-     "resume_s": 289.0,
+     "resume_s": 289,
      "timing_source": "subs.srt"
     },
     {
@@ -5730,8 +6060,8 @@
        "reveal_label": ""
       },
       {
-       "id": "gī",
-       "label": "gī",
+       "id": "hī",
+       "label": "hī",
        "reveal_label": ""
       },
       {
@@ -5741,8 +6071,8 @@
       }
      ],
      "answer_index": 2,
-     "explanation_en": "gī! Remember, g, k and h never go with i.",
-     "explanation_short": "gī! Remember, g, k and h never go with i.",
+     "explanation_en": "hī is NOT real! g, k, h never join with i or ü!",
+     "explanation_short": "g, k, h never join i or ü!",
      "explanation_audio": "e7_q4la.mp3",
      "pause_s": 294.02,
      "answer_start_s": 294.72,
@@ -6303,12 +6633,12 @@
      "level_up": false,
      "type": "picture_pick",
      "badge": "WARM-UP 2/2",
-     "prompt_en": "Which picture is qù?",
-     "prompt_zh": "邊幅圖係 qù？",
+     "prompt_en": "Which picture is xǐ?",
+     "prompt_zh": "邊幅圖係 xǐ？",
      "prompt_audio": "e8_R2a.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "qù"
+      "text": "xǐ"
      },
      "options": [
       {
@@ -6332,9 +6662,9 @@
        "emoji": "🧼"
       }
      ],
-     "answer_index": 0,
-     "explanation_en": "Going to school, because qù means go!",
-     "explanation_short": "qù = go 去",
+     "answer_index": 3,
+     "explanation_en": "xǐ means wash! Soft smiling x plus i in Tone 3!",
+     "explanation_short": "xǐ · wash · 洗",
      "explanation_audio": "e8_R2x.mp3",
      "pause_s": 38.96,
      "answer_start_s": 45.3,
@@ -6386,7 +6716,8 @@
      "pause_s": 112.74,
      "answer_start_s": 121.39,
      "resume_s": 124.91,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "puff"
     },
     {
      "id": "ep8_q1L",
@@ -6498,12 +6829,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "nǚ 女"
+       "reveal_label": "nǚ (girl)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "lǜ 綠"
+       "reveal_label": "lǜ (green)"
       }
      ],
      "answer_index": 1,
@@ -6560,7 +6891,8 @@
      "pause_s": 159.69,
      "answer_start_s": 168.84,
      "resume_s": 172.01,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "gentle"
     },
     {
      "id": "ep8_q3L",
@@ -6746,7 +7078,8 @@
      "pause_s": 205.84,
      "answer_start_s": 214.53,
      "resume_s": 218.11,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "gentle"
     },
     {
      "id": "ep8_q5L",
@@ -6754,31 +7087,31 @@
      "level_up": true,
      "type": "door_ab",
      "badge": "ROUND 5/8 · LEVEL UP",
-     "prompt_en": "Level up! Which one means seven: A or B?",
-     "prompt_zh": "升級！邊個係「七」：A 定 B？",
+     "prompt_en": "Level up! Which one starts with soft smiling x: A or B?",
+     "prompt_zh": "升級！邊個係笑笑口嘅 x：A 定 B？",
      "prompt_audio": "e8_q5L.mp3",
      "stimulus": {
       "kind": "listen",
       "audio": "e8_q5lz.mp3",
-      "pinyin": "jī · qī",
-      "hanzi": "雞　七",
-      "english": null
+      "pinyin": "xī  ·  jī",
+      "hanzi": "西　雞",
+      "english": "A or B?"
      },
      "options": [
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "jī 雞"
+       "reveal_label": "xī (west)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "qī 七"
+       "reveal_label": "jī (chicken)"
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "B! qī has the big puff. qī is seven.",
-     "explanation_short": "B! qī has the big puff. qī is seven.",
+     "answer_index": 0,
+     "explanation_en": "Door A! xī starts with soft smiling x, while jī starts with j!",
+     "explanation_short": "A = xī · B = jī",
      "explanation_audio": "e8_q5la.mp3",
      "pause_s": 221.23,
      "answer_start_s": 225.53,
@@ -6926,8 +7259,8 @@
      "level_up": true,
      "type": "picture_pick",
      "badge": "ROUND 7/8 · LEVEL UP",
-     "prompt_en": "Level up! Which picture is jú?",
-     "prompt_zh": "升級！邊幅圖係 jú？",
+     "prompt_en": "Level up! Which picture is xīguā?",
+     "prompt_zh": "升級！邊幅圖係 xīguā？",
      "prompt_audio": "e8_q7L.mp3",
      "stimulus": {
       "kind": "none"
@@ -6954,9 +7287,9 @@
        "emoji": "7️⃣"
       }
      ],
-     "answer_index": 2,
-     "explanation_en": "The mandarin! jú means mandarin.",
-     "explanation_short": "The mandarin! jú means mandarin.",
+     "answer_index": 1,
+     "explanation_en": "xīguā is watermelon! Yum!",
+     "explanation_short": "xīguā · watermelon · 西瓜",
      "explanation_audio": "e8_q7la.mp3",
      "pause_s": 273.85,
      "answer_start_s": 274.55,
@@ -7446,7 +7779,8 @@
      "pause_s": 14.41,
      "answer_start_s": 23.36,
      "resume_s": 25.94,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "puff"
     },
     {
      "id": "ep9_R2",
@@ -7537,7 +7871,8 @@
      "pause_s": 232.13,
      "answer_start_s": 240.64,
      "resume_s": 244.5,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "puff"
     },
     {
      "id": "ep9_q1L",
@@ -7559,12 +7894,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "chī 吃"
+       "reveal_label": "chī (eat)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "zhū 豬"
+       "reveal_label": "zhū (pig)"
       }
      ],
      "answer_index": 1,
@@ -7710,7 +8045,7 @@
      "explanation_en": "Curl and a tiny puff, so it's zhū!",
      "explanation_short": "Curly + tiny puff = zh",
      "explanation_audio": "e9_q3x.mp3",
-     "pause_s": 282.0,
+     "pause_s": 282,
      "answer_start_s": 287.86,
      "resume_s": 291.45,
      "timing_source": "subs.srt"
@@ -7735,12 +8070,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "rì 日"
+       "reveal_label": "rì (sun)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "rè 熱"
+       "reveal_label": "rè (hot)"
       }
      ],
      "answer_index": 1,
@@ -8400,9 +8735,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e10_R1z.mp3",
-      "pinyin": "chī",
-      "hanzi": "吃",
-      "english": "eat"
+      "pinyin": "zhū",
+      "hanzi": "豬",
+      "english": "pig"
      },
      "options": [
       {
@@ -8426,14 +8761,15 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "It flies, so it's ch: chī, eat!",
-     "explanation_short": "Curl + BIG puff = ch",
+     "answer_index": 0,
+     "explanation_en": "It's zh! Curly tongue with a gentle breath: zhū means pig!",
+     "explanation_short": "zh · curly tongue, gentle · zhū (pig)",
      "explanation_audio": "e10_R1x.mp3",
      "pause_s": 14.55,
      "answer_start_s": 23.43,
      "resume_s": 26.06,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "curl"
     },
     {
      "id": "ep10_R2",
@@ -8441,12 +8777,12 @@
      "level_up": false,
      "type": "picture_pick",
      "badge": "MEMORY 2/2",
-     "prompt_en": "Which picture is shū?",
-     "prompt_zh": "邊幅圖係 shū？",
+     "prompt_en": "Which picture is rì?",
+     "prompt_zh": "邊幅圖係 rì？",
      "prompt_audio": "e10_R2a.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "shū"
+      "text": "rì"
      },
      "options": [
       {
@@ -8470,9 +8806,9 @@
        "emoji": "📄"
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "The book, because shū means book!",
-     "explanation_short": "shū = book 書",
+     "answer_index": 2,
+     "explanation_en": "rì means sun! Curly tongue r dropping in Tone 4!",
+     "explanation_short": "rì · sun · 日",
      "explanation_audio": "e10_R2x.mp3",
      "pause_s": 29.82,
      "answer_start_s": 35.85,
@@ -8524,7 +8860,8 @@
      "pause_s": 201.28,
      "answer_start_s": 209.92,
      "resume_s": 214.38,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "puff"
     },
     {
      "id": "ep10_q1L",
@@ -8546,12 +8883,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "cā 擦"
+       "reveal_label": "cā (wipe)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "zǐ 紫"
+       "reveal_label": "zǐ (purple)"
       }
      ],
      "answer_index": 1,
@@ -8722,12 +9059,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "sì 四"
+       "reveal_label": "sì (four)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "shí 十"
+       "reveal_label": "shí (ten)"
       }
      ],
      "answer_index": 1,
@@ -8909,7 +9246,7 @@
      "explanation_short": "The purple grapes! zǐ means purple.",
      "explanation_audio": "e10_q5la.mp3",
      "pause_s": 320.3,
-     "answer_start_s": 321.0,
+     "answer_start_s": 321,
      "resume_s": 323.82,
      "timing_source": "subs.srt"
     },
@@ -9314,8 +9651,8 @@
   {
    "id": "ep11",
    "number": 11,
-   "title": "y w",
-   "title_zh": "整體認讀",
+   "title": "y w Helper Letters",
+   "title_zh": "y w 輔助字母",
    "icon": "🌙",
    "boss": false,
    "video": {
@@ -9339,9 +9676,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e11_R1z.mp3",
-      "pinyin": "cā",
-      "hanzi": "擦",
-      "english": "wipe"
+      "pinyin": "sǎn",
+      "hanzi": "傘",
+      "english": "umbrella"
      },
      "options": [
       {
@@ -9365,14 +9702,15 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "It flies, so it's c: cā, wipe!",
-     "explanation_short": "Flat + BIG puff = c",
+     "answer_index": 2,
+     "explanation_en": "It's s! Flat tongue near your teeth: sǎn means umbrella!",
+     "explanation_short": "s · flat tongue · sǎn (umbrella)",
      "explanation_audio": "e11_R1x.mp3",
      "pause_s": 14.14,
      "answer_start_s": 23.02,
      "resume_s": 26.38,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "flat"
     },
     {
      "id": "ep11_R2",
@@ -9380,12 +9718,12 @@
      "level_up": false,
      "type": "picture_pick",
      "badge": "MEMORY 2/2",
-     "prompt_en": "Which picture is zǐ?",
-     "prompt_zh": "邊幅圖係 zǐ？",
+     "prompt_en": "Which picture is cǎo?",
+     "prompt_zh": "邊幅圖係 cǎo？",
      "prompt_audio": "e11_R2a.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "zǐ"
+      "text": "cǎo"
      },
      "options": [
       {
@@ -9409,9 +9747,9 @@
        "emoji": "☂️"
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "The purple grapes, because zǐ means purple!",
-     "explanation_short": "zǐ = purple 紫",
+     "answer_index": 2,
+     "explanation_en": "cǎo means grass! Flat tongue c with a big puff of air!",
+     "explanation_short": "cǎo · grass · 草",
      "explanation_audio": "e11_R2x.mp3",
      "pause_s": 30.31,
      "answer_start_s": 37.09,
@@ -9485,12 +9823,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "yǔ 雨"
+       "reveal_label": "yǔ (rain)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "yú 魚"
+       "reveal_label": "yú (fish)"
       }
      ],
      "answer_index": 1,
@@ -9661,12 +9999,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "wǒ 我"
+       "reveal_label": "wǒ (me)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "wǔ 五"
+       "reveal_label": "wǔ (five)"
       }
      ],
      "answer_index": 1,
@@ -9891,13 +10229,14 @@
       }
      ],
      "answer_index": 0,
-     "explanation_en": "Round fish lips that go up: yú, fish!",
-     "explanation_short": "Round ü + goes up = yú",
+     "explanation_en": "Say ee with tiny round lips, going up in Tone 2: yú means fish!",
+     "explanation_short": "yú (ee + round lips, Tone 2) · fish · 魚",
      "explanation_audio": "e11_q6x.mp3",
      "pause_s": 287.64,
      "answer_start_s": 298.14,
      "resume_s": 300.79,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "iu"
     },
     {
      "id": "ep11_q6L",
@@ -10369,12 +10708,12 @@
      "level_up": false,
      "type": "picture_pick",
      "badge": "WARM-UP 2/2",
-     "prompt_en": "Which picture is yǔ?",
-     "prompt_zh": "邊幅圖係 yǔ？",
+     "prompt_en": "Which picture is wà?",
+     "prompt_zh": "邊幅圖係 wà？",
      "prompt_audio": "e12_R2a.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "yǔ"
+      "text": "wà"
      },
      "options": [
       {
@@ -10398,9 +10737,9 @@
        "emoji": "🧦"
       }
      ],
-     "answer_index": 0,
-     "explanation_en": "It dips, so it's rain!",
-     "explanation_short": "yǔ = rain 雨",
+     "answer_index": 3,
+     "explanation_en": "wà means socks! Helper letter w plus a dropping in Tone 4!",
+     "explanation_short": "wà · socks · 襪",
      "explanation_audio": "e12_R2x.mp3",
      "pause_s": 38.01,
      "answer_start_s": 44.25,
@@ -10451,8 +10790,9 @@
      "explanation_audio": "e12_q1x.mp3",
      "pause_s": 111.37,
      "answer_start_s": 120.28,
-     "resume_s": 123.0,
-     "timing_source": "subs.srt"
+     "resume_s": 123,
+     "timing_source": "subs.srt",
+     "mouth_shape": "gentle"
     },
     {
      "id": "ep12_q1L",
@@ -10564,12 +10904,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "cā 擦"
+       "reveal_label": "cā (wipe)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "chī 吃"
+       "reveal_label": "chī (eat)"
       }
      ],
      "answer_index": 1,
@@ -10744,12 +11084,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "rì 日"
+       "reveal_label": "rì (sun)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "rè 熱"
+       "reveal_label": "rè (hot)"
       }
      ],
      "answer_index": 1,
@@ -10945,12 +11285,12 @@
      "level_up": false,
      "type": "sound_detective",
      "badge": "ROUND 7/8",
-     "prompt_en": "y + ü = ? How do we write it?",
-     "prompt_zh": "y＋ü 點寫？",
+     "prompt_en": "y + i = ? How do we write it?",
+     "prompt_zh": "y 加 i 點樣寫？",
      "prompt_audio": "e12_q7a.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "y + ü"
+      "text": "y + i"
      },
      "options": [
       {
@@ -10974,9 +11314,9 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "We write y u. The dots hide!",
-     "explanation_short": "Dots hide after y",
+     "answer_index": 3,
+     "explanation_en": "yi! Helper letter y stands in front of i when i is by itself!",
+     "explanation_short": "y + i = yi (helper letter y)",
      "explanation_audio": "e12_q7x.mp3",
      "pause_s": 248.69,
      "answer_start_s": 254.31,
@@ -11476,9 +11816,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e13_R1z.mp3",
-      "pinyin": "shū",
-      "hanzi": "書",
-      "english": "book"
+      "pinyin": "sì",
+      "hanzi": "四",
+      "english": "four"
      },
      "options": [
       {
@@ -11502,14 +11842,15 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 0,
-     "explanation_en": "It curls: sh! shū, book.",
-     "explanation_short": "Curly hiss = sh",
+     "answer_index": 1,
+     "explanation_en": "It's s! Flat tongue, no curl: sì means four!",
+     "explanation_short": "s · flat tongue · sì (four)",
      "explanation_audio": "e13_R1x.mp3",
      "pause_s": 14.38,
      "answer_start_s": 23.79,
      "resume_s": 26.17,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "flat"
     },
     {
      "id": "ep13_R2",
@@ -11517,12 +11858,12 @@
      "level_up": false,
      "type": "picture_pick",
      "badge": "MEMORY 2/2",
-     "prompt_en": "Which picture is yǔ?",
-     "prompt_zh": "邊幅圖係 yǔ？",
+     "prompt_en": "Which picture is wǒ?",
+     "prompt_zh": "邊幅圖係 wǒ？",
      "prompt_audio": "e13_R2a.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "yǔ"
+      "text": "wǒ"
      },
      "options": [
       {
@@ -11546,9 +11887,9 @@
        "emoji": "🙋"
       }
      ],
-     "answer_index": 0,
-     "explanation_en": "It dips, so it's rain!",
-     "explanation_short": "yǔ = rain 雨",
+     "answer_index": 3,
+     "explanation_en": "wǒ means me or I! Dipping Tone 3!",
+     "explanation_short": "wǒ · me / I · 我",
      "explanation_audio": "e13_R2x.mp3",
      "pause_s": 29.79,
      "answer_start_s": 34.65,
@@ -11622,12 +11963,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "māo 貓"
+       "reveal_label": "māo (cat)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "gǒu 狗"
+       "reveal_label": "gǒu (dog)"
       }
      ],
      "answer_index": 1,
@@ -11798,12 +12139,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "hēi 黑"
+       "reveal_label": "hēi (black)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "fēi 飛"
+       "reveal_label": "fēi (fly)"
       }
      ],
      "answer_index": 1,
@@ -12415,9 +12756,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e14_R1z.mp3",
-      "pinyin": "māo",
-      "hanzi": "貓",
-      "english": "cat"
+      "pinyin": "gǒu",
+      "hanzi": "狗",
+      "english": "dog"
      },
      "options": [
       {
@@ -12441,9 +12782,9 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 2,
-     "explanation_en": "It's ao: māo, cat!",
-     "explanation_short": "Wide then round = ao",
+     "answer_index": 3,
+     "explanation_en": "It's ou! Glide from o to u: gǒu means dog!",
+     "explanation_short": "ou · o → u · gǒu (dog)",
      "explanation_audio": "e14_R1x.mp3",
      "pause_s": 13.72,
      "answer_start_s": 22.42,
@@ -12456,12 +12797,12 @@
      "level_up": false,
      "type": "picture_pick",
      "badge": "MEMORY 2/2",
-     "prompt_en": "Which picture is gǒu?",
-     "prompt_zh": "邊幅圖係 gǒu？",
+     "prompt_en": "Which picture is fēi?",
+     "prompt_zh": "邊幅圖係 fēi？",
      "prompt_audio": "e14_R2a.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "gǒu"
+      "text": "fēi"
      },
      "options": [
       {
@@ -12485,9 +12826,9 @@
        "emoji": "✈️"
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "The dog, because gǒu means dog!",
-     "explanation_short": "gǒu = dog 狗",
+     "answer_index": 3,
+     "explanation_en": "fēi means fly! Flat high Tone 1 like an aeroplane!",
+     "explanation_short": "fēi · fly · 飛",
      "explanation_audio": "e14_R2x.mp3",
      "pause_s": 28.3,
      "answer_start_s": 34.16,
@@ -12533,13 +12874,14 @@
       }
      ],
      "answer_index": 1,
-     "explanation_en": "Fish lips, then e: üe! yuè, moon!",
-     "explanation_short": "Fish lips then e = üe",
+     "explanation_en": "Say ee with tiny round lips, then glide to e: üe! yuè means moon!",
+     "explanation_short": "ü (ee + round lips) + e = üe · yuè (moon)",
      "explanation_audio": "e14_q1x.mp3",
      "pause_s": 196.72,
      "answer_start_s": 205.55,
      "resume_s": 208.93,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "iu"
     },
     {
      "id": "ep14_q1L",
@@ -12561,22 +12903,23 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "xié 鞋"
+       "reveal_label": "xié (shoe)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "yuè 月"
+       "reveal_label": "yuè (moon)"
       }
      ],
      "answer_index": 1,
-     "explanation_en": "B! yuè has fish lips. yuè is moon.",
-     "explanation_short": "B! yuè has fish lips. yuè is moon.",
+     "explanation_en": "Door B! yuè starts with tiny round lips for ü, then glides to e. yuè means moon!",
+     "explanation_short": "B = yuè (moon) · A = xié (shoe)",
      "explanation_audio": "e14_q1la.mp3",
      "pause_s": 212.32,
      "answer_start_s": 216.64,
      "resume_s": 220.36,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "iu"
     },
     {
      "id": "ep14_q2",
@@ -12737,12 +13080,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "ěr 耳"
+       "reveal_label": "ěr (ear)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "èr 二"
+       "reveal_label": "èr (two)"
       }
      ],
      "answer_index": 1,
@@ -13374,9 +13717,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e15_R1z.mp3",
-      "pinyin": "yuè",
-      "hanzi": "月",
-      "english": "moon"
+      "pinyin": "liù",
+      "hanzi": "六",
+      "english": "six"
      },
      "options": [
       {
@@ -13400,9 +13743,9 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "It's üe: yuè, moon!",
-     "explanation_short": "Fish lips then e = üe",
+     "answer_index": 3,
+     "explanation_en": "It's iu! Wide smile i gliding into o-u: liù means six!",
+     "explanation_short": "iu · i → ou · liù (six)",
      "explanation_audio": "e15_R1x.mp3",
      "pause_s": 15.59,
      "answer_start_s": 24.63,
@@ -13415,12 +13758,12 @@
      "level_up": false,
      "type": "picture_pick",
      "badge": "MEMORY 2/2",
-     "prompt_en": "Which picture is shuǐ?",
-     "prompt_zh": "邊幅圖係 shuǐ？",
+     "prompt_en": "Which picture is qiú?",
+     "prompt_zh": "邊幅圖係 qiú？",
      "prompt_audio": "e15_R2a.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "shuǐ"
+      "text": "qiú"
      },
      "options": [
       {
@@ -13444,9 +13787,9 @@
        "emoji": "🏀"
       }
      ],
-     "answer_index": 0,
-     "explanation_en": "Drinking water, because shuǐ means water!",
-     "explanation_short": "shuǐ = water 水",
+     "answer_index": 3,
+     "explanation_en": "qiú means ball! Rising Tone 2!",
+     "explanation_short": "qiú · ball · 球",
      "explanation_audio": "e15_R2x.mp3",
      "pause_s": 30.75,
      "answer_start_s": 37.18,
@@ -13495,7 +13838,7 @@
      "explanation_en": "A smile, then n: in! xīn, heart!",
      "explanation_short": "Smile + n = in",
      "explanation_audio": "e15_q1x.mp3",
-     "pause_s": 210.0,
+     "pause_s": 210,
      "answer_start_s": 219.05,
      "resume_s": 221.8,
      "timing_source": "subs.srt"
@@ -13520,12 +13863,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "sān 三"
+       "reveal_label": "sān (three)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "mén 門"
+       "reveal_label": "mén (door)"
       }
      ],
      "answer_index": 1,
@@ -13696,12 +14039,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "kùn 困"
+       "reveal_label": "kùn (sleepy)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "chūn 春"
+       "reveal_label": "chūn (spring)"
       }
      ],
      "answer_index": 0,
@@ -13926,13 +14269,14 @@
       }
      ],
      "answer_index": 0,
-     "explanation_en": "Fish lips, n ending, going up: yún, cloud!",
-     "explanation_short": "ün + goes up = yún",
+     "explanation_en": "Say ee with tiny round lips, then nose ending n, going up: yún means cloud!",
+     "explanation_short": "ü + n, Tone 2 = yún (cloud) · 雲",
      "explanation_audio": "e15_q6x.mp3",
      "pause_s": 328.72,
      "answer_start_s": 338.78,
      "resume_s": 342.46,
-     "timing_source": "subs.srt"
+     "timing_source": "subs.srt",
+     "mouth_shape": "iu"
     },
     {
      "id": "ep15_q6L",
@@ -14337,9 +14681,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e16_R1z.mp3",
-      "pinyin": "chūn",
-      "hanzi": "春",
-      "english": "spring"
+      "pinyin": "sān",
+      "hanzi": "三",
+      "english": "three"
      },
      "options": [
       {
@@ -14363,9 +14707,9 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 3,
-     "explanation_en": "It's un, like won: chūn, spring!",
-     "explanation_short": "Round + en = un",
+     "answer_index": 0,
+     "explanation_en": "It's an! Wide-open a into nose ending n: sān means three!",
+     "explanation_short": "an · sān (three) · 三",
      "explanation_audio": "e16_R1x.mp3",
      "pause_s": 21.67,
      "answer_start_s": 30.76,
@@ -14378,12 +14722,12 @@
      "level_up": false,
      "type": "picture_pick",
      "badge": "WARM-UP 2/2",
-     "prompt_en": "Which picture is yún?",
-     "prompt_zh": "邊幅圖係 yún？",
+     "prompt_en": "Which picture is mén?",
+     "prompt_zh": "邊幅圖係 mén？",
      "prompt_audio": "e16_R2a.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "yún"
+      "text": "mén"
      },
      "options": [
       {
@@ -14407,9 +14751,9 @@
        "emoji": "🌸"
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "The cloud, because yún means cloud!",
-     "explanation_short": "yún = cloud 雲",
+     "answer_index": 2,
+     "explanation_en": "mén means door! Rising Tone 2!",
+     "explanation_short": "mén · door · 門",
      "explanation_audio": "e16_R2x.mp3",
      "pause_s": 37.11,
      "answer_start_s": 43.13,
@@ -14577,12 +14921,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "mǎi 買"
+       "reveal_label": "mǎi (buy)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "māo 貓"
+       "reveal_label": "māo (cat)"
       }
      ],
      "answer_index": 1,
@@ -14661,12 +15005,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "èr 二"
+       "reveal_label": "èr (two)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "ěr 耳"
+       "reveal_label": "ěr (ear)"
       }
      ],
      "answer_index": 1,
@@ -14865,9 +15209,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e16_q6z.mp3",
-      "pinyin": "lín",
-      "hanzi": "林",
-      "english": "forest"
+      "pinyin": "mén",
+      "hanzi": "門",
+      "english": "door"
      },
      "options": [
       {
@@ -14891,9 +15235,9 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 2,
-     "explanation_en": "Smile and n: in! lín, forest.",
-     "explanation_short": "Smile + n = in",
+     "answer_index": 1,
+     "explanation_en": "It's en! Relaxed e into nose ending n: mén means door!",
+     "explanation_short": "en · mén (door) · 門",
      "explanation_audio": "e16_q6x.mp3",
      "pause_s": 227.31,
      "answer_start_s": 236.1,
@@ -14920,12 +15264,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "sān 三"
+       "reveal_label": "sān (three)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "fàn 飯"
+       "reveal_label": "fàn (rice)"
       }
      ],
      "answer_index": 1,
@@ -15482,7 +15826,7 @@
    "video": {
     "url": "",
     "url_note": "PLACEHOLDER: paste a direct, CORS-friendly .mp4 URL. If empty or not controllable, run practice-round fallback.",
-    "duration_s": 385.0,
+    "duration_s": 385,
     "hub_asset_name": null,
     "local_file": "/workspace/aidan-mandarin/ep17/ep17_v1/aiden_mandarin_ep17_v1.mp4",
     "on_public_hub": false
@@ -15646,12 +15990,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "xīng 星"
+       "reveal_label": "xīng (star)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "xīn 心"
+       "reveal_label": "xīn (heart)"
       }
      ],
      "answer_index": 1,
@@ -15822,12 +16166,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "chàng 唱"
+       "reveal_label": "chàng (sing)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "táng 糖"
+       "reveal_label": "táng (candy)"
       }
      ],
      "answer_index": 1,
@@ -16469,7 +16813,7 @@
    "video": {
     "url": "",
     "url_note": "PLACEHOLDER: paste a direct, CORS-friendly .mp4 URL. If empty or not controllable, run practice-round fallback.",
-    "duration_s": 318.0,
+    "duration_s": 318,
     "hub_asset_name": null,
     "local_file": "/workspace/aidan-mandarin/ep18/ep18_v1/aiden_mandarin_ep18_v1.mp4",
     "on_public_hub": false
@@ -16487,9 +16831,9 @@
      "stimulus": {
       "kind": "listen",
       "audio": "e18_R1z.mp3",
-      "pinyin": "xīng",
-      "hanzi": "星",
-      "english": "star"
+      "pinyin": "fēng",
+      "hanzi": "風",
+      "english": "wind"
      },
      "options": [
       {
@@ -16513,9 +16857,9 @@
        "reveal_label": ""
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "Like sing: ing! xīng, star!",
-     "explanation_short": "Back + open = ing",
+     "answer_index": 3,
+     "explanation_en": "It's eng! Back-of-mouth ng ending: fēng means wind!",
+     "explanation_short": "eng · fēng (wind) · 風",
      "explanation_audio": "e18_R1x.mp3",
      "pause_s": 13.55,
      "answer_start_s": 22.13,
@@ -16528,12 +16872,12 @@
      "level_up": false,
      "type": "picture_pick",
      "badge": "MEMORY 2/2",
-     "prompt_en": "Which picture is lóng?",
-     "prompt_zh": "邊幅圖係 lóng？",
+     "prompt_en": "Which picture is hóng?",
+     "prompt_zh": "邊幅圖係 hóng？",
      "prompt_audio": "e18_R2a.mp3",
      "stimulus": {
       "kind": "text",
-      "text": "lóng"
+      "text": "hóng"
      },
      "options": [
       {
@@ -16557,9 +16901,9 @@
        "emoji": "🪁"
       }
      ],
-     "answer_index": 1,
-     "explanation_en": "The dragon, because lóng means dragon!",
-     "explanation_short": "lóng = dragon 龍",
+     "answer_index": 0,
+     "explanation_en": "hóng means red! Rising Tone 2 with -ng ending!",
+     "explanation_short": "hóng · red · 紅",
      "explanation_audio": "e18_R2x.mp3",
      "pause_s": 28.69,
      "answer_start_s": 33.49,
@@ -16633,12 +16977,12 @@
       {
        "id": "A",
        "label": "Door A",
-       "reveal_label": "nǐ hǎo 你好"
+       "reveal_label": "nǐ hǎo (hello)"
       },
       {
        "id": "B",
        "label": "Door B",
-       "reveal_label": "zàijiàn 再見"
+       "reveal_label": "zàijiàn (goodbye)"
       }
      ],
      "answer_index": 1,
@@ -16974,16 +17318,16 @@
      "level_up": true,
      "type": "pinyin_tiles",
      "badge": "CASE 5/6 · LEVEL UP",
-     "prompt_en": "Level up! Now answer it! Which one?",
-     "prompt_zh": "升級！而家答佢！揀邊個？",
+     "prompt_en": "Level up! Someone helps you. What do you say?",
+     "prompt_zh": "升級！有人幫咗你，你會講咩？",
      "prompt_audio": "e18_q5L.mp3",
      "stimulus": {
       "kind": "none"
      },
      "options": [
       {
-       "id": "wǒ jiào Aiden",
-       "label": "wǒ jiào Aiden",
+       "id": "xièxie",
+       "label": "xièxie",
        "reveal_label": ""
       },
       {
@@ -17003,8 +17347,8 @@
       }
      ],
      "answer_index": 0,
-     "explanation_en": "wǒ jiào Aiden! My name is Aiden.",
-     "explanation_short": "wǒ jiào Aiden! My name is Aiden.",
+     "explanation_en": "xièxie means thank you! Polite and super useful every day!",
+     "explanation_short": "xièxie · thank you · 謝謝",
      "explanation_audio": "e18_q5la.mp3",
      "pause_s": 278.94,
      "answer_start_s": 279.64,
