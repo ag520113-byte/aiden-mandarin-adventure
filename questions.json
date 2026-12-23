@@ -616,16 +616,16 @@
      "audio": "e1_zv_a.mp3"
     },
     {
-     "pinyin": "āyí",
-     "hanzi": "阿姨",
-     "english": "auntie",
+     "pinyin": "ǖ",
+     "hanzi": "迂",
+     "english": "Mandarin ü",
      "emoji": "",
      "initial": "",
-     "final": "āyí",
+     "final": "ǖ",
      "tiles": [
-      "āyí"
+      "ǖ"
      ],
-     "audio": "e1_za_a.mp3"
+     "audio": "e1_v5_q6z.mp3"
     },
     {
      "pinyin": "o",
@@ -664,67 +664,62 @@
      "audio": "e1_za_e.mp3"
     },
     {
-     "pinyin": "yī",
+     "pinyin": "ī",
      "hanzi": "衣",
      "english": "Mandarin i",
      "emoji": "",
-     "initial": "y",
+     "initial": "",
      "final": "ī",
      "tiles": [
-      "y",
       "ī"
      ],
      "audio": "e1_zv_i.mp3"
     },
     {
-     "pinyin": "wū",
+     "pinyin": "ū",
      "hanzi": "烏",
      "english": "Mandarin u",
      "emoji": "",
-     "initial": "w",
+     "initial": "",
      "final": "ū",
      "tiles": [
-      "w",
       "ū"
      ],
      "audio": "e1_zv_u.mp3"
     },
     {
-     "pinyin": "wǔ",
+     "pinyin": "ǔ",
      "hanzi": "五",
      "english": "five",
      "emoji": "",
-     "initial": "w",
+     "initial": "",
      "final": "ǔ",
      "tiles": [
-      "w",
       "ǔ"
      ],
      "audio": "e1_za_u.mp3"
     },
     {
-     "pinyin": "yū",
+     "pinyin": "ǖ",
      "hanzi": "迂",
      "english": "Mandarin ü",
      "emoji": "",
-     "initial": "y",
-     "final": "ū",
+     "initial": "",
+     "final": "ǖ",
      "tiles": [
-      "y",
-      "ū"
+      "ǖ"
      ],
      "audio": "e1_zv_v.mp3"
     },
     {
-     "pinyin": "yú",
-     "hanzi": "魚",
-     "english": "fish",
+     "pinyin": "ǘ",
+     "hanzi": "迂",
+     "english": "Mandarin ü",
      "emoji": "",
-     "initial": "y",
-     "final": "ú",
+     "initial": "",
+     "final": "ǘ",
      "tiles": [
-      "y",
-      "ú"
+      "ǘ"
      ],
      "audio": "e1_za_v.mp3"
     },
@@ -753,14 +748,14 @@
      "audio": "e1_zv_a.mp3"
     },
     {
-     "pinyin": "āyí",
-     "hanzi": "阿姨",
-     "english": "auntie",
+     "pinyin": "ǖ",
+     "hanzi": "迂",
+     "english": "Mandarin ü",
      "tiles": [
-      "āyí"
+      "ǖ"
      ],
      "distractor_tiles": [],
-     "audio": "e1_za_a.mp3"
+     "audio": "e1_v5_q6z.mp3"
     },
     {
      "pinyin": "o",
@@ -793,56 +788,51 @@
      "audio": "e1_za_e.mp3"
     },
     {
-     "pinyin": "yī",
+     "pinyin": "ī",
      "hanzi": "衣",
      "english": "Mandarin i",
      "tiles": [
-      "y",
       "ī"
      ],
      "distractor_tiles": [],
      "audio": "e1_zv_i.mp3"
     },
     {
-     "pinyin": "wū",
+     "pinyin": "ū",
      "hanzi": "烏",
      "english": "Mandarin u",
      "tiles": [
-      "w",
       "ū"
      ],
      "distractor_tiles": [],
      "audio": "e1_zv_u.mp3"
     },
     {
-     "pinyin": "wǔ",
+     "pinyin": "ǔ",
      "hanzi": "五",
      "english": "five",
      "tiles": [
-      "w",
       "ǔ"
      ],
      "distractor_tiles": [],
      "audio": "e1_za_u.mp3"
     },
     {
-     "pinyin": "yū",
+     "pinyin": "ǖ",
      "hanzi": "迂",
      "english": "Mandarin ü",
      "tiles": [
-      "y",
-      "ū"
+      "ǖ"
      ],
      "distractor_tiles": [],
      "audio": "e1_zv_v.mp3"
     },
     {
-     "pinyin": "yú",
-     "hanzi": "魚",
-     "english": "fish",
+     "pinyin": "ǘ",
+     "hanzi": "迂",
+     "english": "Mandarin ü",
      "tiles": [
-      "y",
-      "ú"
+      "ǘ"
      ],
      "distractor_tiles": [],
      "audio": "e1_za_v.mp3"
@@ -1513,17 +1503,16 @@
    ],
    "vocab": [
     {
-     "pinyin": "yú",
-     "hanzi": "魚",
-     "english": "fish",
+     "pinyin": "ǘ",
+     "hanzi": "迂",
+     "english": "Mandarin ü",
      "emoji": "",
-     "initial": "y",
-     "final": "ú",
+     "initial": "",
+     "final": "ǘ",
      "tiles": [
-      "y",
-      "ú"
+      "ǘ"
      ],
-     "audio": "e2_R2z.mp3"
+     "audio": "e2_q2z.mp3"
     },
     {
      "pinyin": "ǎ",
@@ -1538,14 +1527,13 @@
      "audio": "e2_q1z.mp3"
     },
     {
-     "pinyin": "wǔ",
+     "pinyin": "ǔ",
      "hanzi": "五",
      "english": "five",
      "emoji": "",
-     "initial": "w",
+     "initial": "",
      "final": "ǔ",
      "tiles": [
-      "w",
       "ǔ"
      ],
      "audio": "e2_q3z.mp3"
@@ -1563,28 +1551,26 @@
      "audio": "e2_q4xz.mp3"
     },
     {
-     "pinyin": "yī",
+     "pinyin": "ī",
      "hanzi": "衣",
      "english": "clothes",
      "emoji": "",
-     "initial": "y",
+     "initial": "",
      "final": "ī",
      "tiles": [
-      "y",
       "ī"
      ],
      "audio": "e2_q5z.mp3"
     },
     {
-     "pinyin": "yǔ",
+     "pinyin": "ǚ",
      "hanzi": "雨",
-     "english": "rain",
+     "english": "ü tone 3",
      "emoji": "",
-     "initial": "y",
-     "final": "ǔ",
+     "initial": "",
+     "final": "ǚ",
      "tiles": [
-      "y",
-      "ǔ"
+      "ǚ"
      ],
      "audio": "e2_q6z.mp3"
     },
@@ -1603,15 +1589,14 @@
    ],
    "tile_builds": [
     {
-     "pinyin": "yú",
-     "hanzi": "魚",
-     "english": "fish",
+     "pinyin": "ǘ",
+     "hanzi": "迂",
+     "english": "Mandarin ü",
      "tiles": [
-      "y",
-      "ú"
+      "ǘ"
      ],
      "distractor_tiles": [],
-     "audio": "e2_R2z.mp3"
+     "audio": "e2_q2z.mp3"
     },
     {
      "pinyin": "ǎ",
@@ -1624,11 +1609,10 @@
      "audio": "e2_q1z.mp3"
     },
     {
-     "pinyin": "wǔ",
+     "pinyin": "ǔ",
      "hanzi": "五",
      "english": "five",
      "tiles": [
-      "w",
       "ǔ"
      ],
      "distractor_tiles": [],
@@ -1645,23 +1629,21 @@
      "audio": "e2_q4xz.mp3"
     },
     {
-     "pinyin": "yī",
+     "pinyin": "ī",
      "hanzi": "衣",
      "english": "clothes",
      "tiles": [
-      "y",
       "ī"
      ],
      "distractor_tiles": [],
      "audio": "e2_q5z.mp3"
     },
     {
-     "pinyin": "yǔ",
+     "pinyin": "ǚ",
      "hanzi": "雨",
-     "english": "rain",
+     "english": "ü tone 3",
      "tiles": [
-      "y",
-      "ǔ"
+      "ǚ"
      ],
      "distractor_tiles": [],
      "audio": "e2_q6z.mp3"
@@ -2329,27 +2311,25 @@
    ],
    "vocab": [
     {
-     "pinyin": "yǐ",
-     "hanzi": "椅",
-     "english": "chair",
+     "pinyin": "ǒ",
+     "hanzi": "哦",
+     "english": "o tone 3",
      "emoji": "",
-     "initial": "y",
-     "final": "ǐ",
+     "initial": "",
+     "final": "ǒ",
      "tiles": [
-      "y",
-      "ǐ"
+      "ǒ"
      ],
      "audio": "e3_R1z.mp3"
     },
     {
-     "pinyin": "wú",
+     "pinyin": "ú",
      "hanzi": "無",
-     "english": "none",
+     "english": "u tone 2",
      "emoji": "",
-     "initial": "w",
+     "initial": "",
      "final": "ú",
      "tiles": [
-      "w",
       "ú"
      ],
      "audio": "e3_R2xz.mp3"
@@ -2486,22 +2466,20 @@
    ],
    "tile_builds": [
     {
-     "pinyin": "yǐ",
-     "hanzi": "椅",
-     "english": "chair",
+     "pinyin": "ǒ",
+     "hanzi": "哦",
+     "english": "o tone 3",
      "tiles": [
-      "y",
-      "ǐ"
+      "ǒ"
      ],
      "distractor_tiles": [],
      "audio": "e3_R1z.mp3"
     },
     {
-     "pinyin": "wú",
+     "pinyin": "ú",
      "hanzi": "無",
-     "english": "none",
+     "english": "u tone 2",
      "tiles": [
-      "w",
       "ú"
      ],
      "distractor_tiles": [],
@@ -3510,19 +3488,6 @@
      "audio": "e4_R2xz.mp3"
     },
     {
-     "pinyin": "jiāyóu",
-     "hanzi": "加油",
-     "english": "Go for it!",
-     "emoji": "",
-     "initial": "j",
-     "final": "iāyóu",
-     "tiles": [
-      "j",
-      "iāyóu"
-     ],
-     "audio": "e4_pu_s.mp3"
-    },
-    {
      "pinyin": "mā",
      "hanzi": "媽",
      "english": "mum",
@@ -3575,27 +3540,25 @@
      "audio": "e4_pu_i3.mp3"
     },
     {
-     "pinyin": "yú",
-     "hanzi": "魚",
-     "english": "fish",
+     "pinyin": "ǘ",
+     "hanzi": "迂",
+     "english": "Mandarin ü",
      "emoji": "",
-     "initial": "y",
-     "final": "ú",
+     "initial": "",
+     "final": "ǘ",
      "tiles": [
-      "y",
-      "ú"
+      "ǘ"
      ],
      "audio": "e4_pu_i4.mp3"
     },
     {
-     "pinyin": "wǔ",
+     "pinyin": "ǔ",
      "hanzi": "五",
      "english": "five",
      "emoji": "",
-     "initial": "w",
+     "initial": "",
      "final": "ǔ",
      "tiles": [
-      "w",
       "ǔ"
      ],
      "audio": "e4_pu_i5.mp3"
@@ -3625,6 +3588,19 @@
       "ú"
      ],
      "audio": "e4_q8z.mp3"
+    },
+    {
+     "pinyin": "jiāyóu",
+     "hanzi": "加油",
+     "english": "Go for it!",
+     "emoji": "",
+     "initial": "j",
+     "final": "iāyóu",
+     "tiles": [
+      "j",
+      "iāyóu"
+     ],
+     "audio": "e4_pu_s.mp3"
     },
     {
      "pinyin": "Zàijiàn",
@@ -3667,8 +3643,7 @@
      "hanzi": "加油",
      "english": "Go for it!",
      "tiles": [
-      "j",
-      "iāyóu"
+      "jiāyóu"
      ],
      "distractor_tiles": [],
      "audio": "e4_pu_s.mp3"
@@ -3718,22 +3693,20 @@
      "audio": "e4_pu_i3.mp3"
     },
     {
-     "pinyin": "yú",
-     "hanzi": "魚",
-     "english": "fish",
+     "pinyin": "ǘ",
+     "hanzi": "迂",
+     "english": "Mandarin ü",
      "tiles": [
-      "y",
-      "ú"
+      "ǘ"
      ],
      "distractor_tiles": [],
      "audio": "e4_pu_i4.mp3"
     },
     {
-     "pinyin": "wǔ",
+     "pinyin": "ǔ",
      "hanzi": "五",
      "english": "five",
      "tiles": [
-      "w",
       "ǔ"
      ],
      "distractor_tiles": [],
@@ -5557,8 +5530,7 @@
      "hanzi": "加油",
      "english": "Go for it!",
      "tiles": [
-      "j",
-      "iāyóu"
+      "jiāyóu"
      ],
      "distractor_tiles": [],
      "audio": "e6_pu_s.mp3"
@@ -6509,8 +6481,7 @@
      "hanzi": "加油",
      "english": "Go for it!",
      "tiles": [
-      "j",
-      "iāyóu"
+      "jiāyóu"
      ],
      "distractor_tiles": [],
      "audio": "e7_pu_s.mp3"
@@ -7416,19 +7387,6 @@
      "audio": "e8_R2xz.mp3"
     },
     {
-     "pinyin": "jiāyóu",
-     "hanzi": "加油",
-     "english": "Go for it!",
-     "emoji": "",
-     "initial": "j",
-     "final": "iāyóu",
-     "tiles": [
-      "j",
-      "iāyóu"
-     ],
-     "audio": "e8_pu_s.mp3"
-    },
-    {
      "pinyin": "dà",
      "hanzi": "大",
      "english": "big",
@@ -7546,6 +7504,19 @@
      "audio": "e8_q4xz.mp3"
     },
     {
+     "pinyin": "jiāyóu",
+     "hanzi": "加油",
+     "english": "Go for it!",
+     "emoji": "",
+     "initial": "j",
+     "final": "iāyóu",
+     "tiles": [
+      "j",
+      "iāyóu"
+     ],
+     "audio": "e8_pu_s.mp3"
+    },
+    {
      "pinyin": "Zàijiàn",
      "hanzi": "再見",
      "english": "Goodbye!",
@@ -7586,8 +7557,7 @@
      "hanzi": "加油",
      "english": "Go for it!",
      "tiles": [
-      "j",
-      "iāyóu"
+      "jiāyóu"
      ],
      "distractor_tiles": [],
      "audio": "e8_pu_s.mp3"
@@ -8652,8 +8622,7 @@
      "hanzi": "加油",
      "english": "Go for it!",
      "tiles": [
-      "j",
-      "iāyóu"
+      "jiāyóu"
      ],
      "distractor_tiles": [],
      "audio": "e9_pu_s.mp3"
@@ -9593,8 +9562,7 @@
      "hanzi": "加油",
      "english": "Go for it!",
      "tiles": [
-      "j",
-      "iāyóu"
+      "jiāyóu"
      ],
      "distractor_tiles": [],
      "audio": "e10_pu_s.mp3"
