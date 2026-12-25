@@ -493,8 +493,8 @@
           "type": "sound_detective",
           "mouth_shape": "e",
           "badge": "Mouth Detective · 2/2",
-          "prompt_en": "Feel your lips! Which vowel uses a relaxed little smile with the back of your tongue up?",
-          "prompt_zh": "感覺吓嘴唇！邊個韻母係放鬆微笑、舌根向上？",
+          "prompt_en": "Feel your lips! Which vowel keeps your lips flat and relaxed, with the back of your tongue up?",
+          "prompt_zh": "感覺吓嘴唇！邊個韻母係嘴唇扁扁放鬆、舌根向上？",
           "prompt_audio": "e1_v5_q10a.mp3",
           "stimulus": {
             "kind": "none"
@@ -522,8 +522,8 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "e! Relaxed little smile with the back of your tongue raised!",
-          "explanation_short": "e = relaxed smile, back of tongue up",
+          "explanation_en": "e! Lips flat and relaxed, with the back of your tongue raised!",
+          "explanation_short": "e = lips flat and relaxed, back of tongue up",
           "explanation_audio": "e1_v5_q10b.mp3"
         },
         {
@@ -1904,9 +1904,9 @@
               "emoji": "👵"
             },
             {
-              "id": "fan",
-              "label": "fan",
-              "emoji": "🪭"
+              "id": "mum",
+              "label": "mā",
+              "emoji": "👩"
             }
           ],
           "answer_index": 1,
@@ -7796,7 +7796,7 @@
           "prompt_audio": "e9_q6L.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "zhī  chī  shī  ?"
+            "text": "zhì  chì  shì  ?"
           },
           "options": [
             {
@@ -9099,7 +9099,7 @@
           "prompt_audio": "e11_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "cǎo"
+            "text": "zǐ"
           },
           "options": [
             {
@@ -15113,7 +15113,7 @@
             "audio": "e17_R1z.mp3",
             "pinyin": "fàn",
             "hanzi": "飯",
-            "english": "rice"
+            "english": "meal"
           },
           "options": [
             {
@@ -15139,7 +15139,7 @@
           ],
           "answer_index": 0,
           "explanation_en": "fàn ends with a front-nose n sound: a-n!",
-          "explanation_short": "fàn = rice · 飯 (-an)",
+          "explanation_short": "fàn = meal · 飯 (-an)",
           "explanation_audio": "e17_R1x.mp3",
           "pause_s": 15.27,
           "answer_start_s": 24.58,
@@ -15879,7 +15879,7 @@
         {
           "pinyin": "fàn",
           "hanzi": "飯",
-          "english": "rice",
+          "english": "meal",
           "tiles": [
             "f",
             "àn"
@@ -16912,8 +16912,8 @@
       },
       "rule_tip": {
         "title": "Secret Rule: Two Tone-3s Together! (nǐ hǎo → ní hǎo)",
-        "en": "When two Tone-3 dipping words stand side-by-side (like nǐ hǎo or hěn hǎo), the first one lifts up to Tone 2 when we speak!",
-        "zh": "小貼士：兩個第三聲連埋一齊（例如 nǐ hǎo、hěn hǎo），前面嗰個會變讀第二聲（上聲變調）！"
+        "en": "When two Tone-3 dipping words stand side-by-side (like nǐ hǎo or hěn hǎo), the first one lifts up to Tone 2 when we speak! Family words like bàba, māma, yéye and nǎinai have a little secret too: the second syllable is a light, soft neutral tone (輕聲). Say it short and gentle!",
+        "zh": "小貼士：兩個第三聲連埋一齊（例如 nǐ hǎo、hěn hǎo），前面嗰個會變讀第二聲（上聲變調）！ 另外，bàba、māma、yéye、nǎinai 呢啲家人詞，第二個字係輕輕短短嘅輕聲，唔使讀到好重！"
       }
     }
   ]
