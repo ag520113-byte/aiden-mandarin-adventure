@@ -108,7 +108,7 @@
       "video": {
         "url": "",
         "url_note": "PLACEHOLDER: paste a direct, CORS-friendly .mp4 URL. If empty or not controllable, run practice-round fallback.",
-        "duration_s": 306.3,
+        "duration_s": 452.4,
         "hub_asset_name": "aidan-mandarin-ep1-v3.mp4",
         "local_file": "/workspace/aidan_mandarin_ep1_v3.mp4",
         "on_public_hub": true
@@ -155,10 +155,10 @@
           "explanation_en": "It's a! Open your mouth wide with your tongue low, like at the dentist.",
           "explanation_short": "a · Mouth WIDE open, tongue low · 嘴巴張大",
           "explanation_audio": "e1_q1b.mp3",
-          "pause_s": 226.05,
-          "answer_start_s": 230.75,
-          "resume_s": 236.43,
-          "timing_source": "script.py timeline.build()"
+          "pause_s": 208.27,
+          "answer_start_s": 211.12,
+          "resume_s": 216.93,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep1_q2",
@@ -202,7 +202,11 @@
           "answer_index": 1,
           "explanation_en": "It's o! Round your lips like a ring, like Aussie more or door.",
           "explanation_short": "o · Lips round like a ring · 嘴唇圓圓",
-          "explanation_audio": "e1_v5_q2b.mp3"
+          "explanation_audio": "e1_v5_q2b.mp3",
+          "pause_s": 228.29,
+          "answer_start_s": 231.14,
+          "resume_s": 236.9,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep1_q3",
@@ -211,8 +215,8 @@
           "type": "sound_detective",
           "mouth_shape": "e",
           "badge": "Vowel 3/6 · e",
-          "prompt_en": "Listen! Relax your mouth and smile gently with your lips open. Which vowel did you hear?",
-          "prompt_zh": "聽吓！嘴唇放鬆微微一笑、輕輕張開，係邊個韻母？",
+          "prompt_en": "Listen! Keep your lips flat and relaxed, with your lips open. Which vowel did you hear?",
+          "prompt_zh": "聽吓！嘴唇扁扁放鬆、輕輕張開，係邊個韻母？",
           "prompt_audio": "e1_v5_q3a.mp3",
           "stimulus": {
             "kind": "listen",
@@ -244,9 +248,13 @@
             }
           ],
           "answer_index": 2,
-          "explanation_en": "It's e! Relax your mouth, smile gently with lips open, and lift the back of your tongue.",
-          "explanation_short": "e · Relaxed gentle smile, lips open · 嘴唇放鬆微笑",
-          "explanation_audio": "e1_v5_q3b.mp3"
+          "explanation_en": "It's e! Keep your lips flat and relaxed, with your lips open, and lift the back of your tongue.",
+          "explanation_short": "e · Lips flat and relaxed, lips open · 嘴唇扁扁放鬆",
+          "explanation_audio": "e1_v5_q3b.mp3",
+          "pause_s": 249.35,
+          "answer_start_s": 252.2,
+          "resume_s": 259.62,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep1_q4",
@@ -288,7 +296,11 @@
           "answer_index": 2,
           "explanation_en": "It's i! Big wide cheesy smile with your teeth close together, like bee!",
           "explanation_short": "i · Big wide smile, teeth close · 笑到大大",
-          "explanation_audio": "e1_q3b.mp3"
+          "explanation_audio": "e1_q3b.mp3",
+          "pause_s": 265.93,
+          "answer_start_s": 268.78,
+          "resume_s": 274.91,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep1_q5",
@@ -332,7 +344,11 @@
           "answer_index": 3,
           "explanation_en": "It's u! Push your lips forward into a tiny round oo, like kangaroo!",
           "explanation_short": "u · Lips pushed forward, tiny round oo · 嘴唇前突",
-          "explanation_audio": "e1_v5_q5b.mp3"
+          "explanation_audio": "e1_v5_q5b.mp3",
+          "pause_s": 286.93,
+          "answer_start_s": 289.78,
+          "resume_s": 295.93,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep1_q6",
@@ -376,7 +392,11 @@
           "answer_index": 2,
           "explanation_en": "It's ü! Say ee, keep your tongue still, and round your lips into a tiny O!",
           "explanation_short": "ü · Say 'ee', keep tongue still, round lips · 先讀 ee 再嘟圓",
-          "explanation_audio": "e1_v5_q6b.mp3"
+          "explanation_audio": "e1_v5_q6b.mp3",
+          "pause_s": 310.49,
+          "answer_start_s": 313.34,
+          "resume_s": 320.6,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep1_q7",
@@ -410,7 +430,11 @@
           "answer_index": 0,
           "explanation_en": "Door A! ī uses a big wide smile, while ū pushes your lips forward.",
           "explanation_short": "A = ī (wide smile) · B = ū (round lips)",
-          "explanation_audio": "e1_v5_q7b.mp3"
+          "explanation_audio": "e1_v5_q7b.mp3",
+          "pause_s": 331.41,
+          "answer_start_s": 334.26,
+          "resume_s": 340.54,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep1_q8",
@@ -444,7 +468,11 @@
           "answer_index": 1,
           "explanation_en": "Door B! For ü, start with ee and round your lips without moving your tongue.",
           "explanation_short": "B = ü (ee + tiny round lips)",
-          "explanation_audio": "e1_v5_q8b.mp3"
+          "explanation_audio": "e1_v5_q8b.mp3",
+          "pause_s": 352.64,
+          "answer_start_s": 355.49,
+          "resume_s": 362.36,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep1_q9",
@@ -484,7 +512,11 @@
           "answer_index": 3,
           "explanation_en": "u! Push your lips forward into a tiny round 'oo'!",
           "explanation_short": "u = tiny round forward lips",
-          "explanation_audio": "e1_v5_q9b.mp3"
+          "explanation_audio": "e1_v5_q9b.mp3",
+          "pause_s": 371.07,
+          "answer_start_s": 373.92,
+          "resume_s": 378.75,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep1_q10",
@@ -524,7 +556,11 @@
           "answer_index": 1,
           "explanation_en": "e! Lips flat and relaxed, with the back of your tongue raised!",
           "explanation_short": "e = lips flat and relaxed, back of tongue up",
-          "explanation_audio": "e1_v5_q10b.mp3"
+          "explanation_audio": "e1_v5_q10b.mp3",
+          "pause_s": 387.8,
+          "answer_start_s": 390.65,
+          "resume_s": 395.89,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep1_q11",
@@ -533,8 +569,8 @@
           "type": "door_ab",
           "mouth_shape": "e",
           "badge": "Level Up · o vs e",
-          "prompt_en": "Level up! Which one has relaxed smiling lips for e, NOT round lips for o: A or B?",
-          "prompt_zh": "升級！邊個係嘴唇放鬆微笑嘅 e，唔係圓嘴 o：A 定 B？",
+          "prompt_en": "Level up! Which one has lips flat and relaxed for e, NOT round lips for o: A or B?",
+          "prompt_zh": "升級！邊個係嘴唇扁扁放鬆嘅 e，唔係圓嘴 o：A 定 B？",
           "prompt_audio": "e1_v5_q11a.mp3",
           "stimulus": {
             "kind": "listen",
@@ -552,13 +588,17 @@
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "ē (relaxed smile)"
+              "reveal_label": "ē (lips flat and relaxed)"
             }
           ],
           "answer_index": 1,
-          "explanation_en": "Door B! For e, relax your mouth and smile gently with your lips open.",
-          "explanation_short": "B = e (relaxed gentle smile)",
-          "explanation_audio": "e1_v5_q11b.mp3"
+          "explanation_en": "Door B! For e, keep your lips flat and relaxed, with your lips open.",
+          "explanation_short": "B = e (lips flat and relaxed)",
+          "explanation_audio": "e1_v5_q11b.mp3",
+          "pause_s": 407.52,
+          "answer_start_s": 410.37,
+          "resume_s": 416.89,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep1_q12",
@@ -599,7 +639,11 @@
           "answer_index": 3,
           "explanation_en": "ü! You just unlocked all six Mandarin simple vowels: a, o, e, i, u, ü!",
           "explanation_short": "a · o · e · i · u · ü — all 6 unlocked!",
-          "explanation_audio": "e1_v5_q12b.mp3"
+          "explanation_audio": "e1_v5_q12b.mp3",
+          "pause_s": 426.6,
+          "answer_start_s": 429.45,
+          "resume_s": 437.69,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         }
       ],
       "vocab": [
@@ -735,7 +779,7 @@
       "video": {
         "url": "",
         "url_note": "PLACEHOLDER: paste a direct, CORS-friendly .mp4 URL. If empty or not controllable, run practice-round fallback.",
-        "duration_s": 428.3,
+        "duration_s": 477.1,
         "hub_asset_name": "aidan-mandarin-ep2.mp4",
         "local_file": "/workspace/aidan_mandarin_ep2.mp4",
         "on_public_hub": true
@@ -781,10 +825,10 @@
           "explanation_en": "It's o! Round your lips like a ring, like door!",
           "explanation_short": "o · Lips round like a ring · 嘴唇圓圓",
           "explanation_audio": "e2_R1x.mp3",
-          "pause_s": 41.61,
-          "answer_start_s": 51.04,
-          "resume_s": 55.55,
-          "timing_source": "script.py timeline.build()",
+          "pause_s": 42.26,
+          "answer_start_s": 51.94,
+          "resume_s": 56.55,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "o"
         },
         {
@@ -819,10 +863,10 @@
           "explanation_en": "Door A! ā opens your mouth wide, while ō makes round lips like a ring!",
           "explanation_short": "A = ā (wide open) · B = ō (round ring)",
           "explanation_audio": "e2_R2x.mp3",
-          "pause_s": 60.11,
-          "answer_start_s": 72.3,
-          "resume_s": 76.71,
-          "timing_source": "script.py timeline.build()",
+          "pause_s": 68.69,
+          "answer_start_s": 77.9,
+          "resume_s": 84.35,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "feel"
         },
         {
@@ -871,10 +915,10 @@
           "explanation_en": "It dips down low, then comes up. So it's tone three!",
           "explanation_short": "Dips low, then up = Tone 3 · 沉落再上",
           "explanation_audio": "e2_q1x.mp3",
-          "pause_s": 205.32,
-          "answer_start_s": 216.38,
-          "resume_s": 221.37,
-          "timing_source": "script.py timeline.build()"
+          "pause_s": 233.43,
+          "answer_start_s": 241.79,
+          "resume_s": 246.93,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep2_q1L",
@@ -908,10 +952,10 @@
           "explanation_en": "Door A! Tone 2 rises up like a question, while Tone 3 dips down low.",
           "explanation_short": "A = í (rises) · B = ǐ (dips)",
           "explanation_audio": "e2_q1la.mp3",
-          "pause_s": 226.07,
-          "answer_start_s": 230.52,
-          "resume_s": 235.69,
-          "timing_source": "script.py timeline.build()"
+          "pause_s": 253.09,
+          "answer_start_s": 255.94,
+          "resume_s": 262.75,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep2_q2",
@@ -959,10 +1003,10 @@
           "explanation_en": "It climbs up like a question! Tone 2: ǘ!",
           "explanation_short": "Tone 2 · climbs up · 第二聲上升",
           "explanation_audio": "e2_q2x.mp3",
-          "pause_s": 240.13,
-          "answer_start_s": 250.97,
-          "resume_s": 256.2,
-          "timing_source": "script.py timeline.build()"
+          "pause_s": 269.79,
+          "answer_start_s": 278.38,
+          "resume_s": 282.91,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep2_q2L",
@@ -1006,10 +1050,10 @@
           "explanation_en": "It's ü! Say ee, keep your tongue still, and round your lips into a tiny O!",
           "explanation_short": "ü · Say 'ee', keep tongue still, round lips · 先讀 ee 再嘟圓",
           "explanation_audio": "e2_q2la.mp3",
-          "pause_s": 261.13,
-          "answer_start_s": 264.33,
-          "resume_s": 268.72,
-          "timing_source": "script.py timeline.build()",
+          "pause_s": 288.16,
+          "answer_start_s": 291.01,
+          "resume_s": 298.27,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "feel"
         },
         {
@@ -1058,10 +1102,10 @@
           "explanation_en": "Yes, it dips down low and bounces back up! Tone 3: ǔ!",
           "explanation_short": "Tone 3 · dips low · 第三聲落再上",
           "explanation_audio": "e2_q3x.mp3",
-          "pause_s": 273.79,
-          "answer_start_s": 284.94,
-          "resume_s": 289.45,
-          "timing_source": "script.py timeline.build()"
+          "pause_s": 306.06,
+          "answer_start_s": 315.58,
+          "resume_s": 321.5,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep2_q3L",
@@ -1095,10 +1139,10 @@
           "explanation_en": "Door B! Tone 3 dips down low like a valley, while Tone 2 rises up.",
           "explanation_short": "A = ú (rises) · B = ǔ (dips)",
           "explanation_audio": "e2_q3la.mp3",
-          "pause_s": 293.96,
-          "answer_start_s": 298.42,
-          "resume_s": 304.52,
-          "timing_source": "script.py timeline.build()"
+          "pause_s": 328.38,
+          "answer_start_s": 331.23,
+          "resume_s": 337.77,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep2_q4",
@@ -1143,10 +1187,10 @@
           "explanation_en": "It starts high and slides down. Tone four: è, hungry!",
           "explanation_short": "Mark slides DOWN = Tone 4 · 符號向下",
           "explanation_audio": "e2_q4x.mp3",
-          "pause_s": 312.33,
-          "answer_start_s": 325.1,
-          "resume_s": 331.32,
-          "timing_source": "script.py timeline.build()"
+          "pause_s": 346.19,
+          "answer_start_s": 358.6,
+          "resume_s": 364.88,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep2_q4L",
@@ -1180,10 +1224,10 @@
           "explanation_en": "Door A! Tone 2 rises up like a question, while Tone 4 drops sharply down.",
           "explanation_short": "A = é (Tone 2) · B = è (Tone 4)",
           "explanation_audio": "e2_q4la.mp3",
-          "pause_s": 335.59,
-          "answer_start_s": 340.07,
-          "resume_s": 346.61,
-          "timing_source": "script.py timeline.build()"
+          "pause_s": 373.57,
+          "answer_start_s": 376.42,
+          "resume_s": 383.57,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep2_q5",
@@ -1231,10 +1275,10 @@
           "explanation_en": "It stays flat and high, like a robot! Tone 1: ī!",
           "explanation_short": "Tone 1 · flat & high · 第一聲高平",
           "explanation_audio": "e2_q5x.mp3",
-          "pause_s": 351.1,
-          "answer_start_s": 362.19,
-          "resume_s": 367.61,
-          "timing_source": "script.py timeline.build()"
+          "pause_s": 390.72,
+          "answer_start_s": 399.5,
+          "resume_s": 405.0,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep2_q5L",
@@ -1268,10 +1312,10 @@
           "explanation_en": "Door B! Tone 2 climbs up like a question, while Tone 1 stays flat and high.",
           "explanation_short": "A = ī (flat) · B = í (rises)",
           "explanation_audio": "e2_q5la.mp3",
-          "pause_s": 372.64,
-          "answer_start_s": 377.05,
-          "resume_s": 381.16,
-          "timing_source": "script.py timeline.build()"
+          "pause_s": 411.43,
+          "answer_start_s": 414.28,
+          "resume_s": 421.37,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep2_q6",
@@ -1315,10 +1359,10 @@
           "explanation_en": "Say ee with tiny round lips, and dip low: Tone 3, ǚ!",
           "explanation_short": "ü + Tone 3 dip = ǚ",
           "explanation_audio": "e2_q6x.mp3",
-          "pause_s": 386.95,
-          "answer_start_s": 396.47,
-          "resume_s": 400.91,
-          "timing_source": "script.py timeline.build()",
+          "pause_s": 429.81,
+          "answer_start_s": 437.03,
+          "resume_s": 442.31,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "iu"
         },
         {
@@ -1360,10 +1404,10 @@
           "explanation_en": "à! Tone 4 drops sharply down, finishing all four tones: 1, 2, 3, 4!",
           "explanation_short": "ā (1) · á (2) · ǎ (3) · à (4)",
           "explanation_audio": "e2_q6la.mp3",
-          "pause_s": 404.46,
-          "answer_start_s": 407.66,
-          "resume_s": 411.58,
-          "timing_source": "script.py timeline.build()"
+          "pause_s": 448.81,
+          "answer_start_s": 451.66,
+          "resume_s": 460.03,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         }
       ],
       "vocab": [
@@ -2360,7 +2404,7 @@
       "video": {
         "url": "",
         "url_note": "PLACEHOLDER: paste a direct, CORS-friendly .mp4 URL. If empty or not controllable, run practice-round fallback.",
-        "duration_s": 310.6,
+        "duration_s": 422.7,
         "hub_asset_name": "aiden-mandarin-ep4.mp4",
         "local_file": "/workspace/aidan-mandarin/ep4/ep4_v1/aiden_mandarin_ep4_v1.mp4",
         "on_public_hub": true
@@ -2408,10 +2452,10 @@
           "explanation_en": "It's m, because your lips hum: mǎ, horse!",
           "explanation_short": "Humming lips = m · 哼 mmm",
           "explanation_audio": "e4_R1x.mp3",
-          "pause_s": 20.38,
-          "answer_start_s": 29.59,
-          "resume_s": 32.92,
-          "timing_source": "subs.srt"
+          "pause_s": 28.49,
+          "answer_start_s": 36.05,
+          "resume_s": 39.88,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_R2",
@@ -2452,10 +2496,10 @@
           "explanation_en": "It's hair, because fà means hair!",
           "explanation_short": "fà = hair 髮",
           "explanation_audio": "e4_R2x.mp3",
-          "pause_s": 36.68,
-          "answer_start_s": 43.24,
-          "resume_s": 46.7,
-          "timing_source": "subs.srt"
+          "pause_s": 41.96,
+          "answer_start_s": 51.06,
+          "resume_s": 54.48,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q1",
@@ -2499,10 +2543,10 @@
           "explanation_en": "It's e! Relax your mouth and smile gently with your lips open.",
           "explanation_short": "e · Relaxed gentle smile · 嘴唇放鬆微笑",
           "explanation_audio": "e4_q1x.mp3",
-          "pause_s": 113.24,
-          "answer_start_s": 119.28,
-          "resume_s": 122.46,
-          "timing_source": "subs.srt",
+          "pause_s": 132.3,
+          "answer_start_s": 141.77,
+          "resume_s": 147.32,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "e"
         },
         {
@@ -2545,10 +2589,10 @@
           "explanation_en": "bà! Gentle b plus wide-open a, dropping down in Tone 4: bà means dad!",
           "explanation_short": "bà · dad · 爸爸",
           "explanation_audio": "e4_q1la.mp3",
-          "pause_s": 127.17,
-          "answer_start_s": 127.87,
-          "resume_s": 130.24,
-          "timing_source": "subs.srt"
+          "pause_s": 150.75,
+          "answer_start_s": 153.6,
+          "resume_s": 161.4,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q2",
@@ -2592,10 +2636,10 @@
           "explanation_en": "It's o! Lips round like a ring, like Aussie more!",
           "explanation_short": "o · Lips round like a ring · 嘴唇圓圓",
           "explanation_audio": "e4_q2x.mp3",
-          "pause_s": 132.32,
-          "answer_start_s": 141.81,
-          "resume_s": 145.48,
-          "timing_source": "subs.srt",
+          "pause_s": 171.77,
+          "answer_start_s": 180.87,
+          "resume_s": 185.73,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "o"
         },
         {
@@ -2644,10 +2688,10 @@
           "explanation_en": "Tone 2! It climbs up like a question: ó!",
           "explanation_short": "Tone 2 · climbs up · 第二聲",
           "explanation_audio": "e4_q2la.mp3",
-          "pause_s": 147.88,
-          "answer_start_s": 151.42,
-          "resume_s": 154.51,
-          "timing_source": "subs.srt"
+          "pause_s": 191.38,
+          "answer_start_s": 194.23,
+          "resume_s": 198.88,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q3",
@@ -2691,10 +2735,10 @@
           "explanation_en": "It's b! Only a tiny, gentle breath — no big puff of air: bā, eight!",
           "explanation_short": "b · gentle breath · 輕輕少少氣",
           "explanation_audio": "e4_q3x.mp3",
-          "pause_s": 157.02,
-          "answer_start_s": 165.52,
-          "resume_s": 168.86,
-          "timing_source": "subs.srt",
+          "pause_s": 206.38,
+          "answer_start_s": 216.63,
+          "resume_s": 223.67,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "gentle"
         },
         {
@@ -2735,10 +2779,10 @@
           "explanation_en": "Granny! pó means granny.",
           "explanation_short": "Granny! pó means granny.",
           "explanation_audio": "e4_q3la.mp3",
-          "pause_s": 173.27,
-          "answer_start_s": 173.97,
-          "resume_s": 176.28,
-          "timing_source": "subs.srt"
+          "pause_s": 227.0,
+          "answer_start_s": 229.85,
+          "resume_s": 233.04,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q4",
@@ -2783,10 +2827,10 @@
           "explanation_en": "The little V mark dips down and comes back up! That's Tone 3: ǔ!",
           "explanation_short": "Tone 3 · dips low · 第三聲",
           "explanation_audio": "e4_q4x.mp3",
-          "pause_s": 181.93,
-          "answer_start_s": 188.03,
-          "resume_s": 192.48,
-          "timing_source": "subs.srt"
+          "pause_s": 240.6,
+          "answer_start_s": 250.17,
+          "resume_s": 256.89,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q4L",
@@ -2820,10 +2864,10 @@
           "explanation_en": "Door B! bǎ dips down low in Tone 3, while bá climbs up in Tone 2.",
           "explanation_short": "A = bá (Tone 2) · B = bǎ (Tone 3)",
           "explanation_audio": "e4_q4la.mp3",
-          "pause_s": 195.61,
-          "answer_start_s": 199.91,
-          "resume_s": 202.6,
-          "timing_source": "subs.srt"
+          "pause_s": 265.46,
+          "answer_start_s": 268.31,
+          "resume_s": 275.66,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q5",
@@ -2867,10 +2911,10 @@
           "explanation_en": "It's rice, because mǐ is m plus a smiley ǐ!",
           "explanation_short": "m + ǐ = mǐ = rice 米",
           "explanation_audio": "e4_q5x.mp3",
-          "pause_s": 205.34,
-          "answer_start_s": 214.74,
-          "resume_s": 217.48,
-          "timing_source": "subs.srt"
+          "pause_s": 283.18,
+          "answer_start_s": 291.76,
+          "resume_s": 296.09,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q5L",
@@ -2918,10 +2962,10 @@
           "explanation_en": "Tone three! It dips down low.",
           "explanation_short": "Tone three! It dips down low.",
           "explanation_audio": "e4_q5la.mp3",
-          "pause_s": 219.38,
-          "answer_start_s": 222.96,
-          "resume_s": 225.46,
-          "timing_source": "subs.srt"
+          "pause_s": 300.19,
+          "answer_start_s": 303.04,
+          "resume_s": 306.72,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q6",
@@ -2962,10 +3006,10 @@
           "explanation_en": "It's bü, because b, p, m and f never team up with ü!",
           "explanation_short": "b, p, m, f never go with ü",
           "explanation_audio": "e4_q6x.mp3",
-          "pause_s": 231.56,
-          "answer_start_s": 238.12,
-          "resume_s": 242.2,
-          "timing_source": "subs.srt"
+          "pause_s": 313.47,
+          "answer_start_s": 323.79,
+          "resume_s": 328.45,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q6L",
@@ -3005,10 +3049,10 @@
           "explanation_en": "mü is NOT real! Remember, b, p, m, f can never join with ü!",
           "explanation_short": "b, p, m, f never join ü!",
           "explanation_audio": "e4_q6la.mp3",
-          "pause_s": 246.97,
-          "answer_start_s": 247.68,
-          "resume_s": 250.38,
-          "timing_source": "subs.srt"
+          "pause_s": 333.0,
+          "answer_start_s": 335.85,
+          "resume_s": 342.59,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q7",
@@ -3056,10 +3100,10 @@
           "explanation_en": "It chops down. Tone four: bà, dad!",
           "explanation_short": "Chops DOWN = Tone 4 · 斬落嚟",
           "explanation_audio": "e4_q7x.mp3",
-          "pause_s": 252.53,
-          "answer_start_s": 260.67,
-          "resume_s": 263.55,
-          "timing_source": "subs.srt"
+          "pause_s": 349.87,
+          "answer_start_s": 356.21,
+          "resume_s": 361.07,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q7L",
@@ -3103,10 +3147,10 @@
           "explanation_en": "fú means good luck!",
           "explanation_short": "fú = good luck · 福",
           "explanation_audio": "e4_q7la.mp3",
-          "pause_s": 267.77,
-          "answer_start_s": 268.47,
-          "resume_s": 272.38,
-          "timing_source": "subs.srt"
+          "pause_s": 364.35,
+          "answer_start_s": 367.2,
+          "resume_s": 368.77,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q8",
@@ -3150,10 +3194,10 @@
           "explanation_en": "pà! Big puff p, wide-open a, and sharp Tone 4 drop: pà means scared!",
           "explanation_short": "p (big puff) + à (Tone 4) = pà",
           "explanation_audio": "e4_q8x.mp3",
-          "pause_s": 276.61,
-          "answer_start_s": 287.84,
-          "resume_s": 290.99,
-          "timing_source": "subs.srt"
+          "pause_s": 378.73,
+          "answer_start_s": 388.39,
+          "resume_s": 396.01,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep4_q8L",
@@ -3194,10 +3238,10 @@
           "explanation_en": "ò! Tone 4 drops sharply down, finishing the 4-tone pattern!",
           "explanation_short": "ō · ó · ǒ · ò",
           "explanation_audio": "e4_q8la.mp3",
-          "pause_s": 296.94,
-          "answer_start_s": 297.64,
-          "resume_s": 301.57,
-          "timing_source": "subs.srt"
+          "pause_s": 401.71,
+          "answer_start_s": 404.56,
+          "resume_s": 410.63,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         }
       ],
       "vocab": [
@@ -6097,7 +6141,7 @@
       "video": {
         "url": "",
         "url_note": "PLACEHOLDER: paste a direct, CORS-friendly .mp4 URL. If empty or not controllable, run practice-round fallback.",
-        "duration_s": 314.9,
+        "duration_s": 402.3,
         "hub_asset_name": "aiden-mandarin-ep8.mp4",
         "local_file": "/workspace/aidan-mandarin/ep8/ep8_v1/aiden_mandarin_ep8_v1.mp4",
         "on_public_hub": true
@@ -6145,10 +6189,10 @@
           "explanation_en": "It's x, a smiley whisper: xǐ, wash!",
           "explanation_short": "Smiley whisper = x",
           "explanation_audio": "e8_R1x.mp3",
-          "pause_s": 22.29,
-          "answer_start_s": 31.71,
-          "resume_s": 35.16,
-          "timing_source": "subs.srt"
+          "pause_s": 31.91,
+          "answer_start_s": 39.91,
+          "resume_s": 43.9,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_R2",
@@ -6189,10 +6233,10 @@
           "explanation_en": "xǐ means wash! Soft smiling x plus i in Tone 3!",
           "explanation_short": "xǐ · wash · 洗",
           "explanation_audio": "e8_R2x.mp3",
-          "pause_s": 38.96,
-          "answer_start_s": 45.3,
-          "resume_s": 48.71,
-          "timing_source": "subs.srt"
+          "pause_s": 45.88,
+          "answer_start_s": 55.59,
+          "resume_s": 62.04,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q1",
@@ -6236,10 +6280,10 @@
           "explanation_en": "Soft breath! d as in dù, tummy!",
           "explanation_short": "dù = tummy · 肚",
           "explanation_audio": "e8_q1x.mp3",
-          "pause_s": 112.74,
-          "answer_start_s": 121.39,
-          "resume_s": 124.91,
-          "timing_source": "subs.srt",
+          "pause_s": 135.83,
+          "answer_start_s": 144.75,
+          "resume_s": 148.79,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "gentle"
         },
         {
@@ -6280,10 +6324,10 @@
           "explanation_en": "The tummy! dù means tummy.",
           "explanation_short": "The tummy! dù means tummy.",
           "explanation_audio": "e8_q1la.mp3",
-          "pause_s": 129.19,
-          "answer_start_s": 129.89,
-          "resume_s": 132.35,
-          "timing_source": "subs.srt"
+          "pause_s": 152.09,
+          "answer_start_s": 154.94,
+          "resume_s": 158.19,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q2",
@@ -6327,10 +6371,10 @@
           "explanation_en": "It buzzes, so it's n: nǐ, you!",
           "explanation_short": "Nose buzzes = n",
           "explanation_audio": "e8_q2x.mp3",
-          "pause_s": 134.38,
-          "answer_start_s": 143.9,
-          "resume_s": 146.25,
-          "timing_source": "subs.srt"
+          "pause_s": 165.36,
+          "answer_start_s": 173.87,
+          "resume_s": 177.29,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q2L",
@@ -6364,10 +6408,10 @@
           "explanation_en": "B! lǜ has no nose buzz. lǜ is green.",
           "explanation_short": "B! lǜ has no nose buzz. lǜ is green.",
           "explanation_audio": "e8_q2la.mp3",
-          "pause_s": 149.26,
-          "answer_start_s": 153.5,
-          "resume_s": 156.91,
-          "timing_source": "subs.srt"
+          "pause_s": 183.22,
+          "answer_start_s": 186.07,
+          "resume_s": 191.76,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q3",
@@ -6411,10 +6455,10 @@
           "explanation_en": "Tiny puff, from the back: g! gǔ, drum.",
           "explanation_short": "Back of tongue + tiny puff = g",
           "explanation_audio": "e8_q3x.mp3",
-          "pause_s": 159.69,
-          "answer_start_s": 168.84,
-          "resume_s": 172.01,
-          "timing_source": "subs.srt",
+          "pause_s": 199.25,
+          "answer_start_s": 208.06,
+          "resume_s": 213.38,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "gentle"
         },
         {
@@ -6463,10 +6507,10 @@
           "explanation_en": "Tone three! gǔ dips down low.",
           "explanation_short": "Tone three! gǔ dips down low.",
           "explanation_audio": "e8_q3la.mp3",
-          "pause_s": 174.53,
-          "answer_start_s": 178.13,
-          "resume_s": 180.83,
-          "timing_source": "subs.srt"
+          "pause_s": 219.06,
+          "answer_start_s": 221.91,
+          "resume_s": 225.92,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q4",
@@ -6508,10 +6552,10 @@
           "explanation_en": "A foggy-window breath, so it's hǔ!",
           "explanation_short": "Breathy throat sound = h",
           "explanation_audio": "e8_q4x.mp3",
-          "pause_s": 185.77,
-          "answer_start_s": 192.24,
-          "resume_s": 195.11,
-          "timing_source": "subs.srt"
+          "pause_s": 231.39,
+          "answer_start_s": 240.4,
+          "resume_s": 243.8,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q4L",
@@ -6552,10 +6596,10 @@
           "explanation_en": "hē means drink!",
           "explanation_short": "hē = drink · 喝",
           "explanation_audio": "e8_q4la.mp3",
-          "pause_s": 199.93,
-          "answer_start_s": 200.62,
-          "resume_s": 203.75,
-          "timing_source": "subs.srt"
+          "pause_s": 247.11,
+          "answer_start_s": 249.96,
+          "resume_s": 251.25,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q5",
@@ -6599,10 +6643,10 @@
           "explanation_en": "A smile and a tiny puff: j! jī, chicken.",
           "explanation_short": "Smile + tiny puff = j",
           "explanation_audio": "e8_q5x.mp3",
-          "pause_s": 205.84,
-          "answer_start_s": 214.53,
-          "resume_s": 218.11,
-          "timing_source": "subs.srt",
+          "pause_s": 258.65,
+          "answer_start_s": 265.81,
+          "resume_s": 270.82,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "gentle"
         },
         {
@@ -6637,10 +6681,10 @@
           "explanation_en": "Door A! xī starts with soft smiling x, while jī starts with j!",
           "explanation_short": "A = xī · B = jī",
           "explanation_audio": "e8_q5la.mp3",
-          "pause_s": 221.23,
-          "answer_start_s": 225.53,
-          "resume_s": 229.23,
-          "timing_source": "subs.srt"
+          "pause_s": 278.1,
+          "answer_start_s": 280.95,
+          "resume_s": 287.76,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q6",
@@ -6678,10 +6722,10 @@
           "explanation_en": "lǜ is real! Only n and l keep the two dots with ü!",
           "explanation_short": "lǜ = green · 綠",
           "explanation_audio": "e8_q6x.mp3",
-          "pause_s": 235.72,
-          "answer_start_s": 240.78,
-          "resume_s": 244.42,
-          "timing_source": "subs.srt"
+          "pause_s": 294.76,
+          "answer_start_s": 303.35,
+          "resume_s": 308.73,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q6L",
@@ -6721,10 +6765,10 @@
           "explanation_en": "jü! After j, q and x, the dots run away. We write jú.",
           "explanation_short": "jü! After j, q and x, the dots run away. We write jú.",
           "explanation_audio": "e8_q6la.mp3",
-          "pause_s": 248.88,
-          "answer_start_s": 249.57,
-          "resume_s": 254.69,
-          "timing_source": "subs.srt"
+          "pause_s": 312.24,
+          "answer_start_s": 315.09,
+          "resume_s": 322.36,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q7",
@@ -6769,10 +6813,10 @@
           "explanation_en": "It's tone four, because the mark chops down!",
           "explanation_short": "Mark goes down = Tone 4",
           "explanation_audio": "e8_q7x.mp3",
-          "pause_s": 260.69,
-          "answer_start_s": 266.05,
-          "resume_s": 269.48,
-          "timing_source": "subs.srt"
+          "pause_s": 330.0,
+          "answer_start_s": 337.67,
+          "resume_s": 341.71,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q7L",
@@ -6812,10 +6856,10 @@
           "explanation_en": "xīguā is watermelon! Yum!",
           "explanation_short": "xīguā · watermelon · 西瓜",
           "explanation_audio": "e8_q7la.mp3",
-          "pause_s": 273.85,
-          "answer_start_s": 274.55,
-          "resume_s": 277.18,
-          "timing_source": "subs.srt"
+          "pause_s": 345.35,
+          "answer_start_s": 348.2,
+          "resume_s": 351.79,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q8",
@@ -6859,10 +6903,10 @@
           "explanation_en": "Big puff and chops down: kù, cool!",
           "explanation_short": "Big puff k + chop down = kù",
           "explanation_audio": "e8_q8x.mp3",
-          "pause_s": 280.77,
-          "answer_start_s": 290.38,
-          "resume_s": 292.84,
-          "timing_source": "subs.srt"
+          "pause_s": 360.88,
+          "answer_start_s": 369.03,
+          "resume_s": 372.22,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep8_q8L",
@@ -6903,10 +6947,10 @@
           "explanation_en": "lā! d, t, n, l, the tongue-tip team.",
           "explanation_short": "lā! d, t, n, l, the tongue-tip team.",
           "explanation_audio": "e8_q8la.mp3",
-          "pause_s": 299.57,
-          "answer_start_s": 300.27,
-          "resume_s": 303.8,
-          "timing_source": "subs.srt"
+          "pause_s": 379.35,
+          "answer_start_s": 382.2,
+          "resume_s": 387.13,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         }
       ],
       "vocab": [
@@ -7203,7 +7247,7 @@
       "video": {
         "url": "",
         "url_note": "PLACEHOLDER: paste a direct, CORS-friendly .mp4 URL. If empty or not controllable, run practice-round fallback.",
-        "duration_s": 384.9,
+        "duration_s": 478.0,
         "hub_asset_name": "aiden-mandarin-ep9.mp4",
         "local_file": "/workspace/aidan-mandarin/ep9/ep9_v1/aiden_mandarin_ep9_v1.mp4",
         "on_public_hub": true
@@ -7251,10 +7295,10 @@
           "explanation_en": "It flies, so it's q: qī, seven!",
           "explanation_short": "Smile + BIG puff = q",
           "explanation_audio": "e9_R1x.mp3",
-          "pause_s": 14.41,
-          "answer_start_s": 23.36,
-          "resume_s": 25.94,
-          "timing_source": "subs.srt",
+          "pause_s": 24.32,
+          "answer_start_s": 31.55,
+          "resume_s": 34.93,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "puff"
         },
         {
@@ -7296,10 +7340,10 @@
           "explanation_en": "The drum, because gǔ means drum!",
           "explanation_short": "gǔ = drum 鼓",
           "explanation_audio": "e9_R2x.mp3",
-          "pause_s": 29.52,
-          "answer_start_s": 35.37,
-          "resume_s": 38.71,
-          "timing_source": "subs.srt"
+          "pause_s": 37.01,
+          "answer_start_s": 45.68,
+          "resume_s": 49.04,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep9_q1",
@@ -7343,10 +7387,10 @@
           "explanation_en": "It flew! Curl and a big puff, so it's ch: chī, eat!",
           "explanation_short": "Curl + BIG puff = ch",
           "explanation_audio": "e9_q1x.mp3",
-          "pause_s": 232.13,
-          "answer_start_s": 240.64,
-          "resume_s": 244.5,
-          "timing_source": "subs.srt",
+          "pause_s": 276.57,
+          "answer_start_s": 284.48,
+          "resume_s": 290.5,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "puff"
         },
         {
@@ -7381,10 +7425,10 @@
           "explanation_en": "B! zhū has only a tiny puff. zhū is pig.",
           "explanation_short": "B! zhū has only a tiny puff. zhū is pig.",
           "explanation_audio": "e9_q1la.mp3",
-          "pause_s": 247.71,
-          "answer_start_s": 251.99,
-          "resume_s": 255.69,
-          "timing_source": "subs.srt"
+          "pause_s": 296.44,
+          "answer_start_s": 299.29,
+          "resume_s": 305.09,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep9_q2",
@@ -7432,10 +7476,10 @@
           "explanation_en": "High and flat, like a robot. Tone one: shū, book!",
           "explanation_short": "High and flat = Tone 1",
           "explanation_audio": "e9_q2x.mp3",
-          "pause_s": 257.8,
-          "answer_start_s": 266.39,
-          "resume_s": 270.09,
-          "timing_source": "subs.srt"
+          "pause_s": 312.45,
+          "answer_start_s": 318.87,
+          "resume_s": 324.24,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep9_q2L",
@@ -7475,10 +7519,10 @@
           "explanation_en": "The book! shū means book.",
           "explanation_short": "The book! shū means book.",
           "explanation_audio": "e9_q2la.mp3",
-          "pause_s": 274.25,
-          "answer_start_s": 274.95,
-          "resume_s": 277.1,
-          "timing_source": "subs.srt"
+          "pause_s": 327.58,
+          "answer_start_s": 330.43,
+          "resume_s": 333.41,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep9_q3",
@@ -7520,10 +7564,10 @@
           "explanation_en": "Curl and a tiny puff, so it's zhū!",
           "explanation_short": "Curly + tiny puff = zh",
           "explanation_audio": "e9_q3x.mp3",
-          "pause_s": 282,
-          "answer_start_s": 287.86,
-          "resume_s": 291.45,
-          "timing_source": "subs.srt",
+          "pause_s": 338.69,
+          "answer_start_s": 348.56,
+          "resume_s": 352.1,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "curl"
         },
         {
@@ -7558,10 +7602,10 @@
           "explanation_en": "B! rè is hot. rì is the sun.",
           "explanation_short": "B! rè is hot. rì is the sun.",
           "explanation_audio": "e9_q3la.mp3",
-          "pause_s": 293.82,
-          "answer_start_s": 298.1,
-          "resume_s": 300.88,
-          "timing_source": "subs.srt"
+          "pause_s": 358.03,
+          "answer_start_s": 360.88,
+          "resume_s": 366.01,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep9_q4",
@@ -7602,10 +7646,10 @@
           "explanation_en": "It's shī, because sh is in the curly team!",
           "explanation_short": "sh is in the curly team",
           "explanation_audio": "e9_q4x.mp3",
-          "pause_s": 306.38,
-          "answer_start_s": 313.11,
-          "resume_s": 315.92,
-          "timing_source": "subs.srt"
+          "pause_s": 372.08,
+          "answer_start_s": 384.02,
+          "resume_s": 387.2,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep9_q4L",
@@ -7645,10 +7689,10 @@
           "explanation_en": "zhǚ! The curly team never goes with ü.",
           "explanation_short": "zhǚ! The curly team never goes with ü.",
           "explanation_audio": "e9_q4la.mp3",
-          "pause_s": 320.72,
-          "answer_start_s": 321.42,
-          "resume_s": 324.29,
-          "timing_source": "subs.srt"
+          "pause_s": 391.17,
+          "answer_start_s": 394.02,
+          "resume_s": 398.18,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep9_q5",
@@ -7689,10 +7733,10 @@
           "explanation_en": "zhǐ means paper, like your drawing paper!",
           "explanation_short": "zhǐ = paper 紙",
           "explanation_audio": "e9_q5x.mp3",
-          "pause_s": 330.3,
-          "answer_start_s": 336.29,
-          "resume_s": 339.56,
-          "timing_source": "subs.srt"
+          "pause_s": 405.27,
+          "answer_start_s": 413.87,
+          "resume_s": 417.58,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep9_q5L",
@@ -7732,10 +7776,10 @@
           "explanation_en": "The car! chē means car.",
           "explanation_short": "The car! chē means car.",
           "explanation_audio": "e9_q5la.mp3",
-          "pause_s": 343.72,
-          "answer_start_s": 344.42,
-          "resume_s": 346.63,
-          "timing_source": "subs.srt"
+          "pause_s": 421.12,
+          "answer_start_s": 423.97,
+          "resume_s": 427.28,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
           "id": "ep9_q6",
@@ -7779,10 +7823,10 @@
           "explanation_en": "A curly buzz that chops down: rè, hot!",
           "explanation_short": "Curly buzz + chop down = rè",
           "explanation_audio": "e9_q6x.mp3",
-          "pause_s": 349.93,
-          "answer_start_s": 360.03,
-          "resume_s": 363.94,
-          "timing_source": "subs.srt",
+          "pause_s": 435.51,
+          "answer_start_s": 443.94,
+          "resume_s": 447.44,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "curl"
         },
         {
@@ -7821,10 +7865,10 @@
           "explanation_en": "rì! zhì, chì, shì, rì — all four curly-tongue sounds. rì means sun!",
           "explanation_short": "zhì · chì · shì · rì (日 sun)",
           "explanation_audio": "e9_q6la.mp3",
-          "pause_s": 371.24,
-          "answer_start_s": 371.94,
-          "resume_s": 375.46,
-          "timing_source": "subs.srt",
+          "pause_s": 453.99,
+          "answer_start_s": 456.84,
+          "resume_s": 465.59,
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
           "mouth_shape": "curl"
         }
       ],
@@ -14536,7 +14580,7 @@
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "fàn (rice)"
+              "reveal_label": "fàn (meal)"
             }
           ],
           "answer_index": 1,
