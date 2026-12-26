@@ -108,7 +108,7 @@
       "video": {
         "url": "",
         "url_note": "PLACEHOLDER: paste a direct, CORS-friendly .mp4 URL. If empty or not controllable, run practice-round fallback.",
-        "duration_s": 452.4,
+        "duration_s": 448.03,
         "hub_asset_name": "aidan-mandarin-ep1-v3.mp4",
         "local_file": "/workspace/aidan_mandarin_ep1_v3.mp4",
         "on_public_hub": true
@@ -158,7 +158,7 @@
           "pause_s": 208.27,
           "answer_start_s": 211.12,
           "resume_s": 216.93,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         },
         {
           "id": "ep1_q2",
@@ -206,7 +206,7 @@
           "pause_s": 228.29,
           "answer_start_s": 231.14,
           "resume_s": 236.9,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         },
         {
           "id": "ep1_q3",
@@ -251,10 +251,10 @@
           "explanation_en": "It's e! Keep your lips flat and relaxed, with your lips open, and lift the back of your tongue.",
           "explanation_short": "e · Lips flat and relaxed, lips open · 嘴唇扁扁放鬆",
           "explanation_audio": "e1_v5_q3b.mp3",
-          "pause_s": 249.35,
-          "answer_start_s": 252.2,
-          "resume_s": 259.62,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "pause_s": 247.92,
+          "answer_start_s": 250.77,
+          "resume_s": 256.66,
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         },
         {
           "id": "ep1_q4",
@@ -297,10 +297,10 @@
           "explanation_en": "It's i! Big wide cheesy smile with your teeth close together, like bee!",
           "explanation_short": "i · Big wide smile, teeth close · 笑到大大",
           "explanation_audio": "e1_q3b.mp3",
-          "pause_s": 265.93,
-          "answer_start_s": 268.78,
-          "resume_s": 274.91,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "pause_s": 262.97,
+          "answer_start_s": 265.82,
+          "resume_s": 271.96,
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         },
         {
           "id": "ep1_q5",
@@ -345,10 +345,10 @@
           "explanation_en": "It's u! Push your lips forward into a tiny round oo, like kangaroo!",
           "explanation_short": "u · Lips pushed forward, tiny round oo · 嘴唇前突",
           "explanation_audio": "e1_v5_q5b.mp3",
-          "pause_s": 286.93,
-          "answer_start_s": 289.78,
-          "resume_s": 295.93,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "pause_s": 283.98,
+          "answer_start_s": 286.83,
+          "resume_s": 292.98,
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         },
         {
           "id": "ep1_q6",
@@ -393,10 +393,10 @@
           "explanation_en": "It's ü! Say ee, keep your tongue still, and round your lips into a tiny O!",
           "explanation_short": "ü · Say 'ee', keep tongue still, round lips · 先讀 ee 再嘟圓",
           "explanation_audio": "e1_v5_q6b.mp3",
-          "pause_s": 310.49,
-          "answer_start_s": 313.34,
-          "resume_s": 320.6,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "pause_s": 307.54,
+          "answer_start_s": 310.39,
+          "resume_s": 317.65,
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         },
         {
           "id": "ep1_q7",
@@ -431,10 +431,10 @@
           "explanation_en": "Door A! ī uses a big wide smile, while ū pushes your lips forward.",
           "explanation_short": "A = ī (wide smile) · B = ū (round lips)",
           "explanation_audio": "e1_v5_q7b.mp3",
-          "pause_s": 331.41,
-          "answer_start_s": 334.26,
-          "resume_s": 340.54,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "pause_s": 328.46,
+          "answer_start_s": 331.31,
+          "resume_s": 337.59,
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         },
         {
           "id": "ep1_q8",
@@ -469,10 +469,10 @@
           "explanation_en": "Door B! For ü, start with ee and round your lips without moving your tongue.",
           "explanation_short": "B = ü (ee + tiny round lips)",
           "explanation_audio": "e1_v5_q8b.mp3",
-          "pause_s": 352.64,
-          "answer_start_s": 355.49,
-          "resume_s": 362.36,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "pause_s": 349.69,
+          "answer_start_s": 352.54,
+          "resume_s": 359.41,
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         },
         {
           "id": "ep1_q9",
@@ -513,10 +513,10 @@
           "explanation_en": "u! Push your lips forward into a tiny round 'oo'!",
           "explanation_short": "u = tiny round forward lips",
           "explanation_audio": "e1_v5_q9b.mp3",
-          "pause_s": 371.07,
-          "answer_start_s": 373.92,
-          "resume_s": 378.75,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "pause_s": 368.12,
+          "answer_start_s": 370.97,
+          "resume_s": 375.8,
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         },
         {
           "id": "ep1_q10",
@@ -557,10 +557,10 @@
           "explanation_en": "e! Lips flat and relaxed, with the back of your tongue raised!",
           "explanation_short": "e = lips flat and relaxed, back of tongue up",
           "explanation_audio": "e1_v5_q10b.mp3",
-          "pause_s": 387.8,
-          "answer_start_s": 390.65,
-          "resume_s": 395.89,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "pause_s": 384.85,
+          "answer_start_s": 387.7,
+          "resume_s": 392.93,
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         },
         {
           "id": "ep1_q11",
@@ -595,10 +595,10 @@
           "explanation_en": "Door B! For e, keep your lips flat and relaxed, with your lips open.",
           "explanation_short": "B = e (lips flat and relaxed)",
           "explanation_audio": "e1_v5_q11b.mp3",
-          "pause_s": 407.52,
-          "answer_start_s": 410.37,
-          "resume_s": 416.89,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "pause_s": 404.59,
+          "answer_start_s": 407.44,
+          "resume_s": 412.52,
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         },
         {
           "id": "ep1_q12",
@@ -640,10 +640,10 @@
           "explanation_en": "ü! You just unlocked all six Mandarin simple vowels: a, o, e, i, u, ü!",
           "explanation_short": "a · o · e · i · u · ü — all 6 unlocked!",
           "explanation_audio": "e1_v5_q12b.mp3",
-          "pause_s": 426.6,
-          "answer_start_s": 429.45,
-          "resume_s": 437.69,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "pause_s": 422.23,
+          "answer_start_s": 425.08,
+          "resume_s": 433.32,
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
         }
       ],
       "vocab": [
@@ -3126,7 +3126,7 @@
             },
             {
               "id": "fu",
-              "label": "good luck",
+              "label": "fú",
               "emoji": "🧧",
               "reveal_label": "fú (good luck)"
             },
@@ -3753,7 +3753,7 @@
             },
             {
               "id": "lolly",
-              "label": "lolly",
+              "label": "lā",
               "emoji": "🍭"
             }
           ],
@@ -4006,7 +4006,7 @@
             },
             {
               "id": "dog",
-              "label": "dog",
+              "label": "tī",
               "emoji": "🐶"
             },
             {
@@ -4611,7 +4611,7 @@
           "options": [
             {
               "id": "koala",
-              "label": "koala",
+              "label": "kù",
               "emoji": "🐨"
             },
             {
@@ -4882,7 +4882,7 @@
             },
             {
               "id": "koala",
-              "label": "koala",
+              "label": "kǎ",
               "emoji": "🐨"
             }
           ],
@@ -5734,7 +5734,7 @@
             },
             {
               "id": "sheep",
-              "label": "sheep",
+              "label": "xǐ",
               "emoji": "🐑"
             }
           ],
@@ -6572,7 +6572,7 @@
           "options": [
             {
               "id": "he",
-              "label": "drink",
+              "label": "hē",
               "emoji": "🥤",
               "reveal_label": "hē (drink)"
             },
@@ -7768,7 +7768,7 @@
             },
             {
               "id": "chips",
-              "label": "chips",
+              "label": "chī",
               "emoji": "🍟"
             }
           ],
@@ -8666,19 +8666,19 @@
             },
             {
               "id": "cu",
-              "label": "thick",
+              "label": "cū",
               "emoji": "🪵",
               "reveal_label": "cū (thick)"
             },
             {
               "id": "si",
-              "label": "four",
+              "label": "sì",
               "emoji": "4️⃣",
               "reveal_label": "sì (four)"
             },
             {
               "id": "snake",
-              "label": "snake",
+              "label": "shé",
               "emoji": "🐍"
             }
           ],
@@ -8721,7 +8721,7 @@
             },
             {
               "id": "si",
-              "label": "four",
+              "label": "sì",
               "emoji": "4️⃣",
               "reveal_label": "sì (four)"
             }
@@ -10237,7 +10237,7 @@
             },
             {
               "id": "grass",
-              "label": "cǎo",
+              "label": "cā",
               "emoji": "🌱"
             }
           ],
@@ -10499,12 +10499,12 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "rì (sun)"
+              "reveal_label": "shū (book)"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "rè (hot)"
+              "reveal_label": "sù (fast)"
             }
           ],
           "answer_index": 0,
