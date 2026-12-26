@@ -2404,9 +2404,9 @@
       "video": {
         "url": "",
         "url_note": "PLACEHOLDER: paste a direct, CORS-friendly .mp4 URL. If empty or not controllable, run practice-round fallback.",
-        "duration_s": 422.7,
+        "duration_s": 274.07,
         "hub_asset_name": "aiden-mandarin-ep4.mp4",
-        "local_file": "/workspace/aidan-mandarin/ep4/ep4_v1/aiden_mandarin_ep4_v1.mp4",
+        "local_file": "/workspace/aidan-mandarin/ep4/ep4_v3/ep04_v3.mp4",
         "on_public_hub": true
       },
       "questions": [
@@ -2514,7 +2514,7 @@
             "kind": "listen",
             "audio": "e4_q1z.mp3",
             "pinyin": "ē",
-            "hanzi": "婀",
+            "hanzi": "",
             "english": "vowel e"
           },
           "options": [
@@ -2565,23 +2565,23 @@
           },
           "options": [
             {
-              "id": "bō",
-              "label": "bō",
+              "id": "māma",
+              "label": "māma",
               "reveal_label": ""
             },
             {
-              "id": "bà",
+              "id": "bàba",
               "label": "bàba",
               "reveal_label": ""
             },
             {
-              "id": "bī",
-              "label": "bī",
+              "id": "pópo",
+              "label": "pópo",
               "reveal_label": ""
             },
             {
-              "id": "bū",
-              "label": "bū",
+              "id": "tóufa",
+              "label": "tóufa",
               "reveal_label": ""
             }
           ],
@@ -2648,8 +2648,8 @@
           "level_up": true,
           "type": "tone_coaster",
           "badge": "ROUND 2/8 · LEVEL UP",
-          "prompt_en": "Level up! Same word. Which tone was it?",
-          "prompt_zh": "升級！同一個字，第幾聲？",
+          "prompt_en": "Level up! Listen again. Which tone was it?",
+          "prompt_zh": "升級！再聽一次，第幾聲？",
           "prompt_audio": "e4_q2L.mp3",
           "stimulus": {
             "kind": "listen",
@@ -2902,7 +2902,7 @@
               "emoji": "👩"
             },
             {
-              "id": "octopus",
+              "id": "eight",
               "label": "bā",
               "emoji": "8️⃣"
             }
@@ -2987,8 +2987,8 @@
               "reveal_label": ""
             },
             {
-              "id": "pó",
-              "label": "pópo",
+              "id": "mǎ",
+              "label": "mǎ",
               "reveal_label": ""
             },
             {
@@ -3127,7 +3127,7 @@
             {
               "id": "fu",
               "label": "fúqi",
-              "emoji": "🧧",
+              "emoji": "🍀",
               "reveal_label": "fúqi (good luck)"
             },
             {
@@ -3171,7 +3171,7 @@
           "options": [
             {
               "id": "bà",
-              "label": "bàba",
+              "label": "bà",
               "reveal_label": ""
             },
             {
