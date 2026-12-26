@@ -1277,7 +1277,7 @@
           "explanation_audio": "e2_q5x.mp3",
           "pause_s": 390.72,
           "answer_start_s": 399.5,
-          "resume_s": 405.0,
+          "resume_s": 405,
           "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
         },
         {
@@ -2507,8 +2507,8 @@
           "level_up": false,
           "type": "sound_detective",
           "badge": "ROUND 1/8",
-          "prompt_en": "Listen! Relax your mouth with a gentle smile. Which vowel is this?",
-          "prompt_zh": "聽吓！嘴唇放鬆微微一笑，係邊個韻母？",
+          "prompt_en": "Listen! Keep your lips flat and relaxed. Which vowel is this?",
+          "prompt_zh": "聽吓！嘴唇扁平放鬆（唔好笑），係邊個韻母？",
           "prompt_audio": "e4_q1a.mp3",
           "stimulus": {
             "kind": "listen",
@@ -2540,8 +2540,8 @@
             }
           ],
           "answer_index": 2,
-          "explanation_en": "It's e! Relax your mouth and smile gently with your lips open.",
-          "explanation_short": "e · Relaxed gentle smile · 嘴唇放鬆微笑",
+          "explanation_en": "It's e! Keep your lips flat and relaxed, with the back of your tongue raised.",
+          "explanation_short": "e · Lips flat & relaxed · 嘴唇扁平放鬆",
           "explanation_audio": "e4_q1x.mp3",
           "pause_s": 132.3,
           "answer_start_s": 141.77,
@@ -2779,7 +2779,7 @@
           "explanation_en": "Granny! pó means granny.",
           "explanation_short": "Granny! pó means granny.",
           "explanation_audio": "e4_q3la.mp3",
-          "pause_s": 227.0,
+          "pause_s": 227,
           "answer_start_s": 229.85,
           "resume_s": 233.04,
           "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
@@ -3049,7 +3049,7 @@
           "explanation_en": "mü is NOT real! Remember, b, p, m, f can never join with ü!",
           "explanation_short": "b, p, m, f never join ü!",
           "explanation_audio": "e4_q6la.mp3",
-          "pause_s": 333.0,
+          "pause_s": 333,
           "answer_start_s": 335.85,
           "resume_s": 342.59,
           "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
@@ -6813,7 +6813,7 @@
           "explanation_en": "It's tone four, because the mark chops down!",
           "explanation_short": "Mark goes down = Tone 4",
           "explanation_audio": "e8_q7x.mp3",
-          "pause_s": 330.0,
+          "pause_s": 330,
           "answer_start_s": 337.67,
           "resume_s": 341.71,
           "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
@@ -7247,7 +7247,7 @@
       "video": {
         "url": "",
         "url_note": "PLACEHOLDER: paste a direct, CORS-friendly .mp4 URL. If empty or not controllable, run practice-round fallback.",
-        "duration_s": 478.0,
+        "duration_s": 478,
         "hub_asset_name": "aiden-mandarin-ep9.mp4",
         "local_file": "/workspace/aidan-mandarin/ep9/ep9_v1/aiden_mandarin_ep9_v1.mp4",
         "on_public_hub": true
