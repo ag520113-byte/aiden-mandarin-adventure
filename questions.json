@@ -1462,7 +1462,7 @@
         {
           "pinyin": "ī",
           "hanzi": "衣",
-          "english": "clothes",
+          "english": "Mandarin i",
           "emoji": "",
           "initial": "",
           "final": "ī",
@@ -1674,8 +1674,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e3_q1lz.mp3",
-            "pinyin": "pà · bà",
-            "hanzi": "怕　爸",
+            "pinyin": "pà · bàba",
+            "hanzi": "怕　爸爸",
             "english": null
           },
           "options": [
@@ -1687,7 +1687,7 @@
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "bà (dad)"
+              "reveal_label": "bàba (dad)"
             }
           ],
           "answer_index": 1,
@@ -1765,7 +1765,7 @@
           "options": [
             {
               "id": "mum",
-              "label": "mā",
+              "label": "māma",
               "emoji": "👩"
             },
             {
@@ -1780,7 +1780,7 @@
             },
             {
               "id": "dad",
-              "label": "bà",
+              "label": "bàba",
               "emoji": "👨"
             }
           ],
@@ -1815,7 +1815,7 @@
             },
             {
               "id": "mā",
-              "label": "mā",
+              "label": "māma",
               "reveal_label": ""
             },
             {
@@ -1850,8 +1850,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e3_q3lz.mp3",
-            "pinyin": "mǎ · mā",
-            "hanzi": "馬　媽",
+            "pinyin": "mǎ · māma",
+            "hanzi": "馬　媽媽",
             "english": null
           },
           "options": [
@@ -1863,7 +1863,7 @@
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "mā (mum)"
+              "reveal_label": "māma (mum)"
             }
           ],
           "answer_index": 0,
@@ -1934,7 +1934,7 @@
           "options": [
             {
               "id": "dad",
-              "label": "bà",
+              "label": "bàba",
               "emoji": "👨"
             },
             {
@@ -1944,12 +1944,12 @@
             },
             {
               "id": "granny",
-              "label": "pó",
+              "label": "pópo",
               "emoji": "👵"
             },
             {
               "id": "mum",
-              "label": "mā",
+              "label": "māma",
               "emoji": "👩"
             }
           ],
@@ -1983,7 +1983,7 @@
             },
             {
               "id": "pó",
-              "label": "pó",
+              "label": "pópo",
               "reveal_label": ""
             },
             {
@@ -2062,8 +2062,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e3_q6z.mp3",
-            "pinyin": "fú",
-            "hanzi": "福",
+            "pinyin": "fúqi",
+            "hanzi": "福氣",
             "english": "good luck"
           },
           "options": [
@@ -2074,7 +2074,7 @@
             },
             {
               "id": "fú",
-              "label": "fú",
+              "label": "fúqi",
               "reveal_label": ""
             },
             {
@@ -2090,7 +2090,7 @@
           ],
           "answer_index": 1,
           "explanation_en": "Teeth on your lip, and it goes up. It means good luck!",
-          "explanation_short": "Teeth on lip + goes UP = fú · 福",
+          "explanation_short": "Teeth on lip + goes UP = fúqi · 福氣",
           "explanation_audio": "e3_q6x.mp3",
           "pause_s": 389.92,
           "answer_start_s": 400.63,
@@ -2109,20 +2109,20 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e3_q6lz.mp3",
-            "pinyin": "fú · fà",
-            "hanzi": "福　髮",
+            "pinyin": "fúqi · tóufa",
+            "hanzi": "福氣　頭髮",
             "english": null
           },
           "options": [
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "fú (good luck)"
+              "reveal_label": "fúqi (good luck)"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "fà (hair)"
+              "reveal_label": "tóufa (hair)"
             }
           ],
           "answer_index": 1,
@@ -2150,28 +2150,28 @@
           "audio": "e3_b_i0.mp3"
         },
         {
-          "pinyin": "bà",
-          "hanzi": "爸",
+          "pinyin": "bàba",
+          "hanzi": "爸爸",
           "english": "dad",
           "emoji": "",
           "initial": "b",
           "final": "à",
           "tiles": [
-            "b",
-            "à"
+            "bà",
+            "ba"
           ],
           "audio": "e3_b_i1.mp3"
         },
         {
-          "pinyin": "pó",
-          "hanzi": "婆",
+          "pinyin": "pópo",
+          "hanzi": "婆婆",
           "english": "granny",
           "emoji": "",
           "initial": "p",
           "final": "ó",
           "tiles": [
-            "p",
-            "ó"
+            "pó",
+            "po"
           ],
           "audio": "e3_p_i0.mp3"
         },
@@ -2189,15 +2189,15 @@
           "audio": "e3_p_i1.mp3"
         },
         {
-          "pinyin": "mā",
-          "hanzi": "媽",
+          "pinyin": "māma",
+          "hanzi": "媽媽",
           "english": "mum",
           "emoji": "",
           "initial": "m",
           "final": "ā",
           "tiles": [
-            "m",
-            "ā"
+            "mā",
+            "ma"
           ],
           "audio": "e3_m_i0.mp3"
         },
@@ -2228,28 +2228,28 @@
           "audio": "e3_m_i2.mp3"
         },
         {
-          "pinyin": "fà",
-          "hanzi": "髮",
+          "pinyin": "tóufa",
+          "hanzi": "頭髮",
           "english": "hair",
           "emoji": "",
           "initial": "f",
           "final": "à",
           "tiles": [
-            "f",
-            "à"
+            "tóu",
+            "fa"
           ],
           "audio": "e3_f_i0.mp3"
         },
         {
-          "pinyin": "fú",
-          "hanzi": "福",
+          "pinyin": "fúqi",
+          "hanzi": "福氣",
           "english": "good luck",
           "emoji": "",
           "initial": "f",
           "final": "ú",
           "tiles": [
-            "f",
-            "ú"
+            "fú",
+            "qi"
           ],
           "audio": "e3_f_i1.mp3"
         },
@@ -2291,23 +2291,23 @@
           "audio": "e3_b_i0.mp3"
         },
         {
-          "pinyin": "bà",
-          "hanzi": "爸",
+          "pinyin": "bàba",
+          "hanzi": "爸爸",
           "english": "dad",
           "tiles": [
-            "b",
-            "à"
+            "bà",
+            "ba"
           ],
           "distractor_tiles": [],
           "audio": "e3_b_i1.mp3"
         },
         {
-          "pinyin": "pó",
-          "hanzi": "婆",
+          "pinyin": "pópo",
+          "hanzi": "婆婆",
           "english": "granny",
           "tiles": [
-            "p",
-            "ó"
+            "pó",
+            "po"
           ],
           "distractor_tiles": [],
           "audio": "e3_p_i0.mp3"
@@ -2324,12 +2324,12 @@
           "audio": "e3_p_i1.mp3"
         },
         {
-          "pinyin": "mā",
-          "hanzi": "媽",
+          "pinyin": "māma",
+          "hanzi": "媽媽",
           "english": "mum",
           "tiles": [
-            "m",
-            "ā"
+            "mā",
+            "ma"
           ],
           "distractor_tiles": [],
           "audio": "e3_m_i0.mp3"
@@ -2357,23 +2357,23 @@
           "audio": "e3_m_i2.mp3"
         },
         {
-          "pinyin": "fà",
-          "hanzi": "髮",
+          "pinyin": "tóufa",
+          "hanzi": "頭髮",
           "english": "hair",
           "tiles": [
-            "f",
-            "à"
+            "tóu",
+            "fa"
           ],
           "distractor_tiles": [],
           "audio": "e3_f_i0.mp3"
         },
         {
-          "pinyin": "fú",
-          "hanzi": "福",
+          "pinyin": "fúqi",
+          "hanzi": "福氣",
           "english": "good luck",
           "tiles": [
-            "f",
-            "ú"
+            "fú",
+            "qi"
           ],
           "distractor_tiles": [],
           "audio": "e3_f_i1.mp3"
@@ -2463,12 +2463,12 @@
           "level_up": false,
           "type": "picture_pick",
           "badge": "WARM-UP 2/2",
-          "prompt_en": "Which picture is fà?",
-          "prompt_zh": "邊幅圖係 fà？",
+          "prompt_en": "Which picture is tóufa?",
+          "prompt_zh": "邊幅圖係 tóufa？",
           "prompt_audio": "e4_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "fà"
+            "text": "tóufa"
           },
           "options": [
             {
@@ -2493,8 +2493,8 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "It's hair, because fà means hair!",
-          "explanation_short": "fà = hair 髮",
+          "explanation_en": "It's hair, because tóufa means hair!",
+          "explanation_short": "tóufa = hair 頭髮",
           "explanation_audio": "e4_R2x.mp3",
           "pause_s": 41.96,
           "answer_start_s": 51.06,
@@ -2571,7 +2571,7 @@
             },
             {
               "id": "bà",
-              "label": "bà",
+              "label": "bàba",
               "reveal_label": ""
             },
             {
@@ -2586,8 +2586,8 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "bà! Gentle b plus wide-open a, dropping down in Tone 4: bà means dad!",
-          "explanation_short": "bà · dad · 爸爸",
+          "explanation_en": "bàba! Gentle b plus wide-open a, dropping down in Tone 4: bàba means dad!",
+          "explanation_short": "bàba · dad · 爸爸",
           "explanation_audio": "e4_q1la.mp3",
           "pause_s": 150.75,
           "answer_start_s": 153.6,
@@ -2747,8 +2747,8 @@
           "level_up": true,
           "type": "picture_pick",
           "badge": "ROUND 3/8 · LEVEL UP",
-          "prompt_en": "Level up! Which picture is pó?",
-          "prompt_zh": "升級！邊幅圖係 pó？",
+          "prompt_en": "Level up! Which picture is pópo?",
+          "prompt_zh": "升級！邊幅圖係 pópo？",
           "prompt_audio": "e4_q3L.mp3",
           "stimulus": {
             "kind": "none"
@@ -2756,17 +2756,17 @@
           "options": [
             {
               "id": "dad",
-              "label": "bà",
+              "label": "bàba",
               "emoji": "👨"
             },
             {
               "id": "mum",
-              "label": "mā",
+              "label": "māma",
               "emoji": "👩"
             },
             {
               "id": "granny",
-              "label": "pó",
+              "label": "pópo",
               "emoji": "👵"
             },
             {
@@ -2776,8 +2776,8 @@
             }
           ],
           "answer_index": 2,
-          "explanation_en": "Granny! pó means granny.",
-          "explanation_short": "Granny! pó means granny.",
+          "explanation_en": "Granny! pópo means granny.",
+          "explanation_short": "Granny! pópo means granny.",
           "explanation_audio": "e4_q3la.mp3",
           "pause_s": 227,
           "answer_start_s": 229.85,
@@ -2898,7 +2898,7 @@
             },
             {
               "id": "mum",
-              "label": "mā",
+              "label": "māma",
               "emoji": "👩"
             },
             {
@@ -2988,7 +2988,7 @@
             },
             {
               "id": "pó",
-              "label": "pó",
+              "label": "pópo",
               "reveal_label": ""
             },
             {
@@ -3066,8 +3066,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e4_q7z.mp3",
-            "pinyin": "bà",
-            "hanzi": "爸",
+            "pinyin": "bàba",
+            "hanzi": "爸爸",
             "english": "dad"
           },
           "options": [
@@ -3097,7 +3097,7 @@
             }
           ],
           "answer_index": 3,
-          "explanation_en": "It chops down. Tone four: bà, dad!",
+          "explanation_en": "It chops down. Tone four: bàba, dad!",
           "explanation_short": "Chops DOWN = Tone 4 · 斬落嚟",
           "explanation_audio": "e4_q7x.mp3",
           "pause_s": 349.87,
@@ -3111,8 +3111,8 @@
           "level_up": true,
           "type": "picture_pick",
           "badge": "ROUND 7/8 · LEVEL UP",
-          "prompt_en": "Level up! Which picture is fú?",
-          "prompt_zh": "升級！邊幅圖係 fú？",
+          "prompt_en": "Level up! Which picture is fúqi?",
+          "prompt_zh": "升級！邊幅圖係 fúqi？",
           "prompt_audio": "e4_q7L.mp3",
           "stimulus": {
             "kind": "none"
@@ -3120,15 +3120,15 @@
           "options": [
             {
               "id": "bà",
-              "label": "bà",
+              "label": "bàba",
               "emoji": "👨",
               "reveal_label": ""
             },
             {
               "id": "fu",
-              "label": "fú",
+              "label": "fúqi",
               "emoji": "🧧",
-              "reveal_label": "fú (good luck)"
+              "reveal_label": "fúqi (good luck)"
             },
             {
               "id": "mǎ",
@@ -3138,14 +3138,14 @@
             },
             {
               "id": "fà",
-              "label": "fà",
+              "label": "tóufa",
               "emoji": "💇",
               "reveal_label": ""
             }
           ],
           "answer_index": 1,
-          "explanation_en": "fú means good luck!",
-          "explanation_short": "fú = good luck · 福",
+          "explanation_en": "fúqi means good luck!",
+          "explanation_short": "fúqi = good luck · 福氣",
           "explanation_audio": "e4_q7la.mp3",
           "pause_s": 364.35,
           "answer_start_s": 367.2,
@@ -3171,7 +3171,7 @@
           "options": [
             {
               "id": "bà",
-              "label": "bà",
+              "label": "bàba",
               "reveal_label": ""
             },
             {
@@ -3246,41 +3246,41 @@
       ],
       "vocab": [
         {
-          "pinyin": "mā",
-          "hanzi": "媽",
+          "pinyin": "māma",
+          "hanzi": "媽媽",
           "english": "mum",
           "emoji": "",
           "initial": "m",
           "final": "ā",
           "tiles": [
-            "m",
-            "ā"
+            "mā",
+            "ma"
           ],
           "audio": "e4_pu_i0.mp3"
         },
         {
-          "pinyin": "bà",
-          "hanzi": "爸",
+          "pinyin": "bàba",
+          "hanzi": "爸爸",
           "english": "dad",
           "emoji": "",
           "initial": "b",
           "final": "à",
           "tiles": [
-            "b",
-            "à"
+            "bà",
+            "ba"
           ],
           "audio": "e4_pu_i1.mp3"
         },
         {
-          "pinyin": "pó",
-          "hanzi": "婆",
+          "pinyin": "pópo",
+          "hanzi": "婆婆",
           "english": "granny",
           "emoji": "",
           "initial": "p",
           "final": "ó",
           "tiles": [
-            "p",
-            "ó"
+            "pó",
+            "po"
           ],
           "audio": "e4_pu_i2.mp3"
         },
@@ -3335,15 +3335,15 @@
           "audio": "e4_pu_i6.mp3"
         },
         {
-          "pinyin": "fú",
-          "hanzi": "福",
+          "pinyin": "fúqi",
+          "hanzi": "福氣",
           "english": "good luck",
           "emoji": "",
           "initial": "f",
           "final": "ú",
           "tiles": [
-            "f",
-            "ú"
+            "fú",
+            "qi"
           ],
           "audio": "e3_q6z.mp3"
         },
@@ -3361,15 +3361,15 @@
           "audio": "e4_R1z.mp3"
         },
         {
-          "pinyin": "fà",
-          "hanzi": "髮",
+          "pinyin": "tóufa",
+          "hanzi": "頭髮",
           "english": "hair",
           "emoji": "",
           "initial": "f",
           "final": "à",
           "tiles": [
-            "f",
-            "à"
+            "tóu",
+            "fa"
           ],
           "audio": "e4_R2xz.mp3"
         }
@@ -3387,45 +3387,45 @@
           "audio": "e4_R1z.mp3"
         },
         {
-          "pinyin": "fà",
-          "hanzi": "髮",
+          "pinyin": "tóufa",
+          "hanzi": "頭髮",
           "english": "hair",
           "tiles": [
-            "f",
-            "à"
+            "tóu",
+            "fa"
           ],
           "distractor_tiles": [],
           "audio": "e4_R2xz.mp3"
         },
         {
-          "pinyin": "mā",
-          "hanzi": "媽",
+          "pinyin": "māma",
+          "hanzi": "媽媽",
           "english": "mum",
           "tiles": [
-            "m",
-            "ā"
+            "mā",
+            "ma"
           ],
           "distractor_tiles": [],
           "audio": "e4_pu_i0.mp3"
         },
         {
-          "pinyin": "bà",
-          "hanzi": "爸",
+          "pinyin": "bàba",
+          "hanzi": "爸爸",
           "english": "dad",
           "tiles": [
-            "b",
-            "à"
+            "bà",
+            "ba"
           ],
           "distractor_tiles": [],
           "audio": "e4_pu_i1.mp3"
         },
         {
-          "pinyin": "pó",
-          "hanzi": "婆",
+          "pinyin": "pópo",
+          "hanzi": "婆婆",
           "english": "granny",
           "tiles": [
-            "p",
-            "ó"
+            "pó",
+            "po"
           ],
           "distractor_tiles": [],
           "audio": "e4_pu_i2.mp3"
@@ -3453,12 +3453,12 @@
           "audio": "e4_pu_i6.mp3"
         },
         {
-          "pinyin": "fú",
-          "hanzi": "福",
+          "pinyin": "fúqi",
+          "hanzi": "福氣",
           "english": "good luck",
           "tiles": [
-            "f",
-            "ú"
+            "fú",
+            "qi"
           ],
           "distractor_tiles": [],
           "audio": "e3_q6z.mp3"
@@ -3525,12 +3525,12 @@
             },
             {
               "id": "mum",
-              "label": "mā",
+              "label": "māma",
               "emoji": "👩"
             },
             {
               "id": "dad",
-              "label": "bà",
+              "label": "bàba",
               "emoji": "👨"
             }
           ],
@@ -3564,7 +3564,7 @@
             },
             {
               "id": "pó",
-              "label": "pó",
+              "label": "pópo",
               "reveal_label": ""
             },
             {
@@ -3599,8 +3599,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e5_q1z.mp3",
-            "pinyin": "tù",
-            "hanzi": "兔",
+            "pinyin": "tùzi",
+            "hanzi": "兔子",
             "english": "rabbit"
           },
           "options": [
@@ -3626,7 +3626,7 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "It flew! Big puff, so it's t: tù, rabbit.",
+          "explanation_en": "It flew! Big puff, so it's t: tùzi, rabbit.",
           "explanation_short": "BIG puff = t · 大啖氣 = t",
           "explanation_audio": "e5_q1x.mp3",
           "pause_s": 172.51,
@@ -3642,30 +3642,30 @@
           "type": "door_ab",
           "badge": "CASE 1/6 · LEVEL UP",
           "prompt_en": "Level up! Which one means tummy: A or B?",
-          "prompt_zh": "升級！邊個係「肚」：A 定 B？",
+          "prompt_zh": "升級！邊個係「肚子」：A 定 B？",
           "prompt_audio": "e5_q1L.mp3",
           "stimulus": {
             "kind": "listen",
             "audio": "e5_q1lz.mp3",
-            "pinyin": "tù · dù",
-            "hanzi": "兔　肚",
+            "pinyin": "tùzi · dùzi",
+            "hanzi": "兔子　肚子",
             "english": null
           },
           "options": [
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "tù (rabbit)"
+              "reveal_label": "tùzi (rabbit)"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "dù (tummy)"
+              "reveal_label": "dùzi (tummy)"
             }
           ],
           "answer_index": 1,
-          "explanation_en": "B! dù has only a tiny puff. dù is tummy.",
-          "explanation_short": "B! dù has only a tiny puff. dù is tummy.",
+          "explanation_en": "B! dùzi has only a tiny puff. dùzi is tummy.",
+          "explanation_short": "B! dùzi has only a tiny puff. dùzi is tummy.",
           "explanation_audio": "e5_q1la.mp3",
           "pause_s": 187.3,
           "answer_start_s": 191.57,
@@ -3738,7 +3738,7 @@
           "options": [
             {
               "id": "rabbit",
-              "label": "tù",
+              "label": "tùzi",
               "emoji": "🐰"
             },
             {
@@ -3825,8 +3825,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e5_q3lz.mp3",
-            "pinyin": "lǜ · nǚ",
-            "hanzi": "綠　女",
+            "pinyin": "lǜ · nǚhái",
+            "hanzi": "綠　女孩",
             "english": null
           },
           "options": [
@@ -3838,7 +3838,7 @@
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "nǚ (girl)"
+              "reveal_label": "nǚhái (girl)"
             }
           ],
           "answer_index": 0,
@@ -3866,7 +3866,7 @@
           "options": [
             {
               "id": "nǚ",
-              "label": "nǚ",
+              "label": "nǚhái",
               "reveal_label": ""
             },
             {
@@ -3929,8 +3929,8 @@
             }
           ],
           "answer_index": 2,
-          "explanation_en": "n and l! Like nǚ, girl, and lǜ, green.",
-          "explanation_short": "n and l! Like nǚ, girl, and lǜ, green.",
+          "explanation_en": "n and l! Like nǚhái, girl, and lǜ, green.",
+          "explanation_short": "n and l! Like nǚhái, girl, and lǜ, green.",
           "explanation_audio": "e5_q4la.mp3",
           "pause_s": 260.49,
           "answer_start_s": 261.19,
@@ -3987,8 +3987,8 @@
           "level_up": true,
           "type": "picture_pick",
           "badge": "CASE 5/6 · LEVEL UP",
-          "prompt_en": "Level up! Which picture is nǚ?",
-          "prompt_zh": "升級！邊幅圖係 nǚ？",
+          "prompt_en": "Level up! Which picture is nǚhái?",
+          "prompt_zh": "升級！邊幅圖係 nǚhái？",
           "prompt_audio": "e5_q5L.mp3",
           "stimulus": {
             "kind": "none"
@@ -4001,7 +4001,7 @@
             },
             {
               "id": "girl",
-              "label": "nǚ",
+              "label": "nǚhái",
               "emoji": "👧"
             },
             {
@@ -4011,13 +4011,13 @@
             },
             {
               "id": "tummy",
-              "label": "dù",
+              "label": "dùzi",
               "emoji": "🫃"
             }
           ],
           "answer_index": 1,
-          "explanation_en": "The girl! nǚ means girl.",
-          "explanation_short": "The girl! nǚ means girl.",
+          "explanation_en": "The girl! nǚhái means girl.",
+          "explanation_short": "The girl! nǚhái means girl.",
           "explanation_audio": "e5_q5la.mp3",
           "pause_s": 284.37,
           "answer_start_s": 285.07,
@@ -4097,7 +4097,7 @@
             },
             {
               "id": "mā",
-              "label": "mā",
+              "label": "māma",
               "reveal_label": ""
             },
             {
@@ -4131,28 +4131,28 @@
           "audio": "e5_d_i0.mp3"
         },
         {
-          "pinyin": "dù",
-          "hanzi": "肚",
+          "pinyin": "dùzi",
+          "hanzi": "肚子",
           "english": "tummy",
           "emoji": "",
           "initial": "d",
           "final": "ù",
           "tiles": [
-            "d",
-            "ù"
+            "dù",
+            "zi"
           ],
           "audio": "e5_d_i1.mp3"
         },
         {
-          "pinyin": "tù",
-          "hanzi": "兔",
+          "pinyin": "tùzi",
+          "hanzi": "兔子",
           "english": "rabbit",
           "emoji": "",
           "initial": "t",
           "final": "ù",
           "tiles": [
-            "t",
-            "ù"
+            "tù",
+            "zi"
           ],
           "audio": "e5_t_i0.mp3"
         },
@@ -4183,15 +4183,15 @@
           "audio": "e5_n_i0.mp3"
         },
         {
-          "pinyin": "nǚ",
-          "hanzi": "女",
+          "pinyin": "nǚhái",
+          "hanzi": "女孩",
           "english": "girl",
           "emoji": "",
           "initial": "n",
           "final": "ǚ",
           "tiles": [
-            "n",
-            "ǚ"
+            "nǚ",
+            "hái"
           ],
           "audio": "e5_n_i1.mp3"
         },
@@ -4259,23 +4259,23 @@
           "audio": "e5_d_i0.mp3"
         },
         {
-          "pinyin": "dù",
-          "hanzi": "肚",
+          "pinyin": "dùzi",
+          "hanzi": "肚子",
           "english": "tummy",
           "tiles": [
-            "d",
-            "ù"
+            "dù",
+            "zi"
           ],
           "distractor_tiles": [],
           "audio": "e5_d_i1.mp3"
         },
         {
-          "pinyin": "tù",
-          "hanzi": "兔",
+          "pinyin": "tùzi",
+          "hanzi": "兔子",
           "english": "rabbit",
           "tiles": [
-            "t",
-            "ù"
+            "tù",
+            "zi"
           ],
           "distractor_tiles": [],
           "audio": "e5_t_i0.mp3"
@@ -4303,12 +4303,12 @@
           "audio": "e5_n_i0.mp3"
         },
         {
-          "pinyin": "nǚ",
-          "hanzi": "女",
+          "pinyin": "nǚhái",
+          "hanzi": "女孩",
           "english": "girl",
           "tiles": [
-            "n",
-            "ǚ"
+            "nǚ",
+            "hái"
           ],
           "distractor_tiles": [],
           "audio": "e5_n_i1.mp3"
@@ -4422,12 +4422,12 @@
           "level_up": false,
           "type": "picture_pick",
           "badge": "MEMORY 2/2",
-          "prompt_en": "Which picture is nǚ?",
-          "prompt_zh": "邊幅圖係 nǚ？",
+          "prompt_en": "Which picture is nǚhái?",
+          "prompt_zh": "邊幅圖係 nǚhái？",
           "prompt_audio": "e6_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "nǚ"
+            "text": "nǚhái"
           },
           "options": [
             {
@@ -4452,8 +4452,8 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "The girl, because nǚ means girl!",
-          "explanation_short": "nǚ = girl 女",
+          "explanation_en": "The girl, because nǚhái means girl!",
+          "explanation_short": "nǚhái = girl 女孩",
           "explanation_audio": "e6_R2x.mp3",
           "pause_s": 28.35,
           "answer_start_s": 34.34,
@@ -4557,8 +4557,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e6_q2z.mp3",
-            "pinyin": "hǔ",
-            "hanzi": "虎",
+            "pinyin": "lǎohǔ",
+            "hanzi": "老虎",
             "english": "tiger"
           },
           "options": [
@@ -4588,7 +4588,7 @@
             }
           ],
           "answer_index": 2,
-          "explanation_en": "It dips down low. Tone three: hǔ, tiger!",
+          "explanation_en": "It dips down low. Tone three: lǎohǔ, tiger!",
           "explanation_short": "Dips low = Tone 3",
           "explanation_audio": "e6_q2x.mp3",
           "pause_s": 213.71,
@@ -4602,8 +4602,8 @@
           "level_up": true,
           "type": "picture_pick",
           "badge": "CASE 2/6 · LEVEL UP",
-          "prompt_en": "Level up! Which picture is hǔ?",
-          "prompt_zh": "升級！邊幅圖係 hǔ？",
+          "prompt_en": "Level up! Which picture is lǎohǔ?",
+          "prompt_zh": "升級！邊幅圖係 lǎohǔ？",
           "prompt_audio": "e6_q2L.mp3",
           "stimulus": {
             "kind": "none"
@@ -4616,7 +4616,7 @@
             },
             {
               "id": "tiger",
-              "label": "hǔ",
+              "label": "lǎohǔ",
               "emoji": "🐯"
             },
             {
@@ -4631,8 +4631,8 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "The tiger! hǔ means tiger.",
-          "explanation_short": "The tiger! hǔ means tiger.",
+          "explanation_en": "The tiger! lǎohǔ means tiger.",
+          "explanation_short": "The tiger! lǎohǔ means tiger.",
           "explanation_audio": "e6_q2la.mp3",
           "pause_s": 229.92,
           "answer_start_s": 230.62,
@@ -4666,7 +4666,7 @@
             },
             {
               "id": "hǔ",
-              "label": "hǔ",
+              "label": "lǎohǔ",
               "reveal_label": ""
             },
             {
@@ -4752,7 +4752,7 @@
             },
             {
               "id": "hǔ",
-              "label": "hǔ",
+              "label": "lǎohǔ",
               "reveal_label": ""
             }
           ],
@@ -5041,28 +5041,28 @@
           "audio": "e6_k_i1.mp3"
         },
         {
-          "pinyin": "hǔ",
-          "hanzi": "虎",
+          "pinyin": "lǎohǔ",
+          "hanzi": "老虎",
           "english": "tiger",
           "emoji": "",
           "initial": "h",
           "final": "ǔ",
           "tiles": [
-            "h",
-            "ǔ"
+            "lǎo",
+            "hǔ"
           ],
           "audio": "e6_h_i0.mp3"
         },
         {
-          "pinyin": "bà",
-          "hanzi": "爸",
+          "pinyin": "bàba",
+          "hanzi": "爸爸",
           "english": "dad",
           "emoji": "",
           "initial": "b",
           "final": "à",
           "tiles": [
-            "b",
-            "à"
+            "bà",
+            "ba"
           ],
           "audio": "e6_pu_i0.mp3"
         },
@@ -5106,15 +5106,15 @@
           "audio": "e6_R1z.mp3"
         },
         {
-          "pinyin": "nǚ",
-          "hanzi": "女",
+          "pinyin": "nǚhái",
+          "hanzi": "女孩",
           "english": "girl",
           "emoji": "",
           "initial": "n",
           "final": "ǚ",
           "tiles": [
-            "n",
-            "ǚ"
+            "nǚ",
+            "hái"
           ],
           "audio": "e6_R2xz.mp3"
         }
@@ -5132,12 +5132,12 @@
           "audio": "e6_R1z.mp3"
         },
         {
-          "pinyin": "nǚ",
-          "hanzi": "女",
+          "pinyin": "nǚhái",
+          "hanzi": "女孩",
           "english": "girl",
           "tiles": [
-            "n",
-            "ǚ"
+            "nǚ",
+            "hái"
           ],
           "distractor_tiles": [],
           "audio": "e6_R2xz.mp3"
@@ -5187,23 +5187,23 @@
           "audio": "e6_k_i1.mp3"
         },
         {
-          "pinyin": "hǔ",
-          "hanzi": "虎",
+          "pinyin": "lǎohǔ",
+          "hanzi": "老虎",
           "english": "tiger",
           "tiles": [
-            "h",
-            "ǔ"
+            "lǎo",
+            "hǔ"
           ],
           "distractor_tiles": [],
           "audio": "e6_h_i0.mp3"
         },
         {
-          "pinyin": "bà",
-          "hanzi": "爸",
+          "pinyin": "bàba",
+          "hanzi": "爸爸",
           "english": "dad",
           "tiles": [
-            "b",
-            "à"
+            "bà",
+            "ba"
           ],
           "distractor_tiles": [],
           "audio": "e6_pu_i0.mp3"
@@ -5317,12 +5317,12 @@
           "level_up": false,
           "type": "picture_pick",
           "badge": "MEMORY 2/2",
-          "prompt_en": "Which picture is hǔ?",
-          "prompt_zh": "邊幅圖係 hǔ？",
+          "prompt_en": "Which picture is lǎohǔ?",
+          "prompt_zh": "邊幅圖係 lǎohǔ？",
           "prompt_audio": "e7_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "hǔ"
+            "text": "lǎohǔ"
           },
           "options": [
             {
@@ -5347,8 +5347,8 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "The tiger, because hǔ means tiger!",
-          "explanation_short": "hǔ = tiger 虎",
+          "explanation_en": "The tiger, because lǎohǔ means tiger!",
+          "explanation_short": "lǎohǔ = tiger 老虎",
           "explanation_audio": "e7_R2x.mp3",
           "pause_s": 30.24,
           "answer_start_s": 36.28,
@@ -5452,8 +5452,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e7_q2z.mp3",
-            "pinyin": "jú",
-            "hanzi": "橘",
+            "pinyin": "júzi",
+            "hanzi": "橘子",
             "english": "mandarin"
           },
           "options": [
@@ -5483,7 +5483,7 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "It goes up, like asking a question. Tone two: jú, mandarin!",
+          "explanation_en": "It goes up, like asking a question. Tone two: júzi, mandarin!",
           "explanation_short": "Goes up = Tone 2",
           "explanation_audio": "e7_q2x.mp3",
           "pause_s": 226.53,
@@ -5497,8 +5497,8 @@
           "level_up": true,
           "type": "picture_pick",
           "badge": "CASE 2/6 · LEVEL UP",
-          "prompt_en": "Level up! Which picture is jú?",
-          "prompt_zh": "升級！邊幅圖係 jú？",
+          "prompt_en": "Level up! Which picture is júzi?",
+          "prompt_zh": "升級！邊幅圖係 júzi？",
           "prompt_audio": "e7_q2L.mp3",
           "stimulus": {
             "kind": "none"
@@ -5506,7 +5506,7 @@
           "options": [
             {
               "id": "mandarin",
-              "label": "jú",
+              "label": "júzi",
               "emoji": "🍊"
             },
             {
@@ -5526,8 +5526,8 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "The mandarin! jú means mandarin.",
-          "explanation_short": "The mandarin! jú means mandarin.",
+          "explanation_en": "The mandarin! júzi means mandarin.",
+          "explanation_short": "The mandarin! júzi means mandarin.",
           "explanation_audio": "e7_q2la.mp3",
           "pause_s": 243.46,
           "answer_start_s": 244.16,
@@ -5762,7 +5762,7 @@
           "options": [
             {
               "id": "mandarin",
-              "label": "jú",
+              "label": "júzi",
               "emoji": "🍊"
             },
             {
@@ -5897,15 +5897,15 @@
           "audio": "e7_j_i0.mp3"
         },
         {
-          "pinyin": "jú",
-          "hanzi": "橘",
+          "pinyin": "júzi",
+          "hanzi": "橘子",
           "english": "mandarin (fruit)",
           "emoji": "",
           "initial": "j",
           "final": "ú",
           "tiles": [
-            "j",
-            "ú"
+            "jú",
+            "zi"
           ],
           "audio": "e7_j_i1.mp3"
         },
@@ -5975,15 +5975,15 @@
           "audio": "e7_pu_i0.mp3"
         },
         {
-          "pinyin": "nǚ",
-          "hanzi": "女",
+          "pinyin": "nǚhái",
+          "hanzi": "女孩",
           "english": "girl",
           "emoji": "",
           "initial": "n",
           "final": "ǚ",
           "tiles": [
-            "n",
-            "ǚ"
+            "nǚ",
+            "hái"
           ],
           "audio": "e7_pu_i2.mp3"
         },
@@ -6001,15 +6001,15 @@
           "audio": "e7_R1z.mp3"
         },
         {
-          "pinyin": "hǔ",
-          "hanzi": "虎",
+          "pinyin": "lǎohǔ",
+          "hanzi": "老虎",
           "english": "tiger",
           "emoji": "",
           "initial": "h",
           "final": "ǔ",
           "tiles": [
-            "h",
-            "ǔ"
+            "lǎo",
+            "hǔ"
           ],
           "audio": "e7_R2xz.mp3"
         }
@@ -6027,12 +6027,12 @@
           "audio": "e7_R1z.mp3"
         },
         {
-          "pinyin": "hǔ",
-          "hanzi": "虎",
+          "pinyin": "lǎohǔ",
+          "hanzi": "老虎",
           "english": "tiger",
           "tiles": [
-            "h",
-            "ǔ"
+            "lǎo",
+            "hǔ"
           ],
           "distractor_tiles": [],
           "audio": "e7_R2xz.mp3"
@@ -6049,12 +6049,12 @@
           "audio": "e7_j_i0.mp3"
         },
         {
-          "pinyin": "jú",
-          "hanzi": "橘",
+          "pinyin": "júzi",
+          "hanzi": "橘子",
           "english": "mandarin (fruit)",
           "tiles": [
-            "j",
-            "ú"
+            "jú",
+            "zi"
           ],
           "distractor_tiles": [],
           "audio": "e7_j_i1.mp3"
@@ -6104,12 +6104,12 @@
           "audio": "e7_pu_i0.mp3"
         },
         {
-          "pinyin": "nǚ",
-          "hanzi": "女",
+          "pinyin": "nǚhái",
+          "hanzi": "女孩",
           "english": "girl",
           "tiles": [
-            "n",
-            "ǚ"
+            "nǚ",
+            "hái"
           ],
           "distractor_tiles": [],
           "audio": "e7_pu_i2.mp3"
@@ -6250,8 +6250,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e8_q1z.mp3",
-            "pinyin": "dù",
-            "hanzi": "肚",
+            "pinyin": "dùzi",
+            "hanzi": "肚子",
             "english": "tummy"
           },
           "options": [
@@ -6277,8 +6277,8 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "Soft breath! d as in dù, tummy!",
-          "explanation_short": "dù = tummy · 肚",
+          "explanation_en": "Soft breath! d as in dùzi, tummy!",
+          "explanation_short": "dùzi = tummy · 肚子",
           "explanation_audio": "e8_q1x.mp3",
           "pause_s": 135.83,
           "answer_start_s": 144.75,
@@ -6292,8 +6292,8 @@
           "level_up": true,
           "type": "picture_pick",
           "badge": "ROUND 1/8 · LEVEL UP",
-          "prompt_en": "Level up! Which picture is dù?",
-          "prompt_zh": "升級！邊幅圖係 dù？",
+          "prompt_en": "Level up! Which picture is dùzi?",
+          "prompt_zh": "升級！邊幅圖係 dùzi？",
           "prompt_audio": "e8_q1L.mp3",
           "stimulus": {
             "kind": "none"
@@ -6301,12 +6301,12 @@
           "options": [
             {
               "id": "tummy",
-              "label": "dù",
+              "label": "dùzi",
               "emoji": "🫃"
             },
             {
               "id": "rabbit",
-              "label": "tù",
+              "label": "tùzi",
               "emoji": "🐰"
             },
             {
@@ -6321,8 +6321,8 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "The tummy! dù means tummy.",
-          "explanation_short": "The tummy! dù means tummy.",
+          "explanation_en": "The tummy! dùzi means tummy.",
+          "explanation_short": "The tummy! dùzi means tummy.",
           "explanation_audio": "e8_q1la.mp3",
           "pause_s": 152.09,
           "answer_start_s": 154.94,
@@ -6388,15 +6388,15 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e8_q2lz.mp3",
-            "pinyin": "nǚ · lǜ",
-            "hanzi": "女　綠",
+            "pinyin": "nǚhái · lǜ",
+            "hanzi": "女孩　綠",
             "english": null
           },
           "options": [
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "nǚ (girl)"
+              "reveal_label": "nǚhái (girl)"
             },
             {
               "id": "B",
@@ -6519,7 +6519,7 @@
           "type": "pinyin_tiles",
           "badge": "ROUND 4/8",
           "prompt_en": "How do you say tiger?",
-          "prompt_zh": "「虎」點講？",
+          "prompt_zh": "「老虎」點講？",
           "prompt_audio": "e8_q4a.mp3",
           "stimulus": {
             "kind": "picture",
@@ -6534,7 +6534,7 @@
             },
             {
               "id": "hǔ",
-              "label": "hǔ",
+              "label": "lǎohǔ",
               "reveal_label": ""
             },
             {
@@ -6549,7 +6549,7 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "A foggy-window breath, so it's hǔ!",
+          "explanation_en": "A foggy-window breath, so it's lǎohǔ!",
           "explanation_short": "Breathy throat sound = h",
           "explanation_audio": "e8_q4x.mp3",
           "pause_s": 231.39,
@@ -6661,15 +6661,15 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e8_q5lz.mp3",
-            "pinyin": "xī  ·  jī",
-            "hanzi": "西　雞",
+            "pinyin": "xīguā  ·  jī",
+            "hanzi": "西瓜　雞",
             "english": "A or B?"
           },
           "options": [
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "xī (west)"
+              "reveal_label": "xīguā (watermelon)"
             },
             {
               "id": "B",
@@ -6678,8 +6678,8 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "Door A! xī starts with soft smiling x, while jī starts with j!",
-          "explanation_short": "A = xī · B = jī",
+          "explanation_en": "Door A! xīguā starts with soft smiling x, while jī starts with j!",
+          "explanation_short": "A = xīguā · B = jī",
           "explanation_audio": "e8_q5la.mp3",
           "pause_s": 278.1,
           "answer_start_s": 280.95,
@@ -6747,7 +6747,7 @@
             },
             {
               "id": "nǚ",
-              "label": "nǚ",
+              "label": "nǚhái",
               "reveal_label": ""
             },
             {
@@ -6843,7 +6843,7 @@
             },
             {
               "id": "mandarin",
-              "label": "jú",
+              "label": "júzi",
               "emoji": "🍊"
             },
             {
@@ -6939,7 +6939,7 @@
             },
             {
               "id": "mā",
-              "label": "mā",
+              "label": "māma",
               "reveal_label": ""
             }
           ],
@@ -7046,28 +7046,28 @@
           "audio": "e8_pu_i6.mp3"
         },
         {
-          "pinyin": "dù",
-          "hanzi": "肚",
+          "pinyin": "dùzi",
+          "hanzi": "肚子",
           "english": "tummy",
           "emoji": "",
           "initial": "t",
           "final": "ù",
           "tiles": [
-            "d",
-            "ù"
+            "dù",
+            "zi"
           ],
           "audio": "e8_q1z.mp3"
         },
         {
-          "pinyin": "hǔ",
-          "hanzi": "虎",
+          "pinyin": "lǎohǔ",
+          "hanzi": "老虎",
           "english": "tiger",
           "emoji": "",
           "initial": "h",
           "final": "ǔ",
           "tiles": [
-            "h",
-            "ǔ"
+            "lǎo",
+            "hǔ"
           ],
           "audio": "e8_q4xz.mp3"
         },
@@ -7199,23 +7199,23 @@
           "audio": "e8_pu_i6.mp3"
         },
         {
-          "pinyin": "dù",
-          "hanzi": "肚",
+          "pinyin": "dùzi",
+          "hanzi": "肚子",
           "english": "tummy",
           "tiles": [
-            "d",
-            "ù"
+            "dù",
+            "zi"
           ],
           "distractor_tiles": [],
           "audio": "e8_q1z.mp3"
         },
         {
-          "pinyin": "hǔ",
-          "hanzi": "虎",
+          "pinyin": "lǎohǔ",
+          "hanzi": "老虎",
           "english": "tiger",
           "tiles": [
-            "h",
-            "ǔ"
+            "lǎo",
+            "hǔ"
           ],
           "distractor_tiles": [],
           "audio": "e8_q4xz.mp3"
@@ -7327,7 +7327,7 @@
             },
             {
               "id": "tiger",
-              "label": "hǔ",
+              "label": "lǎohǔ",
               "emoji": "🐯"
             },
             {
@@ -7510,9 +7510,9 @@
               "emoji": "📖"
             },
             {
-              "id": "sun",
-              "label": "rì",
-              "emoji": "☀️"
+              "id": "person",
+              "label": "rén",
+              "emoji": "🧑"
             }
           ],
           "answer_index": 2,
@@ -7582,15 +7582,15 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e9_q3lz.mp3",
-            "pinyin": "rì · rè",
-            "hanzi": "日　熱",
+            "pinyin": "rén · rè",
+            "hanzi": "人　熱",
             "english": null
           },
           "options": [
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "rì (sun)"
+              "reveal_label": "rén (person)"
             },
             {
               "id": "B",
@@ -7599,8 +7599,8 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "B! rè is hot. rì is the sun.",
-          "explanation_short": "B! rè is hot. rì is the sun.",
+          "explanation_en": "B! rè is hot. rén is a person.",
+          "explanation_short": "B! rè is hot. rén is a person.",
           "explanation_audio": "e9_q3la.mp3",
           "pause_s": 358.03,
           "answer_start_s": 360.88,
@@ -7752,9 +7752,9 @@
           },
           "options": [
             {
-              "id": "sun",
-              "label": "rì",
-              "emoji": "☀️"
+              "id": "person",
+              "label": "rén",
+              "emoji": "🧑"
             },
             {
               "id": "car",
@@ -7846,7 +7846,7 @@
             {
               "id": "ri",
               "label": "rì",
-              "reveal_label": "rì (sun)"
+              "reveal_label": "rì"
             },
             {
               "id": "ji",
@@ -7862,8 +7862,8 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "rì! zhì, chì, shì, rì — all four curly-tongue sounds. rì means sun!",
-          "explanation_short": "zhì · chì · shì · rì (日 sun)",
+          "explanation_en": "rì! zhì, chì, shì, rì — all four curly-tongue sounds.",
+          "explanation_short": "zhì · chì · shì · rì",
           "explanation_audio": "e9_q6la.mp3",
           "pause_s": 453.99,
           "answer_start_s": 456.84,
@@ -7965,15 +7965,15 @@
           "audio": "e9_r_i0.mp3"
         },
         {
-          "pinyin": "rì",
-          "hanzi": "日",
-          "english": "sun",
+          "pinyin": "rén",
+          "hanzi": "人",
+          "english": "person",
           "emoji": "",
           "initial": "r",
           "final": "ì",
           "tiles": [
             "r",
-            "ì"
+            "én"
           ],
           "audio": "e9_r_i1.mp3"
         },
@@ -8131,12 +8131,12 @@
           "audio": "e9_r_i0.mp3"
         },
         {
-          "pinyin": "rì",
-          "hanzi": "日",
-          "english": "sun",
+          "pinyin": "rén",
+          "hanzi": "人",
+          "english": "person",
           "tiles": [
             "r",
-            "ì"
+            "én"
           ],
           "distractor_tiles": [],
           "audio": "e9_r_i1.mp3"
@@ -8255,12 +8255,12 @@
           "level_up": false,
           "type": "picture_pick",
           "badge": "MEMORY 2/2",
-          "prompt_en": "Which picture is rì?",
-          "prompt_zh": "邊幅圖係 rì？",
+          "prompt_en": "Which picture is rén?",
+          "prompt_zh": "邊幅圖係 rén？",
           "prompt_audio": "e10_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "rì"
+            "text": "rén"
           },
           "options": [
             {
@@ -8274,9 +8274,9 @@
               "emoji": "📖"
             },
             {
-              "id": "sun",
-              "label": "rì",
-              "emoji": "☀️"
+              "id": "person",
+              "label": "rén",
+              "emoji": "🧑"
             },
             {
               "id": "paper",
@@ -8285,8 +8285,8 @@
             }
           ],
           "answer_index": 2,
-          "explanation_en": "rì means sun! Curly tongue r dropping in Tone 4!",
-          "explanation_short": "rì · sun · 日",
+          "explanation_en": "rén means person! Curly tongue r.",
+          "explanation_short": "rén · person · 人",
           "explanation_audio": "e10_R2x.mp3",
           "pause_s": 29.82,
           "answer_start_s": 35.85,
@@ -9209,12 +9209,12 @@
             },
             {
               "id": "clothes",
-              "label": "yī",
+              "label": "yīfu",
               "emoji": "👕"
             },
             {
               "id": "socks",
-              "label": "wà",
+              "label": "wàzi",
               "emoji": "🧦"
             }
           ],
@@ -9321,8 +9321,8 @@
           "level_up": true,
           "type": "picture_pick",
           "badge": "CASE 2/6 · LEVEL UP",
-          "prompt_en": "Level up! Which picture is wà?",
-          "prompt_zh": "升級！邊幅圖係 wà？",
+          "prompt_en": "Level up! Which picture is wàzi?",
+          "prompt_zh": "升級！邊幅圖係 wàzi？",
           "prompt_audio": "e11_q2L.mp3",
           "stimulus": {
             "kind": "none"
@@ -9335,12 +9335,12 @@
             },
             {
               "id": "socks",
-              "label": "wà",
+              "label": "wàzi",
               "emoji": "🧦"
             },
             {
               "id": "clothes",
-              "label": "yī",
+              "label": "yīfu",
               "emoji": "👕"
             },
             {
@@ -9350,8 +9350,8 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "The socks! wà means socks.",
-          "explanation_short": "The socks! wà means socks.",
+          "explanation_en": "The socks! wàzi means socks.",
+          "explanation_short": "The socks! wàzi means socks.",
           "explanation_audio": "e11_q2la.mp3",
           "pause_s": 208.28,
           "answer_start_s": 208.98,
@@ -9365,7 +9365,7 @@
           "type": "pinyin_tiles",
           "badge": "CASE 3/6",
           "prompt_en": "How do you say clothes?",
-          "prompt_zh": "「衣」點講？",
+          "prompt_zh": "「衣服」點講？",
           "prompt_audio": "e11_q3a.mp3",
           "stimulus": {
             "kind": "picture",
@@ -9375,7 +9375,7 @@
           "options": [
             {
               "id": "yī",
-              "label": "yī",
+              "label": "yīfu",
               "reveal_label": ""
             },
             {
@@ -9395,8 +9395,8 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "It's yī, smiley and flat!",
-          "explanation_short": "yī = clothes 衣",
+          "explanation_en": "It's yīfu, smiley and flat!",
+          "explanation_short": "yīfu = clothes 衣服",
           "explanation_audio": "e11_q3x.mp3",
           "pause_s": 216.2,
           "answer_start_s": 221.76,
@@ -9514,7 +9514,7 @@
             },
             {
               "id": "yī",
-              "label": "yī",
+              "label": "yīfu",
               "reveal_label": ""
             }
           ],
@@ -9543,7 +9543,7 @@
           "options": [
             {
               "id": "socks",
-              "label": "wà",
+              "label": "wàzi",
               "emoji": "🧦"
             },
             {
@@ -9563,8 +9563,8 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "wà means socks!",
-          "explanation_short": "wà = socks 襪",
+          "explanation_en": "wàzi means socks!",
+          "explanation_short": "wàzi = socks 襪子",
           "explanation_audio": "e11_q5x.mp3",
           "pause_s": 268.74,
           "answer_start_s": 275.3,
@@ -9591,7 +9591,7 @@
             },
             {
               "id": "clothes",
-              "label": "yī",
+              "label": "yīfu",
               "emoji": "👕"
             },
             {
@@ -9601,7 +9601,7 @@
             },
             {
               "id": "socks",
-              "label": "wà",
+              "label": "wàzi",
               "emoji": "🧦"
             }
           ],
@@ -9709,15 +9709,15 @@
       ],
       "vocab": [
         {
-          "pinyin": "yī",
-          "hanzi": "衣",
-          "english": "y sound",
+          "pinyin": "yīfu",
+          "hanzi": "衣服",
+          "english": "clothes (y + i)",
           "emoji": "",
           "initial": "y",
           "final": "ī",
           "tiles": [
-            "y",
-            "ī"
+            "yī",
+            "fu"
           ],
           "audio": "e11_y_s.mp3"
         },
@@ -9748,15 +9748,15 @@
           "audio": "e11_w_s.mp3"
         },
         {
-          "pinyin": "wà",
-          "hanzi": "襪",
+          "pinyin": "wàzi",
+          "hanzi": "襪子",
           "english": "socks",
           "emoji": "",
           "initial": "w",
           "final": "à",
           "tiles": [
-            "w",
-            "à"
+            "wà",
+            "zi"
           ],
           "audio": "e11_w_i0.mp3"
         },
@@ -9787,15 +9787,15 @@
           "audio": "e11_pu_s.mp3"
         },
         {
-          "pinyin": "rì",
-          "hanzi": "日",
+          "pinyin": "tàiyáng",
+          "hanzi": "太陽",
           "english": "sun",
           "emoji": "",
           "initial": "r",
           "final": "ì",
           "tiles": [
-            "r",
-            "ì"
+            "tài",
+            "yáng"
           ],
           "audio": "e11_pu_i0.mp3"
         },
@@ -9915,12 +9915,12 @@
           "audio": "e11_R2xz.mp3"
         },
         {
-          "pinyin": "yī",
-          "hanzi": "衣",
+          "pinyin": "yīfu",
+          "hanzi": "衣服",
           "english": "y sound",
           "tiles": [
-            "y",
-            "ī"
+            "yī",
+            "fu"
           ],
           "distractor_tiles": [],
           "audio": "e11_y_s.mp3"
@@ -9948,12 +9948,12 @@
           "audio": "e11_w_s.mp3"
         },
         {
-          "pinyin": "wà",
-          "hanzi": "襪",
+          "pinyin": "wàzi",
+          "hanzi": "襪子",
           "english": "socks",
           "tiles": [
-            "w",
-            "à"
+            "wà",
+            "zi"
           ],
           "distractor_tiles": [],
           "audio": "e11_w_i0.mp3"
@@ -9970,12 +9970,12 @@
           "audio": "e11_w_i1.mp3"
         },
         {
-          "pinyin": "rì",
-          "hanzi": "日",
+          "pinyin": "tàiyáng",
+          "hanzi": "太陽",
           "english": "sun",
           "tiles": [
-            "r",
-            "ì"
+            "tài",
+            "yáng"
           ],
           "distractor_tiles": [],
           "audio": "e11_pu_i0.mp3"
@@ -10080,8 +10080,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e12_R1z.mp3",
-            "pinyin": "wà",
-            "hanzi": "襪",
+            "pinyin": "wàzi",
+            "hanzi": "襪子",
             "english": "socks"
           },
           "options": [
@@ -10107,7 +10107,7 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "It's w, round lips: wà, socks!",
+          "explanation_en": "It's w, round lips: wàzi, socks!",
           "explanation_short": "Round lips = w",
           "explanation_audio": "e12_R1x.mp3",
           "pause_s": 20.86,
@@ -10121,12 +10121,12 @@
           "level_up": false,
           "type": "picture_pick",
           "badge": "WARM-UP 2/2",
-          "prompt_en": "Which picture is wà?",
-          "prompt_zh": "邊幅圖係 wà？",
+          "prompt_en": "Which picture is wàzi?",
+          "prompt_zh": "邊幅圖係 wàzi？",
           "prompt_audio": "e12_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "wà"
+            "text": "wàzi"
           },
           "options": [
             {
@@ -10141,18 +10141,18 @@
             },
             {
               "id": "clothes",
-              "label": "yī",
+              "label": "yīfu",
               "emoji": "👕"
             },
             {
               "id": "socks",
-              "label": "wà",
+              "label": "wàzi",
               "emoji": "🧦"
             }
           ],
           "answer_index": 3,
-          "explanation_en": "wà means socks! Helper letter w plus a dropping in Tone 4!",
-          "explanation_short": "wà · socks · 襪",
+          "explanation_en": "wàzi means socks! Helper letter w plus a dropping in Tone 4!",
+          "explanation_short": "wàzi · socks · 襪子",
           "explanation_audio": "e12_R2x.mp3",
           "pause_s": 38.01,
           "answer_start_s": 44.25,
@@ -10441,7 +10441,7 @@
           "type": "pinyin_tiles",
           "badge": "ROUND 4/8",
           "prompt_en": "How do you say sun?",
-          "prompt_zh": "「日」點講？",
+          "prompt_zh": "「太陽」點講？",
           "prompt_audio": "e12_q4a.mp3",
           "stimulus": {
             "kind": "picture",
@@ -10451,7 +10451,7 @@
           "options": [
             {
               "id": "rì",
-              "label": "rì",
+              "label": "tàiyáng",
               "reveal_label": ""
             },
             {
@@ -10471,7 +10471,7 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "A curly buzz, so it's rì!",
+          "explanation_en": "It's tàiyáng, the sun!",
           "explanation_short": "Curly buzz = r",
           "explanation_audio": "e12_q4x.mp3",
           "pause_s": 184.28,
@@ -10491,8 +10491,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e12_q4lz.mp3",
-            "pinyin": "shū · sù",
-            "hanzi": "書 · 速",
+            "pinyin": "shū · kuài",
+            "hanzi": "書 · 快",
             "english": "book · fast"
           },
           "options": [
@@ -10504,12 +10504,12 @@
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "sù (fast)"
+              "reveal_label": "kuài (fast)"
             }
           ],
           "answer_index": 0,
-          "explanation_en": "Door A is shū, book! Door B is sù, fast!",
-          "explanation_short": "A: shū (書) · B: sù (速)",
+          "explanation_en": "Door A is shū, book! Door B is kuài, fast!",
+          "explanation_short": "A: shū (書) · B: kuài (快)",
           "explanation_audio": "e12_q4la.mp3",
           "pause_s": 194.58,
           "answer_start_s": 198.86,
@@ -10590,7 +10590,7 @@
             },
             {
               "id": "nv",
-              "label": "nǚ",
+              "label": "nǚhái",
               "reveal_label": ""
             }
           ],
@@ -10676,12 +10676,12 @@
             },
             {
               "id": "socks",
-              "label": "wà",
+              "label": "wàzi",
               "emoji": "🧦"
             },
             {
               "id": "clothes",
-              "label": "yī",
+              "label": "yīfu",
               "emoji": "👕"
             }
           ],
@@ -10992,28 +10992,28 @@
           "audio": "e12_pu_i7.mp3"
         },
         {
-          "pinyin": "rì",
-          "hanzi": "日",
+          "pinyin": "tàiyáng",
+          "hanzi": "太陽",
           "english": "sun",
           "emoji": "",
           "initial": "r",
           "final": "ì",
           "tiles": [
-            "r",
-            "ì"
+            "tài",
+            "yáng"
           ],
           "audio": "e12_q4xz.mp3"
         },
         {
-          "pinyin": "wà",
-          "hanzi": "襪",
+          "pinyin": "wàzi",
+          "hanzi": "襪子",
           "english": "socks",
           "emoji": "",
           "initial": "w",
           "final": "à",
           "tiles": [
-            "w",
-            "à"
+            "wà",
+            "zi"
           ],
           "audio": "e12_R1z.mp3"
         },
@@ -11033,12 +11033,12 @@
       ],
       "tile_builds": [
         {
-          "pinyin": "wà",
-          "hanzi": "襪",
+          "pinyin": "wàzi",
+          "hanzi": "襪子",
           "english": "socks",
           "tiles": [
-            "w",
-            "à"
+            "wà",
+            "zi"
           ],
           "distractor_tiles": [],
           "audio": "e12_R1z.mp3"
@@ -11143,12 +11143,12 @@
           "audio": "e12_pu_i7.mp3"
         },
         {
-          "pinyin": "rì",
-          "hanzi": "日",
+          "pinyin": "tàiyáng",
+          "hanzi": "太陽",
           "english": "sun",
           "tiles": [
-            "r",
-            "ì"
+            "tài",
+            "yáng"
           ],
           "distractor_tiles": [],
           "audio": "e12_q4xz.mp3"
@@ -11260,7 +11260,7 @@
             },
             {
               "id": "socks",
-              "label": "wà",
+              "label": "wàzi",
               "emoji": "🧦"
             },
             {
@@ -12208,8 +12208,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e14_q1z.mp3",
-            "pinyin": "yuè",
-            "hanzi": "月",
+            "pinyin": "yuèliang",
+            "hanzi": "月亮",
             "english": "moon"
           },
           "options": [
@@ -12235,8 +12235,8 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "Say ee with tiny round lips, then glide to e: üe! yuè means moon!",
-          "explanation_short": "ü (ee + round lips) + e = üe · yuè (moon)",
+          "explanation_en": "Say ee with tiny round lips, then glide to e: üe! yuèliang means moon!",
+          "explanation_short": "ü (ee + round lips) + e = üe · yuèliang (moon)",
           "explanation_audio": "e14_q1x.mp3",
           "pause_s": 196.72,
           "answer_start_s": 205.55,
@@ -12251,30 +12251,30 @@
           "type": "door_ab",
           "badge": "CASE 1/6 · LEVEL UP",
           "prompt_en": "Level up! Which one means moon: A or B?",
-          "prompt_zh": "升級！邊個係「月」：A 定 B？",
+          "prompt_zh": "升級！邊個係「月亮」：A 定 B？",
           "prompt_audio": "e14_q1L.mp3",
           "stimulus": {
             "kind": "listen",
             "audio": "e14_q1lz.mp3",
-            "pinyin": "xié · yuè",
-            "hanzi": "鞋　月",
+            "pinyin": "xiézi · yuèliang",
+            "hanzi": "鞋子　月亮",
             "english": null
           },
           "options": [
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "xié (shoe)"
+              "reveal_label": "xiézi (shoe)"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "yuè (moon)"
+              "reveal_label": "yuèliang (moon)"
             }
           ],
           "answer_index": 1,
-          "explanation_en": "Door B! yuè starts with tiny round lips for ü, then glides to e. yuè means moon!",
-          "explanation_short": "B = yuè (moon) · A = xié (shoe)",
+          "explanation_en": "Door B! yuèliang starts with tiny round lips for ü, then glides to e. yuèliang means moon!",
+          "explanation_short": "B = yuèliang (moon) · A = xiézi (shoe)",
           "explanation_audio": "e14_q1la.mp3",
           "pause_s": 212.32,
           "answer_start_s": 216.64,
@@ -12348,7 +12348,7 @@
           "options": [
             {
               "id": "moon",
-              "label": "yuè",
+              "label": "yuèliang",
               "emoji": "🌙"
             },
             {
@@ -12358,7 +12358,7 @@
             },
             {
               "id": "shoes",
-              "label": "xié",
+              "label": "xiézi",
               "emoji": "👟"
             },
             {
@@ -12383,7 +12383,7 @@
           "type": "pinyin_tiles",
           "badge": "CASE 3/6",
           "prompt_en": "How do you say shoes?",
-          "prompt_zh": "「鞋」點講？",
+          "prompt_zh": "「鞋子」點講？",
           "prompt_audio": "e14_q3a.mp3",
           "stimulus": {
             "kind": "picture",
@@ -12393,7 +12393,7 @@
           "options": [
             {
               "id": "xié",
-              "label": "xié",
+              "label": "xiézi",
               "reveal_label": ""
             },
             {
@@ -12413,8 +12413,8 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "ie, like yeah: xié!",
-          "explanation_short": "xié = shoes 鞋",
+          "explanation_en": "ie, like yeah: xiézi!",
+          "explanation_short": "xiézi = shoes 鞋子",
           "explanation_audio": "e14_q3x.mp3",
           "pause_s": 246.98,
           "answer_start_s": 252.57,
@@ -12433,15 +12433,15 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e14_q3lz.mp3",
-            "pinyin": "ěr · èr",
-            "hanzi": "耳　二",
+            "pinyin": "ěrduo · èr",
+            "hanzi": "耳朵　二",
             "english": null
           },
           "options": [
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "ěr (ear)"
+              "reveal_label": "ěrduo (ear)"
             },
             {
               "id": "B",
@@ -12566,17 +12566,17 @@
             },
             {
               "id": "shoes",
-              "label": "xié",
+              "label": "xiézi",
               "emoji": "👟"
             },
             {
               "id": "moon",
-              "label": "yuè",
+              "label": "yuèliang",
               "emoji": "🌙"
             },
             {
               "id": "ear",
-              "label": "ěr",
+              "label": "ěrduo",
               "emoji": "👂"
             }
           ],
@@ -12595,8 +12595,8 @@
           "level_up": true,
           "type": "picture_pick",
           "badge": "CASE 5/6 · LEVEL UP",
-          "prompt_en": "Level up! Which picture is ěr?",
-          "prompt_zh": "升級！邊幅圖係 ěr？",
+          "prompt_en": "Level up! Which picture is ěrduo?",
+          "prompt_zh": "升級！邊幅圖係 ěrduo？",
           "prompt_audio": "e14_q5L.mp3",
           "stimulus": {
             "kind": "none"
@@ -12609,7 +12609,7 @@
             },
             {
               "id": "ear",
-              "label": "ěr",
+              "label": "ěrduo",
               "emoji": "👂"
             },
             {
@@ -12619,13 +12619,13 @@
             },
             {
               "id": "moon",
-              "label": "yuè",
+              "label": "yuèliang",
               "emoji": "🌙"
             }
           ],
           "answer_index": 1,
-          "explanation_en": "The ear! ěr means ear.",
-          "explanation_short": "The ear! ěr means ear.",
+          "explanation_en": "The ear! ěrduo means ear.",
+          "explanation_short": "The ear! ěrduo means ear.",
           "explanation_audio": "e14_q5la.mp3",
           "pause_s": 311.65,
           "answer_start_s": 312.35,
@@ -12778,15 +12778,15 @@
           "audio": "e14_iu_i1.mp3"
         },
         {
-          "pinyin": "xié",
-          "hanzi": "鞋",
+          "pinyin": "xiézi",
+          "hanzi": "鞋子",
           "english": "shoes",
           "emoji": "",
           "initial": "x",
           "final": "ié",
           "tiles": [
-            "x",
-            "ié"
+            "xié",
+            "zi"
           ],
           "audio": "e14_ie_i0.mp3"
         },
@@ -12804,15 +12804,15 @@
           "audio": "e14_ie_i1.mp3"
         },
         {
-          "pinyin": "yuè",
-          "hanzi": "月",
+          "pinyin": "yuèliang",
+          "hanzi": "月亮",
           "english": "moon",
           "emoji": "",
           "initial": "y",
           "final": "uè",
           "tiles": [
-            "y",
-            "uè"
+            "yuè",
+            "liang"
           ],
           "audio": "e14_ue_i0.mp3"
         },
@@ -12842,14 +12842,15 @@
           "audio": "e14_er_i0.mp3"
         },
         {
-          "pinyin": "ěr",
-          "hanzi": "耳",
+          "pinyin": "ěrduo",
+          "hanzi": "耳朵",
           "english": "ear",
           "emoji": "",
           "initial": "",
           "final": "ěr",
           "tiles": [
-            "ěr"
+            "ěr",
+            "duo"
           ],
           "audio": "e14_er_i1.mp3"
         },
@@ -12948,12 +12949,12 @@
           "audio": "e14_iu_i1.mp3"
         },
         {
-          "pinyin": "xié",
-          "hanzi": "鞋",
+          "pinyin": "xiézi",
+          "hanzi": "鞋子",
           "english": "shoes",
           "tiles": [
-            "x",
-            "ié"
+            "xié",
+            "zi"
           ],
           "distractor_tiles": [],
           "audio": "e14_ie_i0.mp3"
@@ -12970,12 +12971,12 @@
           "audio": "e14_ie_i1.mp3"
         },
         {
-          "pinyin": "yuè",
-          "hanzi": "月",
+          "pinyin": "yuèliang",
+          "hanzi": "月亮",
           "english": "moon",
           "tiles": [
-            "y",
-            "uè"
+            "yuè",
+            "liang"
           ],
           "distractor_tiles": [],
           "audio": "e14_ue_i0.mp3"
@@ -13097,12 +13098,12 @@
             },
             {
               "id": "shoes",
-              "label": "xié",
+              "label": "xiézi",
               "emoji": "👟"
             },
             {
               "id": "moon",
-              "label": "yuè",
+              "label": "yuèliang",
               "emoji": "🌙"
             },
             {
@@ -13325,7 +13326,7 @@
             },
             {
               "id": "xie",
-              "label": "xié",
+              "label": "xiézi",
               "reveal_label": ""
             },
             {
@@ -13355,8 +13356,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e15_q3lz.mp3",
-            "pinyin": "kùn · chūn",
-            "hanzi": "困　春",
+            "pinyin": "kùn · chūntiān",
+            "hanzi": "困　春天",
             "english": null
           },
           "options": [
@@ -13368,7 +13369,7 @@
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "chūn (spring)"
+              "reveal_label": "chūntiān (spring)"
             }
           ],
           "answer_index": 0,
@@ -13439,7 +13440,7 @@
           "options": [
             {
               "id": "xié",
-              "label": "xié",
+              "label": "xiézi",
               "reveal_label": ""
             },
             {
@@ -13449,7 +13450,7 @@
             },
             {
               "id": "lín",
-              "label": "lín",
+              "label": "sēnlín",
               "reveal_label": ""
             },
             {
@@ -13459,8 +13460,8 @@
             }
           ],
           "answer_index": 2,
-          "explanation_en": "lín! It ends with n, tongue tip up.",
-          "explanation_short": "lín! It ends with n, tongue tip up.",
+          "explanation_en": "sēnlín! It ends with n, tongue tip up.",
+          "explanation_short": "sēnlín! It ends with n, tongue tip up.",
           "explanation_audio": "e15_q4la.mp3",
           "pause_s": 298.17,
           "answer_start_s": 298.87,
@@ -13483,7 +13484,7 @@
           "options": [
             {
               "id": "spring",
-              "label": "chūn",
+              "label": "chūntiān",
               "emoji": "🌸"
             },
             {
@@ -13498,13 +13499,13 @@
             },
             {
               "id": "forest",
-              "label": "lín",
+              "label": "sēnlín",
               "emoji": "🌲"
             }
           ],
           "answer_index": 0,
-          "explanation_en": "chūn means spring!",
-          "explanation_short": "chūn = spring 春",
+          "explanation_en": "chūntiān means spring!",
+          "explanation_short": "chūntiān = spring 春天",
           "explanation_audio": "e15_q5x.mp3",
           "pause_s": 308.57,
           "answer_start_s": 315.92,
@@ -13541,7 +13542,7 @@
             },
             {
               "id": "spring",
-              "label": "chūn",
+              "label": "chūntiān",
               "emoji": "🌸"
             }
           ],
@@ -13714,28 +13715,28 @@
           "audio": "e15_in_i0.mp3"
         },
         {
-          "pinyin": "lín",
-          "hanzi": "林",
+          "pinyin": "sēnlín",
+          "hanzi": "森林",
           "english": "forest",
           "emoji": "",
           "initial": "l",
           "final": "ín",
           "tiles": [
-            "l",
-            "ín"
+            "sēn",
+            "lín"
           ],
           "audio": "e15_in_i1.mp3"
         },
         {
-          "pinyin": "chūn",
-          "hanzi": "春",
+          "pinyin": "chūntiān",
+          "hanzi": "春天",
           "english": "spring",
           "emoji": "",
           "initial": "ch",
           "final": "ūn",
           "tiles": [
-            "ch",
-            "ūn"
+            "chūn",
+            "tiān"
           ],
           "audio": "e15_un_i0.mp3"
         },
@@ -13766,15 +13767,15 @@
           "audio": "e15_yn_i0.mp3"
         },
         {
-          "pinyin": "qún",
-          "hanzi": "裙",
+          "pinyin": "qúnzi",
+          "hanzi": "裙子",
           "english": "skirt",
           "emoji": "",
           "initial": "q",
           "final": "ún",
           "tiles": [
-            "q",
-            "ún"
+            "qún",
+            "zi"
           ],
           "audio": "e15_yn_i1.mp3"
         },
@@ -13884,23 +13885,23 @@
           "audio": "e15_in_i0.mp3"
         },
         {
-          "pinyin": "lín",
-          "hanzi": "林",
+          "pinyin": "sēnlín",
+          "hanzi": "森林",
           "english": "forest",
           "tiles": [
-            "l",
-            "ín"
+            "sēn",
+            "lín"
           ],
           "distractor_tiles": [],
           "audio": "e15_in_i1.mp3"
         },
         {
-          "pinyin": "chūn",
-          "hanzi": "春",
+          "pinyin": "chūntiān",
+          "hanzi": "春天",
           "english": "spring",
           "tiles": [
-            "ch",
-            "ūn"
+            "chūn",
+            "tiān"
           ],
           "distractor_tiles": [],
           "audio": "e15_un_i0.mp3"
@@ -13928,12 +13929,12 @@
           "audio": "e15_yn_i0.mp3"
         },
         {
-          "pinyin": "qún",
-          "hanzi": "裙",
+          "pinyin": "qúnzi",
+          "hanzi": "裙子",
           "english": "skirt",
           "tiles": [
-            "q",
-            "ún"
+            "qún",
+            "zi"
           ],
           "distractor_tiles": [],
           "audio": "e15_yn_i1.mp3"
@@ -14054,7 +14055,7 @@
             },
             {
               "id": "spring",
-              "label": "chūn",
+              "label": "chūntiān",
               "emoji": "🌸"
             }
           ],
@@ -14261,8 +14262,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e16_q3z.mp3",
-            "pinyin": "xié",
-            "hanzi": "鞋",
+            "pinyin": "xiézi",
+            "hanzi": "鞋子",
             "english": "shoes"
           },
           "options": [
@@ -14288,7 +14289,7 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "Smile first, like yeah: ie! xié, shoes.",
+          "explanation_en": "Smile first, like yeah: ie! xiézi, shoes.",
           "explanation_short": "ie = yeah",
           "explanation_audio": "e16_q3x.mp3",
           "pause_s": 157.35,
@@ -14303,13 +14304,13 @@
           "type": "door_ab",
           "badge": "ROUND 3/8 · LEVEL UP",
           "prompt_en": "Level up! Which one means ear: A or B?",
-          "prompt_zh": "升級！邊個係「耳」：A 定 B？",
+          "prompt_zh": "升級！邊個係「耳朵」：A 定 B？",
           "prompt_audio": "e16_q3L.mp3",
           "stimulus": {
             "kind": "listen",
             "audio": "e16_q3lz.mp3",
-            "pinyin": "èr · ěr",
-            "hanzi": "二　耳",
+            "pinyin": "èr · ěrduo",
+            "hanzi": "二　耳朵",
             "english": null
           },
           "options": [
@@ -14321,12 +14322,12 @@
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "ěr (ear)"
+              "reveal_label": "ěrduo (ear)"
             }
           ],
           "answer_index": 1,
-          "explanation_en": "B! ěr dips down. ěr is ear.",
-          "explanation_short": "B! ěr dips down. ěr is ear.",
+          "explanation_en": "B! ěrduo dips down. ěrduo is ear.",
+          "explanation_short": "B! ěrduo dips down. ěrduo is ear.",
           "explanation_audio": "e16_q3la.mp3",
           "pause_s": 172.74,
           "answer_start_s": 177.03,
@@ -14340,7 +14341,7 @@
           "type": "pinyin_tiles",
           "badge": "ROUND 4/8",
           "prompt_en": "How do you say moon?",
-          "prompt_zh": "「月」點講？",
+          "prompt_zh": "「月亮」點講？",
           "prompt_audio": "e16_q4a.mp3",
           "stimulus": {
             "kind": "picture",
@@ -14350,7 +14351,7 @@
           "options": [
             {
               "id": "yuè",
-              "label": "yuè",
+              "label": "yuèliang",
               "reveal_label": ""
             },
             {
@@ -14370,8 +14371,8 @@
             }
           ],
           "answer_index": 0,
-          "explanation_en": "It's yuè!",
-          "explanation_short": "yuè = moon 月",
+          "explanation_en": "It's yuèliang!",
+          "explanation_short": "yuèliang = moon 月亮",
           "explanation_audio": "e16_q4x.mp3",
           "pause_s": 184.71,
           "answer_start_s": 190.64,
@@ -14398,7 +14399,7 @@
             },
             {
               "id": "shoes",
-              "label": "xié",
+              "label": "xiézi",
               "emoji": "👟"
             },
             {
@@ -14408,7 +14409,7 @@
             },
             {
               "id": "ear",
-              "label": "ěr",
+              "label": "ěrduo",
               "emoji": "👂"
             }
           ],
@@ -14656,7 +14657,7 @@
             },
             {
               "id": "qún",
-              "label": "qún",
+              "label": "qúnzi",
               "reveal_label": ""
             },
             {
@@ -14666,7 +14667,7 @@
             },
             {
               "id": "yuè",
-              "label": "yuè",
+              "label": "yuèliang",
               "reveal_label": ""
             }
           ],
@@ -14825,28 +14826,28 @@
           "audio": "e16_pu_i2.mp3"
         },
         {
-          "pinyin": "yuè",
-          "hanzi": "月",
+          "pinyin": "yuèliang",
+          "hanzi": "月亮",
           "english": "moon",
           "emoji": "",
           "initial": "y",
           "final": "uè",
           "tiles": [
-            "y",
-            "uè"
+            "yuè",
+            "liang"
           ],
           "audio": "e16_pu_i3.mp3"
         },
         {
-          "pinyin": "xié",
-          "hanzi": "鞋",
+          "pinyin": "xiézi",
+          "hanzi": "鞋子",
           "english": "shoes",
           "emoji": "",
           "initial": "x",
           "final": "ié",
           "tiles": [
-            "x",
-            "ié"
+            "xié",
+            "zi"
           ],
           "audio": "e16_pu_i4.mp3"
         },
@@ -15023,23 +15024,23 @@
           "audio": "e16_pu_i2.mp3"
         },
         {
-          "pinyin": "yuè",
-          "hanzi": "月",
+          "pinyin": "yuèliang",
+          "hanzi": "月亮",
           "english": "moon",
           "tiles": [
-            "y",
-            "uè"
+            "yuè",
+            "liang"
           ],
           "distractor_tiles": [],
           "audio": "e16_pu_i3.mp3"
         },
         {
-          "pinyin": "xié",
-          "hanzi": "鞋",
+          "pinyin": "xiézi",
+          "hanzi": "鞋子",
           "english": "shoes",
           "tiles": [
-            "x",
-            "ié"
+            "xié",
+            "zi"
           ],
           "distractor_tiles": [],
           "audio": "e16_pu_i4.mp3"
@@ -15197,12 +15198,12 @@
           "level_up": false,
           "type": "picture_pick",
           "badge": "MEMORY 2/2",
-          "prompt_en": "Which picture is chūn?",
-          "prompt_zh": "邊幅圖係 chūn？",
+          "prompt_en": "Which picture is chūntiān?",
+          "prompt_zh": "邊幅圖係 chūntiān？",
           "prompt_audio": "e17_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "chūn"
+            "text": "chūntiān"
           },
           "options": [
             {
@@ -15212,7 +15213,7 @@
             },
             {
               "id": "spring",
-              "label": "chūn",
+              "label": "chūntiān",
               "emoji": "🌸"
             },
             {
@@ -15227,8 +15228,8 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "Spring blossoms, because chūn means spring!",
-          "explanation_short": "chūn = spring 春",
+          "explanation_en": "Spring blossoms, because chūntiān means spring!",
+          "explanation_short": "chūntiān = spring 春天",
           "explanation_audio": "e17_R2x.mp3",
           "pause_s": 30.56,
           "answer_start_s": 37.18,
@@ -15247,8 +15248,8 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e17_q1z.mp3",
-            "pinyin": "xīng",
-            "hanzi": "星",
+            "pinyin": "xīngxing",
+            "hanzi": "星星",
             "english": "star"
           },
           "options": [
@@ -15274,7 +15275,7 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "Like sing: ing! xīng, star!",
+          "explanation_en": "Like sing: ing! xīngxing, star!",
           "explanation_short": "Back + open = ing",
           "explanation_audio": "e17_q1x.mp3",
           "pause_s": 232.29,
@@ -15294,15 +15295,15 @@
           "stimulus": {
             "kind": "listen",
             "audio": "e17_q1lz.mp3",
-            "pinyin": "xīng · xīn",
-            "hanzi": "星　心",
+            "pinyin": "xīngxing · xīn",
+            "hanzi": "星星　心",
             "english": null
           },
           "options": [
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "xīng (star)"
+              "reveal_label": "xīngxing (star)"
             },
             {
               "id": "B",
@@ -15390,7 +15391,7 @@
             },
             {
               "id": "star",
-              "label": "xīng",
+              "label": "xīngxing",
               "emoji": "⭐"
             },
             {
@@ -15569,7 +15570,7 @@
             },
             {
               "id": "xīng",
-              "label": "xīng",
+              "label": "xīngxing",
               "reveal_label": ""
             }
           ],
@@ -15603,7 +15604,7 @@
             },
             {
               "id": "star",
-              "label": "xīng",
+              "label": "xīngxing",
               "emoji": "⭐"
             },
             {
@@ -15651,7 +15652,7 @@
             },
             {
               "id": "star",
-              "label": "xīng",
+              "label": "xīngxing",
               "emoji": "⭐"
             },
             {
@@ -15815,15 +15816,15 @@
           "audio": "e17_eng_i1.mp3"
         },
         {
-          "pinyin": "xīng",
-          "hanzi": "星",
+          "pinyin": "xīngxing",
+          "hanzi": "星星",
           "english": "star",
           "emoji": "",
           "initial": "x",
           "final": "īng",
           "tiles": [
-            "x",
-            "īng"
+            "xīng",
+            "xing"
           ],
           "audio": "e17_ing_i0.mp3"
         },
@@ -15906,15 +15907,15 @@
           "audio": "e17_pu_i4.mp3"
         },
         {
-          "pinyin": "chūn",
-          "hanzi": "春",
+          "pinyin": "chūntiān",
+          "hanzi": "春天",
           "english": "spring",
           "emoji": "",
           "initial": "ch",
           "final": "ūn",
           "tiles": [
-            "ch",
-            "ūn"
+            "chūn",
+            "tiān"
           ],
           "audio": "e17_R2xz.mp3"
         }
@@ -15932,12 +15933,12 @@
           "audio": "e17_R1z.mp3"
         },
         {
-          "pinyin": "chūn",
-          "hanzi": "春",
+          "pinyin": "chūntiān",
+          "hanzi": "春天",
           "english": "spring",
           "tiles": [
-            "ch",
-            "ūn"
+            "chūn",
+            "tiān"
           ],
           "distractor_tiles": [],
           "audio": "e17_R2xz.mp3"
@@ -15987,12 +15988,12 @@
           "audio": "e17_eng_i1.mp3"
         },
         {
-          "pinyin": "xīng",
-          "hanzi": "星",
+          "pinyin": "xīngxing",
+          "hanzi": "星星",
           "english": "star",
           "tiles": [
-            "x",
-            "īng"
+            "xīng",
+            "xing"
           ],
           "distractor_tiles": [],
           "audio": "e17_ing_i0.mp3"
@@ -16158,7 +16159,7 @@
             },
             {
               "id": "star",
-              "label": "xīng",
+              "label": "xīngxing",
               "emoji": "⭐"
             },
             {
