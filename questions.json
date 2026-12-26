@@ -265,7 +265,7 @@
           "badge": "Vowel 4/6 · i",
           "prompt_en": "Which vowel makes a big wide smile like bee, NOT sit?",
           "prompt_zh": "邊個韻母要笑到大大，似英文 bee？",
-          "prompt_audio": "e1_q3a.mp3",
+          "prompt_audio": "e1_q4a.mp3",
           "stimulus": {
             "kind": "picture",
             "emoji": "🐝",
@@ -296,7 +296,7 @@
           "answer_index": 2,
           "explanation_en": "It's i! Big wide cheesy smile with your teeth close together, like bee!",
           "explanation_short": "i · Big wide smile, teeth close · 笑到大大",
-          "explanation_audio": "e1_q3b.mp3",
+          "explanation_audio": "e1_q4b.mp3",
           "pause_s": 262.97,
           "answer_start_s": 265.82,
           "resume_s": 271.96,
