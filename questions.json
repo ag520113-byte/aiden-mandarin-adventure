@@ -419,12 +419,18 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "ī (wide smile)"
+              "reveal_label": "ī (wide smile)",
+              "pinyin": "ī",
+              "english": "wide smile",
+              "audio": "door_ep1_q7_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "ū (round lips)"
+              "reveal_label": "ū (round lips)",
+              "pinyin": "ū",
+              "english": "round lips",
+              "audio": "door_ep1_q7_B.mp3"
             }
           ],
           "answer_index": 0,
@@ -434,7 +440,8 @@
           "pause_s": 328.46,
           "answer_start_s": 331.31,
           "resume_s": 337.59,
-          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)",
+          "show_pinyin_before_answer": false
         },
         {
           "id": "ep1_q8",
@@ -457,12 +464,18 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "ū (back tongue)"
+              "reveal_label": "ū (back tongue)",
+              "pinyin": "ū",
+              "english": "back tongue",
+              "audio": "door_ep1_q8_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "ǖ (ee + round lips)"
+              "reveal_label": "ǖ (ee + round lips)",
+              "pinyin": "ǖ",
+              "english": "ee + round lips",
+              "audio": "door_ep1_q8_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -472,7 +485,8 @@
           "pause_s": 349.69,
           "answer_start_s": 352.54,
           "resume_s": 359.41,
-          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)",
+          "show_pinyin_before_answer": false
         },
         {
           "id": "ep1_q9",
@@ -583,12 +597,18 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "ō (round ring)"
+              "reveal_label": "ō (round ring)",
+              "pinyin": "ō",
+              "english": "round ring",
+              "audio": "door_ep1_q11_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "ē (lips flat and relaxed)"
+              "reveal_label": "ē (lips flat and relaxed)",
+              "pinyin": "ē",
+              "english": "lips flat and relaxed",
+              "audio": "door_ep1_q11_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -598,7 +618,8 @@
           "pause_s": 404.59,
           "answer_start_s": 407.44,
           "resume_s": 412.52,
-          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)"
+          "timing_source": "ep1v7 timeline.build() (video_rebuilds_p0/ep01_v7_timings.json)",
+          "show_pinyin_before_answer": false
         },
         {
           "id": "ep1_q12",
@@ -851,12 +872,18 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "ā (mouth wide open)"
+              "reveal_label": "ā (mouth wide open)",
+              "pinyin": "ā",
+              "english": "mouth wide open",
+              "audio": "door_ep2_R2_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "ō (round lips)"
+              "reveal_label": "ō (round lips)",
+              "pinyin": "ō",
+              "english": "round lips",
+              "audio": "door_ep2_R2_B.mp3"
             }
           ],
           "answer_index": 0,
@@ -867,7 +894,8 @@
           "answer_start_s": 77.9,
           "resume_s": 84.35,
           "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
-          "mouth_shape": "feel"
+          "mouth_shape": "feel",
+          "show_pinyin_before_answer": false
         },
         {
           "id": "ep2_q1",
@@ -940,12 +968,18 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "í (Tone 2 · rises)"
+              "reveal_label": "í (Tone 2 · rises)",
+              "pinyin": "í",
+              "english": "Tone 2 · rises",
+              "audio": "door_ep2_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "ǐ (Tone 3 · dips)"
+              "reveal_label": "ǐ (Tone 3 · dips)",
+              "pinyin": "ǐ",
+              "english": "Tone 3 · dips",
+              "audio": "door_ep2_q1L_B.mp3"
             }
           ],
           "answer_index": 0,
@@ -955,7 +989,8 @@
           "pause_s": 253.09,
           "answer_start_s": 255.94,
           "resume_s": 262.75,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
+          "show_pinyin_before_answer": false
         },
         {
           "id": "ep2_q2",
@@ -1127,12 +1162,18 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "ú (Tone 2 · rises)"
+              "reveal_label": "ú (Tone 2 · rises)",
+              "pinyin": "ú",
+              "english": "Tone 2 · rises",
+              "audio": "door_ep2_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "ǔ (Tone 3 · dips)"
+              "reveal_label": "ǔ (Tone 3 · dips)",
+              "pinyin": "ǔ",
+              "english": "Tone 3 · dips",
+              "audio": "door_ep2_q3L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -1142,7 +1183,8 @@
           "pause_s": 328.38,
           "answer_start_s": 331.23,
           "resume_s": 337.77,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
+          "show_pinyin_before_answer": false
         },
         {
           "id": "ep2_q4",
@@ -1212,12 +1254,18 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "é (Tone 2 · rises)"
+              "reveal_label": "é (Tone 2 · rises)",
+              "pinyin": "é",
+              "english": "Tone 2 · rises",
+              "audio": "door_ep2_q4L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "è (Tone 4 · drops)"
+              "reveal_label": "è (Tone 4 · drops)",
+              "pinyin": "è",
+              "english": "Tone 4 · drops",
+              "audio": "door_ep2_q4L_B.mp3"
             }
           ],
           "answer_index": 0,
@@ -1227,7 +1275,8 @@
           "pause_s": 373.57,
           "answer_start_s": 376.42,
           "resume_s": 383.57,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
+          "show_pinyin_before_answer": false
         },
         {
           "id": "ep2_q5",
@@ -1300,12 +1349,18 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "ī (Tone 1 · flat)"
+              "reveal_label": "ī (Tone 1 · flat)",
+              "pinyin": "ī",
+              "english": "Tone 1 · flat",
+              "audio": "door_ep2_q5L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "í (Tone 2 · rises)"
+              "reveal_label": "í (Tone 2 · rises)",
+              "pinyin": "í",
+              "english": "Tone 2 · rises",
+              "audio": "door_ep2_q5L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -1315,7 +1370,8 @@
           "pause_s": 411.43,
           "answer_start_s": 414.28,
           "resume_s": 421.37,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
+          "show_pinyin_before_answer": false
         },
         {
           "id": "ep2_q6",
@@ -1682,12 +1738,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "pà (scared)"
+              "reveal_label": "pà (scared)",
+              "pinyin": "pà",
+              "english": "scared",
+              "hanzi": "怕",
+              "audio": "door_ep3_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "bàba (dad)"
+              "reveal_label": "bàba (dad)",
+              "pinyin": "bàba",
+              "english": "dad",
+              "hanzi": "爸爸",
+              "audio": "door_ep3_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -1697,7 +1761,8 @@
           "pause_s": 236.38,
           "answer_start_s": 240.63,
           "resume_s": 247.37,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep3_q2",
@@ -1760,28 +1825,37 @@
           "prompt_zh": "升級！邊幅圖係 mǎ？",
           "prompt_audio": "e3_q2Lp.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep3_q2L.mp3"
           },
           "options": [
             {
               "id": "mum",
               "label": "māma",
-              "emoji": "👩"
+              "emoji": "👩",
+              "english": "mum",
+              "hanzi": "媽媽"
             },
             {
               "id": "horse",
               "label": "mǎ",
-              "emoji": "🐴"
+              "emoji": "🐴",
+              "english": "horse",
+              "hanzi": "馬"
             },
             {
               "id": "rice",
               "label": "mǐ",
-              "emoji": "🍚"
+              "emoji": "🍚",
+              "english": "rice",
+              "hanzi": "米"
             },
             {
               "id": "dad",
               "label": "bàba",
-              "emoji": "👨"
+              "emoji": "👨",
+              "english": "dad",
+              "hanzi": "爸爸"
             }
           ],
           "answer_index": 1,
@@ -1858,12 +1932,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "mǎ (horse)"
+              "reveal_label": "mǎ (horse)",
+              "pinyin": "mǎ",
+              "english": "horse",
+              "hanzi": "馬",
+              "audio": "door_ep3_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "māma (mum)"
+              "reveal_label": "māma (mum)",
+              "pinyin": "māma",
+              "english": "mum",
+              "hanzi": "媽媽",
+              "audio": "door_ep3_q3L_B.mp3"
             }
           ],
           "answer_index": 0,
@@ -1873,7 +1955,8 @@
           "pause_s": 305.66,
           "answer_start_s": 309.89,
           "resume_s": 315.28,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep3_q4",
@@ -1886,28 +1969,37 @@
           "prompt_audio": "e3_q4p.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "m + ǐ"
+            "text": "m + ǐ",
+            "audio": "stim_ep3_q4.mp3"
           },
           "options": [
             {
               "id": "rice",
-              "label": "rice",
-              "emoji": "🍚"
+              "label": "mǐ",
+              "emoji": "🍚",
+              "english": "rice",
+              "hanzi": "米"
             },
             {
               "id": "horse",
-              "label": "horse",
-              "emoji": "🐴"
+              "label": "mǎ",
+              "emoji": "🐴",
+              "english": "horse",
+              "hanzi": "馬"
             },
             {
               "id": "octopus",
-              "label": "octopus",
-              "emoji": "🐙"
+              "label": "zhāngyú",
+              "emoji": "🐙",
+              "english": "octopus",
+              "hanzi": "章魚"
             },
             {
               "id": "hair",
-              "label": "hair",
-              "emoji": "💇"
+              "label": "tóufa",
+              "emoji": "💇",
+              "english": "hair",
+              "hanzi": "頭髮"
             }
           ],
           "answer_index": 0,
@@ -1929,28 +2021,37 @@
           "prompt_zh": "升級！邊幅圖係 bā？",
           "prompt_audio": "e3_q4Lp.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep3_q4L.mp3"
           },
           "options": [
             {
               "id": "dad",
               "label": "bàba",
-              "emoji": "👨"
+              "emoji": "👨",
+              "english": "dad",
+              "hanzi": "爸爸"
             },
             {
               "id": "octopus",
               "label": "bā",
-              "emoji": "8️⃣"
+              "emoji": "8️⃣",
+              "english": "eight",
+              "hanzi": "八"
             },
             {
               "id": "granny",
               "label": "pópo",
-              "emoji": "👵"
+              "emoji": "👵",
+              "english": "granny",
+              "hanzi": "婆婆"
             },
             {
               "id": "mum",
               "label": "māma",
-              "emoji": "👩"
+              "emoji": "👩",
+              "english": "mum",
+              "hanzi": "媽媽"
             }
           ],
           "answer_index": 1,
@@ -2117,12 +2218,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "fúqi (good luck)"
+              "reveal_label": "fúqi (good luck)",
+              "pinyin": "fúqi",
+              "english": "good luck",
+              "hanzi": "福氣",
+              "audio": "door_ep3_q6L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "tóufa (hair)"
+              "reveal_label": "tóufa (hair)",
+              "pinyin": "tóufa",
+              "english": "hair",
+              "hanzi": "頭髮",
+              "audio": "door_ep3_q6L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -2132,7 +2241,8 @@
           "pause_s": 410,
           "answer_start_s": 414.33,
           "resume_s": 420.13,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         }
       ],
       "vocab": [
@@ -2468,28 +2578,37 @@
           "prompt_audio": "e4_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "tóufa"
+            "text": "tóufa",
+            "audio": "stim_ep4_R2.mp3"
           },
           "options": [
             {
               "id": "fan",
-              "label": "fan",
-              "emoji": "🪭"
+              "label": "shànzi",
+              "emoji": "🪭",
+              "english": "fan",
+              "hanzi": "扇子"
             },
             {
               "id": "hair",
-              "label": "hair",
-              "emoji": "💇"
+              "label": "tóufa",
+              "emoji": "💇",
+              "english": "hair",
+              "hanzi": "頭髮"
             },
             {
               "id": "dad",
-              "label": "dad",
-              "emoji": "👨"
+              "label": "bàba",
+              "emoji": "👨",
+              "english": "dad",
+              "hanzi": "爸爸"
             },
             {
               "id": "rice",
-              "label": "rice",
-              "emoji": "🍚"
+              "label": "mǐ",
+              "emoji": "🍚",
+              "english": "rice",
+              "hanzi": "米"
             }
           ],
           "answer_index": 1,
@@ -2751,28 +2870,37 @@
           "prompt_zh": "升級！邊幅圖係 pópo？",
           "prompt_audio": "e4_q3L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep4_q3L.mp3"
           },
           "options": [
             {
               "id": "dad",
               "label": "bàba",
-              "emoji": "👨"
+              "emoji": "👨",
+              "english": "dad",
+              "hanzi": "爸爸"
             },
             {
               "id": "mum",
               "label": "māma",
-              "emoji": "👩"
+              "emoji": "👩",
+              "english": "mum",
+              "hanzi": "媽媽"
             },
             {
               "id": "granny",
               "label": "pópo",
-              "emoji": "👵"
+              "emoji": "👵",
+              "english": "granny",
+              "hanzi": "婆婆"
             },
             {
               "id": "horse",
               "label": "mǎ",
-              "emoji": "🐴"
+              "emoji": "🐴",
+              "english": "horse",
+              "hanzi": "馬"
             }
           ],
           "answer_index": 2,
@@ -2852,12 +2980,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "bá (Tone 2 · rises)"
+              "reveal_label": "bá (Tone 2 · rises)",
+              "pinyin": "bá",
+              "english": "Tone 2 · rises",
+              "hanzi": "拔",
+              "audio": "door_ep4_q4L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "bǎ (Tone 3 · dips)"
+              "reveal_label": "bǎ (Tone 3 · dips)",
+              "pinyin": "bǎ",
+              "english": "Tone 3 · dips",
+              "hanzi": "把",
+              "audio": "door_ep4_q4L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -2867,7 +3003,8 @@
           "pause_s": 265.46,
           "answer_start_s": 268.31,
           "resume_s": 275.66,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
+          "show_pinyin_before_answer": false
         },
         {
           "id": "ep4_q5",
@@ -2889,22 +3026,30 @@
             {
               "id": "horse",
               "label": "mǎ",
-              "emoji": "🐴"
+              "emoji": "🐴",
+              "english": "horse",
+              "hanzi": "馬"
             },
             {
               "id": "rice",
               "label": "mǐ",
-              "emoji": "🍚"
+              "emoji": "🍚",
+              "english": "rice",
+              "hanzi": "米"
             },
             {
               "id": "mum",
               "label": "māma",
-              "emoji": "👩"
+              "emoji": "👩",
+              "english": "mum",
+              "hanzi": "媽媽"
             },
             {
               "id": "eight",
               "label": "bā",
-              "emoji": "8️⃣"
+              "emoji": "8️⃣",
+              "english": "eight",
+              "hanzi": "八"
             }
           ],
           "answer_index": 1,
@@ -3115,32 +3260,37 @@
           "prompt_zh": "升級！邊幅圖係 fúqi？",
           "prompt_audio": "e4_q7L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep4_q7L.mp3"
           },
           "options": [
             {
               "id": "bà",
               "label": "bàba",
               "emoji": "👨",
-              "reveal_label": ""
+              "english": "dad",
+              "hanzi": "爸爸"
             },
             {
               "id": "fu",
               "label": "fúqi",
               "emoji": "🍀",
-              "reveal_label": "fúqi (good luck)"
+              "english": "good luck",
+              "hanzi": "福氣"
             },
             {
               "id": "mǎ",
               "label": "mǎ",
               "emoji": "🐴",
-              "reveal_label": ""
+              "english": "horse",
+              "hanzi": "馬"
             },
             {
               "id": "fà",
               "label": "tóufa",
               "emoji": "💇",
-              "reveal_label": ""
+              "english": "hair",
+              "hanzi": "頭髮"
             }
           ],
           "answer_index": 1,
@@ -3516,22 +3666,30 @@
             {
               "id": "horse",
               "label": "mǎ",
-              "emoji": "🐴"
+              "emoji": "🐴",
+              "english": "horse",
+              "hanzi": "馬"
             },
             {
               "id": "rice",
               "label": "mǐ",
-              "emoji": "🍚"
+              "emoji": "🍚",
+              "english": "rice",
+              "hanzi": "米"
             },
             {
               "id": "mum",
               "label": "māma",
-              "emoji": "👩"
+              "emoji": "👩",
+              "english": "mum",
+              "hanzi": "媽媽"
             },
             {
               "id": "dad",
               "label": "bàba",
-              "emoji": "👨"
+              "emoji": "👨",
+              "english": "dad",
+              "hanzi": "爸爸"
             }
           ],
           "answer_index": 0,
@@ -3655,12 +3813,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "tùzi (rabbit)"
+              "reveal_label": "tùzi (rabbit)",
+              "pinyin": "tùzi",
+              "english": "rabbit",
+              "hanzi": "兔子",
+              "audio": "door_ep5_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "dùzi (tummy)"
+              "reveal_label": "dùzi (tummy)",
+              "pinyin": "dùzi",
+              "english": "tummy",
+              "hanzi": "肚子",
+              "audio": "door_ep5_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -3670,7 +3836,8 @@
           "pause_s": 187.3,
           "answer_start_s": 191.57,
           "resume_s": 195.06,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep5_q2",
@@ -3733,28 +3900,37 @@
           "prompt_zh": "升級！邊幅圖係 dà？",
           "prompt_audio": "e5_q2L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep5_q2L.mp3"
           },
           "options": [
             {
               "id": "rabbit",
               "label": "tùzi",
-              "emoji": "🐰"
+              "emoji": "🐰",
+              "english": "rabbit",
+              "hanzi": "兔子"
             },
             {
               "id": "elephant",
               "label": "dà",
-              "emoji": "🐘"
+              "emoji": "🐘",
+              "english": "big",
+              "hanzi": "大"
             },
             {
               "id": "frog",
               "label": "lǜ",
-              "emoji": "🐸"
+              "emoji": "🐸",
+              "english": "green",
+              "hanzi": "綠"
             },
             {
               "id": "lolly",
-              "label": "lā",
-              "emoji": "🍭"
+              "label": "táng",
+              "emoji": "🍭",
+              "english": "lolly",
+              "hanzi": "糖"
             }
           ],
           "answer_index": 1,
@@ -3833,12 +4009,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "lǜ (green)"
+              "reveal_label": "lǜ (green)",
+              "pinyin": "lǜ",
+              "english": "green",
+              "hanzi": "綠",
+              "audio": "door_ep5_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "nǚhái (girl)"
+              "reveal_label": "nǚhái (girl)",
+              "pinyin": "nǚhái",
+              "english": "girl",
+              "hanzi": "女孩",
+              "audio": "door_ep5_q3L_B.mp3"
             }
           ],
           "answer_index": 0,
@@ -3848,7 +4032,8 @@
           "pause_s": 233.23,
           "answer_start_s": 237.52,
           "resume_s": 240.74,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep5_q4",
@@ -3948,28 +4133,37 @@
           "prompt_audio": "e5_q5a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "l + ǜ"
+            "text": "l + ǜ",
+            "audio": "stim_ep5_q5.mp3"
           },
           "options": [
             {
               "id": "frog",
-              "label": "green",
-              "emoji": "🟩"
+              "label": "lǜ",
+              "emoji": "🟩",
+              "english": "green",
+              "hanzi": "綠"
             },
             {
               "id": "rabbit",
-              "label": "rabbit",
-              "emoji": "🐰"
+              "label": "tùzi",
+              "emoji": "🐰",
+              "english": "rabbit",
+              "hanzi": "兔子"
             },
             {
               "id": "girl",
-              "label": "girl",
-              "emoji": "👧"
+              "label": "nǚhái",
+              "emoji": "👧",
+              "english": "girl",
+              "hanzi": "女孩"
             },
             {
               "id": "elephant",
-              "label": "elephant",
-              "emoji": "🐘"
+              "label": "dàxiàng",
+              "emoji": "🐘",
+              "english": "elephant",
+              "hanzi": "大象"
             }
           ],
           "answer_index": 0,
@@ -3991,28 +4185,37 @@
           "prompt_zh": "升級！邊幅圖係 nǚhái？",
           "prompt_audio": "e5_q5L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep5_q5L.mp3"
           },
           "options": [
             {
               "id": "you",
               "label": "nǐ",
-              "emoji": "🫵"
+              "emoji": "🫵",
+              "english": "you",
+              "hanzi": "你"
             },
             {
               "id": "girl",
               "label": "nǚhái",
-              "emoji": "👧"
+              "emoji": "👧",
+              "english": "girl",
+              "hanzi": "女孩"
             },
             {
               "id": "dog",
-              "label": "tī",
-              "emoji": "🐶"
+              "label": "gǒu",
+              "emoji": "🐶",
+              "english": "dog",
+              "hanzi": "狗"
             },
             {
               "id": "tummy",
               "label": "dùzi",
-              "emoji": "🫃"
+              "emoji": "🫃",
+              "english": "tummy",
+              "hanzi": "肚子"
             }
           ],
           "answer_index": 1,
@@ -4427,28 +4630,37 @@
           "prompt_audio": "e6_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "nǚhái"
+            "text": "nǚhái",
+            "audio": "stim_ep6_R2.mp3"
           },
           "options": [
             {
               "id": "frog",
-              "label": "frog",
-              "emoji": "🐸"
+              "label": "qīngwā",
+              "emoji": "🐸",
+              "english": "frog",
+              "hanzi": "青蛙"
             },
             {
               "id": "girl",
-              "label": "girl",
-              "emoji": "👧"
+              "label": "nǚhái",
+              "emoji": "👧",
+              "english": "girl",
+              "hanzi": "女孩"
             },
             {
               "id": "you",
-              "label": "you",
-              "emoji": "🫵"
+              "label": "nǐ",
+              "emoji": "🫵",
+              "english": "you",
+              "hanzi": "你"
             },
             {
               "id": "rabbit",
-              "label": "rabbit",
-              "emoji": "🐰"
+              "label": "tùzi",
+              "emoji": "🐰",
+              "english": "rabbit",
+              "hanzi": "兔子"
             }
           ],
           "answer_index": 1,
@@ -4528,12 +4740,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "kù (cool)"
+              "reveal_label": "kù (cool)",
+              "pinyin": "kù",
+              "english": "cool",
+              "hanzi": "酷",
+              "audio": "door_ep6_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "gǔ (drum)"
+              "reveal_label": "gǔ (drum)",
+              "pinyin": "gǔ",
+              "english": "drum",
+              "hanzi": "鼓",
+              "audio": "door_ep6_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -4543,7 +4763,8 @@
           "pause_s": 202.69,
           "answer_start_s": 207.01,
           "resume_s": 211.69,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep6_q2",
@@ -4606,28 +4827,37 @@
           "prompt_zh": "升級！邊幅圖係 lǎohǔ？",
           "prompt_audio": "e6_q2L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep6_q2L.mp3"
           },
           "options": [
             {
               "id": "koala",
-              "label": "kù",
-              "emoji": "🐨"
+              "label": "kǎolā",
+              "emoji": "🐨",
+              "english": "koala",
+              "hanzi": "無尾熊"
             },
             {
               "id": "tiger",
               "label": "lǎohǔ",
-              "emoji": "🐯"
+              "emoji": "🐯",
+              "english": "tiger",
+              "hanzi": "老虎"
             },
             {
               "id": "drum",
               "label": "gǔ",
-              "emoji": "🥁"
+              "emoji": "🥁",
+              "english": "drum",
+              "hanzi": "鼓"
             },
             {
               "id": "card",
               "label": "kǎ",
-              "emoji": "🃏"
+              "emoji": "🃏",
+              "english": "card",
+              "hanzi": "卡"
             }
           ],
           "answer_index": 1,
@@ -4704,12 +4934,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "gē (song)"
+              "reveal_label": "gē (song)",
+              "pinyin": "gē",
+              "english": "song",
+              "hanzi": "歌",
+              "audio": "door_ep6_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "hē (drink)"
+              "reveal_label": "hē (drink)",
+              "pinyin": "hē",
+              "english": "drink",
+              "hanzi": "喝",
+              "audio": "door_ep6_q3L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -4719,7 +4957,8 @@
           "pause_s": 249.28,
           "answer_start_s": 253.52,
           "resume_s": 256.95,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep6_q4",
@@ -4819,28 +5058,37 @@
           "prompt_audio": "e6_q5a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "k + ǎ"
+            "text": "k + ǎ",
+            "audio": "stim_ep6_q5.mp3"
           },
           "options": [
             {
               "id": "card",
-              "label": "card",
-              "emoji": "🃏"
+              "label": "kǎ",
+              "emoji": "🃏",
+              "english": "card",
+              "hanzi": "卡"
             },
             {
               "id": "drum",
-              "label": "drum",
-              "emoji": "🥁"
+              "label": "gǔ",
+              "emoji": "🥁",
+              "english": "drum",
+              "hanzi": "鼓"
             },
             {
               "id": "tiger",
-              "label": "tiger",
-              "emoji": "🐯"
+              "label": "lǎohǔ",
+              "emoji": "🐯",
+              "english": "tiger",
+              "hanzi": "老虎"
             },
             {
               "id": "cool",
-              "label": "cool",
-              "emoji": "😎"
+              "label": "kù",
+              "emoji": "😎",
+              "english": "cool",
+              "hanzi": "酷"
             }
           ],
           "answer_index": 0,
@@ -4862,28 +5110,37 @@
           "prompt_zh": "升級！邊幅圖係 kù？",
           "prompt_audio": "e6_q5L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep6_q5L.mp3"
           },
           "options": [
             {
               "id": "sing",
               "label": "gē",
-              "emoji": "🎤"
+              "emoji": "🎤",
+              "english": "song",
+              "hanzi": "歌"
             },
             {
               "id": "drink",
               "label": "hē",
-              "emoji": "🥤"
+              "emoji": "🥤",
+              "english": "drink",
+              "hanzi": "喝"
             },
             {
               "id": "cool",
               "label": "kù",
-              "emoji": "😎"
+              "emoji": "😎",
+              "english": "cool",
+              "hanzi": "酷"
             },
             {
               "id": "koala",
-              "label": "kǎ",
-              "emoji": "🐨"
+              "label": "kǎolā",
+              "emoji": "🐨",
+              "english": "koala",
+              "hanzi": "無尾熊"
             }
           ],
           "answer_index": 2,
@@ -5322,28 +5579,37 @@
           "prompt_audio": "e7_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "lǎohǔ"
+            "text": "lǎohǔ",
+            "audio": "stim_ep7_R2.mp3"
           },
           "options": [
             {
               "id": "koala",
-              "label": "koala",
-              "emoji": "🐨"
+              "label": "kǎolā",
+              "emoji": "🐨",
+              "english": "koala",
+              "hanzi": "無尾熊"
             },
             {
               "id": "tiger",
-              "label": "tiger",
-              "emoji": "🐯"
+              "label": "lǎohǔ",
+              "emoji": "🐯",
+              "english": "tiger",
+              "hanzi": "老虎"
             },
             {
               "id": "drum",
-              "label": "drum",
-              "emoji": "🥁"
+              "label": "gǔ",
+              "emoji": "🥁",
+              "english": "drum",
+              "hanzi": "鼓"
             },
             {
               "id": "card",
-              "label": "card",
-              "emoji": "🃏"
+              "label": "kǎ",
+              "emoji": "🃏",
+              "english": "card",
+              "hanzi": "卡"
             }
           ],
           "answer_index": 1,
@@ -5423,12 +5689,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "qī (seven)"
+              "reveal_label": "qī (seven)",
+              "pinyin": "qī",
+              "english": "seven",
+              "hanzi": "七",
+              "audio": "door_ep7_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "jī (chicken)"
+              "reveal_label": "jī (chicken)",
+              "pinyin": "jī",
+              "english": "chicken",
+              "hanzi": "雞",
+              "audio": "door_ep7_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -5438,7 +5712,8 @@
           "pause_s": 216.6,
           "answer_start_s": 220.9,
           "resume_s": 224.5,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep7_q2",
@@ -5501,28 +5776,37 @@
           "prompt_zh": "升級！邊幅圖係 júzi？",
           "prompt_audio": "e7_q2L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep7_q2L.mp3"
           },
           "options": [
             {
               "id": "mandarin",
               "label": "júzi",
-              "emoji": "🍊"
+              "emoji": "🍊",
+              "english": "mandarin",
+              "hanzi": "橘子"
             },
             {
               "id": "chicken",
               "label": "jī",
-              "emoji": "🐔"
+              "emoji": "🐔",
+              "english": "chicken",
+              "hanzi": "雞"
             },
             {
               "id": "watermelon",
               "label": "xīguā",
-              "emoji": "🍉"
+              "emoji": "🍉",
+              "english": "watermelon",
+              "hanzi": "西瓜"
             },
             {
               "id": "wash",
               "label": "xǐ",
-              "emoji": "🧼"
+              "emoji": "🧼",
+              "english": "wash",
+              "hanzi": "洗"
             }
           ],
           "answer_index": 0,
@@ -5599,12 +5883,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "jī (chicken)"
+              "reveal_label": "jī (chicken)",
+              "pinyin": "jī",
+              "english": "chicken",
+              "hanzi": "雞",
+              "audio": "door_ep7_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "qī (seven)"
+              "reveal_label": "qī (seven)",
+              "pinyin": "qī",
+              "english": "seven",
+              "hanzi": "七",
+              "audio": "door_ep7_q3L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -5614,7 +5906,8 @@
           "pause_s": 263.86,
           "answer_start_s": 268.16,
           "resume_s": 271.45,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep7_q4",
@@ -5714,28 +6007,37 @@
           "prompt_audio": "e7_q5a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "q + ù"
+            "text": "q + ù",
+            "audio": "stim_ep7_q5.mp3"
           },
           "options": [
             {
               "id": "go",
               "label": "qù",
-              "emoji": "🚶"
+              "emoji": "🚶",
+              "english": "go",
+              "hanzi": "去"
             },
             {
               "id": "chicken",
               "label": "jī",
-              "emoji": "🐔"
+              "emoji": "🐔",
+              "english": "chicken",
+              "hanzi": "雞"
             },
             {
               "id": "seven",
               "label": "qī",
-              "emoji": "7️⃣"
+              "emoji": "7️⃣",
+              "english": "seven",
+              "hanzi": "七"
             },
             {
               "id": "sheep",
-              "label": "xǐ",
-              "emoji": "🐑"
+              "label": "yáng",
+              "emoji": "🐑",
+              "english": "sheep",
+              "hanzi": "羊"
             }
           ],
           "answer_index": 0,
@@ -5757,28 +6059,37 @@
           "prompt_zh": "升級！邊幅圖係 jī？",
           "prompt_audio": "e7_q5L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep7_q5L.mp3"
           },
           "options": [
             {
               "id": "mandarin",
               "label": "júzi",
-              "emoji": "🍊"
+              "emoji": "🍊",
+              "english": "mandarin",
+              "hanzi": "橘子"
             },
             {
               "id": "seven",
               "label": "qī",
-              "emoji": "7️⃣"
+              "emoji": "7️⃣",
+              "english": "seven",
+              "hanzi": "七"
             },
             {
               "id": "chicken",
               "label": "jī",
-              "emoji": "🐔"
+              "emoji": "🐔",
+              "english": "chicken",
+              "hanzi": "雞"
             },
             {
               "id": "wash",
               "label": "xǐ",
-              "emoji": "🧼"
+              "emoji": "🧼",
+              "english": "wash",
+              "hanzi": "洗"
             }
           ],
           "answer_index": 2,
@@ -6205,28 +6516,37 @@
           "prompt_audio": "e8_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "xǐ"
+            "text": "xǐ",
+            "audio": "stim_ep8_R2.mp3"
           },
           "options": [
             {
               "id": "go",
               "label": "qù",
-              "emoji": "🚶"
+              "emoji": "🚶",
+              "english": "go",
+              "hanzi": "去"
             },
             {
               "id": "seven",
               "label": "qī",
-              "emoji": "7️⃣"
+              "emoji": "7️⃣",
+              "english": "seven",
+              "hanzi": "七"
             },
             {
               "id": "chicken",
               "label": "jī",
-              "emoji": "🐔"
+              "emoji": "🐔",
+              "english": "chicken",
+              "hanzi": "雞"
             },
             {
               "id": "wash",
               "label": "xǐ",
-              "emoji": "🧼"
+              "emoji": "🧼",
+              "english": "wash",
+              "hanzi": "洗"
             }
           ],
           "answer_index": 3,
@@ -6296,28 +6616,37 @@
           "prompt_zh": "升級！邊幅圖係 dùzi？",
           "prompt_audio": "e8_q1L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep8_q1L.mp3"
           },
           "options": [
             {
               "id": "tummy",
               "label": "dùzi",
-              "emoji": "🫃"
+              "emoji": "🫃",
+              "english": "tummy",
+              "hanzi": "肚子"
             },
             {
               "id": "rabbit",
               "label": "tùzi",
-              "emoji": "🐰"
+              "emoji": "🐰",
+              "english": "rabbit",
+              "hanzi": "兔子"
             },
             {
               "id": "kick",
               "label": "tī",
-              "emoji": "⚽"
+              "emoji": "⚽",
+              "english": "kick",
+              "hanzi": "踢"
             },
             {
               "id": "elephant",
               "label": "dà",
-              "emoji": "🐘"
+              "emoji": "🐘",
+              "english": "big",
+              "hanzi": "大"
             }
           ],
           "answer_index": 0,
@@ -6396,12 +6725,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "nǚhái (girl)"
+              "reveal_label": "nǚhái (girl)",
+              "pinyin": "nǚhái",
+              "english": "girl",
+              "hanzi": "女孩",
+              "audio": "door_ep8_q2L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "lǜ (green)"
+              "reveal_label": "lǜ (green)",
+              "pinyin": "lǜ",
+              "english": "green",
+              "hanzi": "綠",
+              "audio": "door_ep8_q2L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -6411,7 +6748,8 @@
           "pause_s": 183.22,
           "answer_start_s": 186.07,
           "resume_s": 191.76,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep8_q3",
@@ -6567,29 +6905,37 @@
           "prompt_zh": "升級！邊幅圖係 hē？",
           "prompt_audio": "e8_q4L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep8_q4L.mp3"
           },
           "options": [
             {
               "id": "he",
               "label": "hē",
               "emoji": "🥤",
-              "reveal_label": "hē (drink)"
+              "english": "drink",
+              "hanzi": "喝"
             },
             {
               "id": "sing",
               "label": "gē",
-              "emoji": "🎤"
+              "emoji": "🎤",
+              "english": "song",
+              "hanzi": "歌"
             },
             {
               "id": "cool",
               "label": "kù",
-              "emoji": "😎"
+              "emoji": "😎",
+              "english": "cool",
+              "hanzi": "酷"
             },
             {
               "id": "card",
               "label": "kǎ",
-              "emoji": "🃏"
+              "emoji": "🃏",
+              "english": "card",
+              "hanzi": "卡"
             }
           ],
           "answer_index": 0,
@@ -6669,12 +7015,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "xīguā (watermelon)"
+              "reveal_label": "xīguā (watermelon)",
+              "pinyin": "xīguā",
+              "english": "watermelon",
+              "hanzi": "西瓜",
+              "audio": "door_ep8_q5L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "jī (chicken)"
+              "reveal_label": "jī (chicken)",
+              "pinyin": "jī",
+              "english": "chicken",
+              "hanzi": "雞",
+              "audio": "door_ep8_q5L_B.mp3"
             }
           ],
           "answer_index": 0,
@@ -6684,7 +7038,8 @@
           "pause_s": 278.1,
           "answer_start_s": 280.95,
           "resume_s": 287.76,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
+          "show_pinyin_before_answer": false
         },
         {
           "id": "ep8_q6",
@@ -6828,28 +7183,37 @@
           "prompt_zh": "升級！邊幅圖係 xīguā？",
           "prompt_audio": "e8_q7L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep8_q7L.mp3"
           },
           "options": [
             {
               "id": "chicken",
               "label": "jī",
-              "emoji": "🐔"
+              "emoji": "🐔",
+              "english": "chicken",
+              "hanzi": "雞"
             },
             {
               "id": "watermelon",
               "label": "xīguā",
-              "emoji": "🍉"
+              "emoji": "🍉",
+              "english": "watermelon",
+              "hanzi": "西瓜"
             },
             {
               "id": "mandarin",
               "label": "júzi",
-              "emoji": "🍊"
+              "emoji": "🍊",
+              "english": "mandarin",
+              "hanzi": "橘子"
             },
             {
               "id": "seven",
               "label": "qī",
-              "emoji": "7️⃣"
+              "emoji": "7️⃣",
+              "english": "seven",
+              "hanzi": "七"
             }
           ],
           "answer_index": 1,
@@ -7312,28 +7676,37 @@
           "prompt_audio": "e9_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "gǔ"
+            "text": "gǔ",
+            "audio": "stim_ep9_R2.mp3"
           },
           "options": [
             {
               "id": "card",
               "label": "kǎ",
-              "emoji": "🃏"
+              "emoji": "🃏",
+              "english": "card",
+              "hanzi": "卡"
             },
             {
               "id": "drum",
               "label": "gǔ",
-              "emoji": "🥁"
+              "emoji": "🥁",
+              "english": "drum",
+              "hanzi": "鼓"
             },
             {
               "id": "tiger",
               "label": "lǎohǔ",
-              "emoji": "🐯"
+              "emoji": "🐯",
+              "english": "tiger",
+              "hanzi": "老虎"
             },
             {
               "id": "cool",
               "label": "kù",
-              "emoji": "😎"
+              "emoji": "😎",
+              "english": "cool",
+              "hanzi": "酷"
             }
           ],
           "answer_index": 1,
@@ -7413,12 +7786,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "chī (eat)"
+              "reveal_label": "chī (eat)",
+              "pinyin": "chī",
+              "english": "eat",
+              "hanzi": "吃",
+              "audio": "door_ep9_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "zhū (pig)"
+              "reveal_label": "zhū (pig)",
+              "pinyin": "zhū",
+              "english": "pig",
+              "hanzi": "豬",
+              "audio": "door_ep9_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -7428,7 +7809,8 @@
           "pause_s": 296.44,
           "answer_start_s": 299.29,
           "resume_s": 305.09,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep9_q2",
@@ -7491,28 +7873,37 @@
           "prompt_zh": "升級！邊幅圖係 shū？",
           "prompt_audio": "e9_q2L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep9_q2L.mp3"
           },
           "options": [
             {
               "id": "pig",
               "label": "zhū",
-              "emoji": "🐷"
+              "emoji": "🐷",
+              "english": "pig",
+              "hanzi": "豬"
             },
             {
               "id": "paper",
               "label": "zhǐ",
-              "emoji": "📄"
+              "emoji": "📄",
+              "english": "paper",
+              "hanzi": "紙"
             },
             {
               "id": "book",
               "label": "shū",
-              "emoji": "📖"
+              "emoji": "📖",
+              "english": "book",
+              "hanzi": "書"
             },
             {
               "id": "person",
               "label": "rén",
-              "emoji": "🧑"
+              "emoji": "🧑",
+              "english": "person",
+              "hanzi": "人"
             }
           ],
           "answer_index": 2,
@@ -7590,12 +7981,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "rén (person)"
+              "reveal_label": "rén (person)",
+              "pinyin": "rén",
+              "english": "person",
+              "hanzi": "人",
+              "audio": "door_ep9_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "rè (hot)"
+              "reveal_label": "rè (hot)",
+              "pinyin": "rè",
+              "english": "hot",
+              "hanzi": "熱",
+              "audio": "door_ep9_q3L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -7605,7 +8004,8 @@
           "pause_s": 358.03,
           "answer_start_s": 360.88,
           "resume_s": 366.01,
-          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)"
+          "timing_source": "P0 rebuild timeline.build() (video_rebuilds_p0)",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep9_q4",
@@ -7705,28 +8105,37 @@
           "prompt_audio": "e9_q5a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "zh + ǐ"
+            "text": "zh + ǐ",
+            "audio": "stim_ep9_q5.mp3"
           },
           "options": [
             {
               "id": "paper",
               "label": "zhǐ",
-              "emoji": "📄"
+              "emoji": "📄",
+              "english": "paper",
+              "hanzi": "紙"
             },
             {
               "id": "pig",
               "label": "zhū",
-              "emoji": "🐷"
+              "emoji": "🐷",
+              "english": "pig",
+              "hanzi": "豬"
             },
             {
               "id": "book",
               "label": "shū",
-              "emoji": "📖"
+              "emoji": "📖",
+              "english": "book",
+              "hanzi": "書"
             },
             {
               "id": "eat",
               "label": "chī",
-              "emoji": "🍽️"
+              "emoji": "🍽️",
+              "english": "eat",
+              "hanzi": "吃飯"
             }
           ],
           "answer_index": 0,
@@ -7748,28 +8157,37 @@
           "prompt_zh": "升級！邊幅圖係 chē？",
           "prompt_audio": "e9_q5L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep9_q5L.mp3"
           },
           "options": [
             {
               "id": "person",
               "label": "rén",
-              "emoji": "🧑"
+              "emoji": "🧑",
+              "english": "person",
+              "hanzi": "人"
             },
             {
               "id": "car",
               "label": "chē",
-              "emoji": "🚗"
+              "emoji": "🚗",
+              "english": "car",
+              "hanzi": "車"
             },
             {
               "id": "hot",
               "label": "rè",
-              "emoji": "🥵"
+              "emoji": "🥵",
+              "english": "hot",
+              "hanzi": "熱"
             },
             {
               "id": "chips",
-              "label": "chī",
-              "emoji": "🍟"
+              "label": "shǔtiáo",
+              "emoji": "🍟",
+              "english": "chips",
+              "hanzi": "薯條"
             }
           ],
           "answer_index": 1,
@@ -8260,28 +8678,37 @@
           "prompt_audio": "e10_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "rén"
+            "text": "rén",
+            "audio": "stim_ep10_R2.mp3"
           },
           "options": [
             {
               "id": "pig",
               "label": "zhū",
-              "emoji": "🐷"
+              "emoji": "🐷",
+              "english": "pig",
+              "hanzi": "豬"
             },
             {
               "id": "book",
               "label": "shū",
-              "emoji": "📖"
+              "emoji": "📖",
+              "english": "book",
+              "hanzi": "書"
             },
             {
               "id": "person",
               "label": "rén",
-              "emoji": "🧑"
+              "emoji": "🧑",
+              "english": "person",
+              "hanzi": "人"
             },
             {
               "id": "paper",
               "label": "zhǐ",
-              "emoji": "📄"
+              "emoji": "📄",
+              "english": "paper",
+              "hanzi": "紙"
             }
           ],
           "answer_index": 2,
@@ -8361,12 +8788,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "cā (wipe)"
+              "reveal_label": "cā (wipe)",
+              "pinyin": "cā",
+              "english": "wipe",
+              "hanzi": "擦",
+              "audio": "door_ep10_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "zǐ (purple)"
+              "reveal_label": "zǐ (purple)",
+              "pinyin": "zǐ",
+              "english": "purple",
+              "hanzi": "紫",
+              "audio": "door_ep10_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -8376,7 +8811,8 @@
           "pause_s": 217.23,
           "answer_start_s": 221.61,
           "resume_s": 226.02,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep10_q2",
@@ -8439,32 +8875,37 @@
           "prompt_zh": "升級！邊幅圖係 sì？",
           "prompt_audio": "e10_q2L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep10_q2L.mp3"
           },
           "options": [
             {
               "id": "cu",
-              "label": "thick",
+              "label": "cū",
               "emoji": "🪵",
-              "reveal_label": "cū (thick)"
+              "english": "thick",
+              "hanzi": "粗"
             },
             {
               "id": "si",
-              "label": "four",
+              "label": "sì",
               "emoji": "4️⃣",
-              "reveal_label": "sì (four)"
+              "english": "four",
+              "hanzi": "四"
             },
             {
               "id": "ca",
-              "label": "wipe",
+              "label": "cā",
               "emoji": "🧽",
-              "reveal_label": "cā (wipe)"
+              "english": "wipe",
+              "hanzi": "擦"
             },
             {
               "id": "zi",
-              "label": "purple",
+              "label": "zǐ",
               "emoji": "🟣",
-              "reveal_label": "zǐ (purple)"
+              "english": "purple",
+              "hanzi": "紫"
             }
           ],
           "answer_index": 1,
@@ -8541,12 +8982,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "sì (four)"
+              "reveal_label": "sì (four)",
+              "pinyin": "sì",
+              "english": "four",
+              "hanzi": "四",
+              "audio": "door_ep10_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "shí (ten)"
+              "reveal_label": "shí (ten)",
+              "pinyin": "shí",
+              "english": "ten",
+              "hanzi": "十",
+              "audio": "door_ep10_q3L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -8556,7 +9005,8 @@
           "pause_s": 265.69,
           "answer_start_s": 270.12,
           "resume_s": 273.26,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep10_q4",
@@ -8656,30 +9106,37 @@
           "prompt_audio": "e10_q5a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "c + ā"
+            "text": "c + ā",
+            "audio": "stim_ep10_q5.mp3"
           },
           "options": [
             {
               "id": "eraser",
               "label": "cā",
-              "emoji": "🧽"
+              "emoji": "🧽",
+              "english": "wipe",
+              "hanzi": "擦"
             },
             {
               "id": "cu",
               "label": "cū",
               "emoji": "🪵",
-              "reveal_label": "cū (thick)"
+              "english": "thick",
+              "hanzi": "粗"
             },
             {
               "id": "si",
               "label": "sì",
               "emoji": "4️⃣",
-              "reveal_label": "sì (four)"
+              "english": "four",
+              "hanzi": "四"
             },
             {
               "id": "snake",
               "label": "shé",
-              "emoji": "🐍"
+              "emoji": "🐍",
+              "english": "snake",
+              "hanzi": "蛇"
             }
           ],
           "answer_index": 0,
@@ -8701,29 +9158,37 @@
           "prompt_zh": "升級！邊幅圖係 zǐ？",
           "prompt_audio": "e10_q5L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep10_q5L.mp3"
           },
           "options": [
             {
               "id": "paper",
               "label": "zhǐ",
-              "emoji": "📄"
+              "emoji": "📄",
+              "english": "paper",
+              "hanzi": "紙"
             },
             {
               "id": "purple",
               "label": "zǐ",
-              "emoji": "🟣"
+              "emoji": "🟣",
+              "english": "purple",
+              "hanzi": "紫"
             },
             {
               "id": "book",
               "label": "shū",
-              "emoji": "📖"
+              "emoji": "📖",
+              "english": "book",
+              "hanzi": "書"
             },
             {
               "id": "si",
               "label": "sì",
               "emoji": "4️⃣",
-              "reveal_label": "sì (four)"
+              "english": "four",
+              "hanzi": "四"
             }
           ],
           "answer_index": 1,
@@ -9143,32 +9608,37 @@
           "prompt_audio": "e11_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "zǐ"
+            "text": "zǐ",
+            "audio": "stim_ep11_R2.mp3"
           },
           "options": [
             {
               "id": "zhi",
-              "label": "paper",
+              "label": "zhǐ",
               "emoji": "📄",
-              "reveal_label": "zhǐ (paper)"
+              "english": "paper",
+              "hanzi": "紙"
             },
             {
               "id": "zi",
-              "label": "purple",
+              "label": "zǐ",
               "emoji": "🟣",
-              "reveal_label": "zǐ (purple)"
+              "english": "purple",
+              "hanzi": "紫"
             },
             {
               "id": "cu",
-              "label": "thick",
+              "label": "cū",
               "emoji": "🪵",
-              "reveal_label": "cū (thick)"
+              "english": "thick",
+              "hanzi": "粗"
             },
             {
               "id": "si",
-              "label": "four",
+              "label": "sì",
               "emoji": "4️⃣",
-              "reveal_label": "sì (four)"
+              "english": "four",
+              "hanzi": "四"
             }
           ],
           "answer_index": 1,
@@ -9200,22 +9670,30 @@
             {
               "id": "rain",
               "label": "yǔ",
-              "emoji": "🌧️"
+              "emoji": "🌧️",
+              "english": "rain",
+              "hanzi": "雨"
             },
             {
               "id": "fish",
               "label": "yú",
-              "emoji": "🐟"
+              "emoji": "🐟",
+              "english": "fish",
+              "hanzi": "魚"
             },
             {
               "id": "clothes",
               "label": "yīfu",
-              "emoji": "👕"
+              "emoji": "👕",
+              "english": "clothes",
+              "hanzi": "衣服"
             },
             {
               "id": "socks",
               "label": "wàzi",
-              "emoji": "🧦"
+              "emoji": "🧦",
+              "english": "socks",
+              "hanzi": "襪子"
             }
           ],
           "answer_index": 0,
@@ -9247,12 +9725,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "yǔ (rain)"
+              "reveal_label": "yǔ (rain)",
+              "pinyin": "yǔ",
+              "english": "rain",
+              "hanzi": "雨",
+              "audio": "door_ep11_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "yú (fish)"
+              "reveal_label": "yú (fish)",
+              "pinyin": "yú",
+              "english": "fish",
+              "hanzi": "魚",
+              "audio": "door_ep11_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -9262,7 +9748,8 @@
           "pause_s": 182.92,
           "answer_start_s": 187.15,
           "resume_s": 191.04,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep11_q2",
@@ -9325,28 +9812,37 @@
           "prompt_zh": "升級！邊幅圖係 wàzi？",
           "prompt_audio": "e11_q2L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep11_q2L.mp3"
           },
           "options": [
             {
               "id": "me",
               "label": "wǒ",
-              "emoji": "🙋"
+              "emoji": "🙋",
+              "english": "me / I",
+              "hanzi": "我"
             },
             {
               "id": "socks",
               "label": "wàzi",
-              "emoji": "🧦"
+              "emoji": "🧦",
+              "english": "socks",
+              "hanzi": "襪子"
             },
             {
               "id": "clothes",
               "label": "yīfu",
-              "emoji": "👕"
+              "emoji": "👕",
+              "english": "clothes",
+              "hanzi": "衣服"
             },
             {
               "id": "rain",
               "label": "yǔ",
-              "emoji": "🌧️"
+              "emoji": "🌧️",
+              "english": "rain",
+              "hanzi": "雨"
             }
           ],
           "answer_index": 1,
@@ -9423,12 +9919,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "wǒ (me)"
+              "reveal_label": "wǒ (me)",
+              "pinyin": "wǒ",
+              "english": "me",
+              "hanzi": "我",
+              "audio": "door_ep11_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "wǔ (five)"
+              "reveal_label": "wǔ (five)",
+              "pinyin": "wǔ",
+              "english": "five",
+              "hanzi": "五",
+              "audio": "door_ep11_q3L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -9438,7 +9942,8 @@
           "pause_s": 227.4,
           "answer_start_s": 231.67,
           "resume_s": 235.54,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep11_q4",
@@ -9538,28 +10043,37 @@
           "prompt_audio": "e11_q5a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "w + à"
+            "text": "w + à",
+            "audio": "stim_ep11_q5.mp3"
           },
           "options": [
             {
               "id": "socks",
               "label": "wàzi",
-              "emoji": "🧦"
+              "emoji": "🧦",
+              "english": "socks",
+              "hanzi": "襪子"
             },
             {
               "id": "me",
               "label": "wǒ",
-              "emoji": "🙋"
+              "emoji": "🙋",
+              "english": "me / I",
+              "hanzi": "我"
             },
             {
               "id": "rain",
               "label": "yǔ",
-              "emoji": "🌧️"
+              "emoji": "🌧️",
+              "english": "rain",
+              "hanzi": "雨"
             },
             {
               "id": "fish",
               "label": "yú",
-              "emoji": "🐟"
+              "emoji": "🐟",
+              "english": "fish",
+              "hanzi": "魚"
             }
           ],
           "answer_index": 0,
@@ -9581,28 +10095,37 @@
           "prompt_zh": "升級！邊幅圖係 yú？",
           "prompt_audio": "e11_q5L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep11_q5L.mp3"
           },
           "options": [
             {
               "id": "rain",
               "label": "yǔ",
-              "emoji": "🌧️"
+              "emoji": "🌧️",
+              "english": "rain",
+              "hanzi": "雨"
             },
             {
               "id": "clothes",
               "label": "yīfu",
-              "emoji": "👕"
+              "emoji": "👕",
+              "english": "clothes",
+              "hanzi": "衣服"
             },
             {
               "id": "fish",
               "label": "yú",
-              "emoji": "🐟"
+              "emoji": "🐟",
+              "english": "fish",
+              "hanzi": "魚"
             },
             {
               "id": "socks",
               "label": "wàzi",
-              "emoji": "🧦"
+              "emoji": "🧦",
+              "english": "socks",
+              "hanzi": "襪子"
             }
           ],
           "answer_index": 2,
@@ -10126,28 +10649,37 @@
           "prompt_audio": "e12_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "wàzi"
+            "text": "wàzi",
+            "audio": "stim_ep12_R2.mp3"
           },
           "options": [
             {
               "id": "rain",
               "label": "yǔ",
-              "emoji": "🌧️"
+              "emoji": "🌧️",
+              "english": "rain",
+              "hanzi": "雨"
             },
             {
               "id": "fish",
               "label": "yú",
-              "emoji": "🐟"
+              "emoji": "🐟",
+              "english": "fish",
+              "hanzi": "魚"
             },
             {
               "id": "clothes",
               "label": "yīfu",
-              "emoji": "👕"
+              "emoji": "👕",
+              "english": "clothes",
+              "hanzi": "衣服"
             },
             {
               "id": "socks",
               "label": "wàzi",
-              "emoji": "🧦"
+              "emoji": "🧦",
+              "english": "socks",
+              "hanzi": "襪子"
             }
           ],
           "answer_index": 3,
@@ -10217,28 +10749,37 @@
           "prompt_zh": "升級！邊幅圖係 zǐ？",
           "prompt_audio": "e12_q1L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep12_q1L.mp3"
           },
           "options": [
             {
               "id": "purple",
               "label": "zǐ",
-              "emoji": "🟣"
+              "emoji": "🟣",
+              "english": "purple",
+              "hanzi": "紫"
             },
             {
               "id": "paper",
               "label": "zhǐ",
-              "emoji": "📄"
+              "emoji": "📄",
+              "english": "paper",
+              "hanzi": "紙"
             },
             {
               "id": "pig",
               "label": "zhū",
-              "emoji": "🐷"
+              "emoji": "🐷",
+              "english": "pig",
+              "hanzi": "豬"
             },
             {
               "id": "grass",
-              "label": "cā",
-              "emoji": "🌱"
+              "label": "cǎo",
+              "emoji": "🌱",
+              "english": "grass",
+              "hanzi": "草"
             }
           ],
           "answer_index": 0,
@@ -10318,12 +10859,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "cā (wipe)"
+              "reveal_label": "cā (wipe)",
+              "pinyin": "cā",
+              "english": "wipe",
+              "hanzi": "擦",
+              "audio": "door_ep12_q2L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "chī (eat)"
+              "reveal_label": "chī (eat)",
+              "pinyin": "chī",
+              "english": "eat",
+              "hanzi": "吃",
+              "audio": "door_ep12_q2L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -10333,7 +10882,8 @@
           "pause_s": 148.95,
           "answer_start_s": 153.25,
           "resume_s": 155.71,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep12_q3",
@@ -10499,12 +11049,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "shū (book)"
+              "reveal_label": "shū (book)",
+              "pinyin": "shū",
+              "english": "book",
+              "hanzi": "書",
+              "audio": "door_ep12_q4L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "kuài (fast)"
+              "reveal_label": "kuài (fast)",
+              "pinyin": "kuài",
+              "english": "fast",
+              "hanzi": "快",
+              "audio": "door_ep12_q4L_B.mp3"
             }
           ],
           "answer_index": 0,
@@ -10514,7 +11072,8 @@
           "pause_s": 194.58,
           "answer_start_s": 198.86,
           "resume_s": 200.87,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep12_q5",
@@ -10661,28 +11220,37 @@
           "prompt_zh": "升級！邊幅圖係 wǒ？",
           "prompt_audio": "e12_q6L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep12_q6L.mp3"
           },
           "options": [
             {
               "id": "fish",
               "label": "yú",
-              "emoji": "🐟"
+              "emoji": "🐟",
+              "english": "fish",
+              "hanzi": "魚"
             },
             {
               "id": "me",
               "label": "wǒ",
-              "emoji": "🙋"
+              "emoji": "🙋",
+              "english": "me / I",
+              "hanzi": "我"
             },
             {
               "id": "socks",
               "label": "wàzi",
-              "emoji": "🧦"
+              "emoji": "🧦",
+              "english": "socks",
+              "hanzi": "襪子"
             },
             {
               "id": "clothes",
               "label": "yīfu",
-              "emoji": "👕"
+              "emoji": "👕",
+              "english": "clothes",
+              "hanzi": "衣服"
             }
           ],
           "answer_index": 1,
@@ -11245,28 +11813,37 @@
           "prompt_audio": "e13_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "wǒ"
+            "text": "wǒ",
+            "audio": "stim_ep13_R2.mp3"
           },
           "options": [
             {
               "id": "rain",
               "label": "yǔ",
-              "emoji": "🌧️"
+              "emoji": "🌧️",
+              "english": "rain",
+              "hanzi": "雨"
             },
             {
               "id": "fish",
               "label": "yú",
-              "emoji": "🐟"
+              "emoji": "🐟",
+              "english": "fish",
+              "hanzi": "魚"
             },
             {
               "id": "socks",
               "label": "wàzi",
-              "emoji": "🧦"
+              "emoji": "🧦",
+              "english": "socks",
+              "hanzi": "襪子"
             },
             {
               "id": "me",
               "label": "wǒ",
-              "emoji": "🙋"
+              "emoji": "🙋",
+              "english": "me / I",
+              "hanzi": "我"
             }
           ],
           "answer_index": 3,
@@ -11345,12 +11922,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "māo (cat)"
+              "reveal_label": "māo (cat)",
+              "pinyin": "māo",
+              "english": "cat",
+              "hanzi": "貓",
+              "audio": "door_ep13_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "gǒu (dog)"
+              "reveal_label": "gǒu (dog)",
+              "pinyin": "gǒu",
+              "english": "dog",
+              "hanzi": "狗",
+              "audio": "door_ep13_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -11360,7 +11945,8 @@
           "pause_s": 233.7,
           "answer_start_s": 237.97,
           "resume_s": 241.47,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep13_q2",
@@ -11423,28 +12009,37 @@
           "prompt_zh": "升級！邊幅圖係 hēi？",
           "prompt_audio": "e13_q2L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep13_q2L.mp3"
           },
           "options": [
             {
               "id": "plane",
               "label": "fēi",
-              "emoji": "✈️"
+              "emoji": "✈️",
+              "english": "fly",
+              "hanzi": "飛"
             },
             {
               "id": "blackcat",
               "label": "hēi",
-              "emoji": "🐈‍⬛"
+              "emoji": "🐈‍⬛",
+              "english": "black",
+              "hanzi": "黑"
             },
             {
               "id": "dog",
               "label": "gǒu",
-              "emoji": "🐶"
+              "emoji": "🐶",
+              "english": "dog",
+              "hanzi": "狗"
             },
             {
               "id": "door",
               "label": "kāi",
-              "emoji": "🚪"
+              "emoji": "🚪",
+              "english": "open",
+              "hanzi": "開"
             }
           ],
           "answer_index": 1,
@@ -11521,12 +12116,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "hēi (black)"
+              "reveal_label": "hēi (black)",
+              "pinyin": "hēi",
+              "english": "black",
+              "hanzi": "黑",
+              "audio": "door_ep13_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "fēi (fly)"
+              "reveal_label": "fēi (fly)",
+              "pinyin": "fēi",
+              "english": "fly",
+              "hanzi": "飛",
+              "audio": "door_ep13_q3L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -11536,7 +12139,8 @@
           "pause_s": 278.19,
           "answer_start_s": 282.52,
           "resume_s": 286.43,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep13_q4",
@@ -11636,28 +12240,37 @@
           "prompt_audio": "e13_q5a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "k + āi"
+            "text": "k + āi",
+            "audio": "stim_ep13_q5.mp3"
           },
           "options": [
             {
               "id": "door",
               "label": "kāi",
-              "emoji": "🚪"
+              "emoji": "🚪",
+              "english": "open",
+              "hanzi": "開"
             },
             {
               "id": "shopping",
               "label": "mǎi",
-              "emoji": "🛍️"
+              "emoji": "🛍️",
+              "english": "buy",
+              "hanzi": "買"
             },
             {
               "id": "cat",
               "label": "māo",
-              "emoji": "🐱"
+              "emoji": "🐱",
+              "english": "cat",
+              "hanzi": "貓"
             },
             {
               "id": "plane",
               "label": "fēi",
-              "emoji": "✈️"
+              "emoji": "✈️",
+              "english": "fly",
+              "hanzi": "飛"
             }
           ],
           "answer_index": 0,
@@ -11679,28 +12292,37 @@
           "prompt_zh": "升級！邊幅圖係 shǒu？",
           "prompt_audio": "e13_q5L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep13_q5L.mp3"
           },
           "options": [
             {
               "id": "dog",
               "label": "gǒu",
-              "emoji": "🐶"
+              "emoji": "🐶",
+              "english": "dog",
+              "hanzi": "狗"
             },
             {
               "id": "gday",
               "label": "shǒu",
-              "emoji": "👋"
+              "emoji": "👋",
+              "english": "hand",
+              "hanzi": "手"
             },
             {
               "id": "cat",
               "label": "māo",
-              "emoji": "🐱"
+              "emoji": "🐱",
+              "english": "cat",
+              "hanzi": "貓"
             },
             {
               "id": "plane",
               "label": "fēi",
-              "emoji": "✈️"
+              "emoji": "✈️",
+              "english": "fly",
+              "hanzi": "飛"
             }
           ],
           "answer_index": 1,
@@ -12163,28 +12785,37 @@
           "prompt_audio": "e14_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "fēi"
+            "text": "fēi",
+            "audio": "stim_ep14_R2.mp3"
           },
           "options": [
             {
               "id": "cat",
               "label": "māo",
-              "emoji": "🐱"
+              "emoji": "🐱",
+              "english": "cat",
+              "hanzi": "貓"
             },
             {
               "id": "dog",
               "label": "gǒu",
-              "emoji": "🐶"
+              "emoji": "🐶",
+              "english": "dog",
+              "hanzi": "狗"
             },
             {
               "id": "blackcat",
               "label": "hēi",
-              "emoji": "🐈‍⬛"
+              "emoji": "🐈‍⬛",
+              "english": "black",
+              "hanzi": "黑"
             },
             {
               "id": "plane",
               "label": "fēi",
-              "emoji": "✈️"
+              "emoji": "✈️",
+              "english": "fly",
+              "hanzi": "飛"
             }
           ],
           "answer_index": 3,
@@ -12264,12 +12895,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "xiézi (shoe)"
+              "reveal_label": "xiézi (shoe)",
+              "pinyin": "xiézi",
+              "english": "shoe",
+              "hanzi": "鞋子",
+              "audio": "door_ep14_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "yuèliang (moon)"
+              "reveal_label": "yuèliang (moon)",
+              "pinyin": "yuèliang",
+              "english": "moon",
+              "hanzi": "月亮",
+              "audio": "door_ep14_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -12280,7 +12919,8 @@
           "answer_start_s": 216.64,
           "resume_s": 220.36,
           "timing_source": "subs.srt",
-          "mouth_shape": "iu"
+          "mouth_shape": "iu",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep14_q2",
@@ -12343,28 +12983,37 @@
           "prompt_zh": "升級！邊幅圖係 shuǐ？",
           "prompt_audio": "e14_q2L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep14_q2L.mp3"
           },
           "options": [
             {
               "id": "moon",
               "label": "yuèliang",
-              "emoji": "🌙"
+              "emoji": "🌙",
+              "english": "moon",
+              "hanzi": "月亮"
             },
             {
               "id": "drink",
               "label": "shuǐ",
-              "emoji": "🥤"
+              "emoji": "🥤",
+              "english": "water",
+              "hanzi": "水"
             },
             {
               "id": "shoes",
               "label": "xiézi",
-              "emoji": "👟"
+              "emoji": "👟",
+              "english": "shoes",
+              "hanzi": "鞋子"
             },
             {
               "id": "ball",
               "label": "qiú",
-              "emoji": "🏀"
+              "emoji": "🏀",
+              "english": "ball",
+              "hanzi": "球"
             }
           ],
           "answer_index": 1,
@@ -12441,12 +13090,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "ěrduo (ear)"
+              "reveal_label": "ěrduo (ear)",
+              "pinyin": "ěrduo",
+              "english": "ear",
+              "hanzi": "耳朵",
+              "audio": "door_ep14_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "èr (two)"
+              "reveal_label": "èr (two)",
+              "pinyin": "èr",
+              "english": "two",
+              "hanzi": "二",
+              "audio": "door_ep14_q3L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -12456,7 +13113,8 @@
           "pause_s": 257.86,
           "answer_start_s": 262.11,
           "resume_s": 264.48,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep14_q4",
@@ -12556,28 +13214,37 @@
           "prompt_audio": "e14_q5a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "q + iú"
+            "text": "q + iú",
+            "audio": "stim_ep14_q5.mp3"
           },
           "options": [
             {
               "id": "ball",
               "label": "qiú",
-              "emoji": "🏀"
+              "emoji": "🏀",
+              "english": "ball",
+              "hanzi": "球"
             },
             {
               "id": "shoes",
               "label": "xiézi",
-              "emoji": "👟"
+              "emoji": "👟",
+              "english": "shoes",
+              "hanzi": "鞋子"
             },
             {
               "id": "moon",
               "label": "yuèliang",
-              "emoji": "🌙"
+              "emoji": "🌙",
+              "english": "moon",
+              "hanzi": "月亮"
             },
             {
               "id": "ear",
               "label": "ěrduo",
-              "emoji": "👂"
+              "emoji": "👂",
+              "english": "ear",
+              "hanzi": "耳朵"
             }
           ],
           "answer_index": 0,
@@ -12599,28 +13266,37 @@
           "prompt_zh": "升級！邊幅圖係 ěrduo？",
           "prompt_audio": "e14_q5L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep14_q5L.mp3"
           },
           "options": [
             {
               "id": "drink",
               "label": "shuǐ",
-              "emoji": "🥤"
+              "emoji": "🥤",
+              "english": "water",
+              "hanzi": "水"
             },
             {
               "id": "ear",
               "label": "ěrduo",
-              "emoji": "👂"
+              "emoji": "👂",
+              "english": "ear",
+              "hanzi": "耳朵"
             },
             {
               "id": "learn",
               "label": "xué",
-              "emoji": "🎓"
+              "emoji": "🎓",
+              "english": "learn",
+              "hanzi": "學"
             },
             {
               "id": "moon",
               "label": "yuèliang",
-              "emoji": "🌙"
+              "emoji": "🌙",
+              "english": "moon",
+              "hanzi": "月亮"
             }
           ],
           "answer_index": 1,
@@ -13088,28 +13764,37 @@
           "prompt_audio": "e15_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "qiú"
+            "text": "qiú",
+            "audio": "stim_ep15_R2.mp3"
           },
           "options": [
             {
               "id": "drink",
               "label": "shuǐ",
-              "emoji": "🥤"
+              "emoji": "🥤",
+              "english": "water",
+              "hanzi": "水"
             },
             {
               "id": "shoes",
               "label": "xiézi",
-              "emoji": "👟"
+              "emoji": "👟",
+              "english": "shoes",
+              "hanzi": "鞋子"
             },
             {
               "id": "moon",
               "label": "yuèliang",
-              "emoji": "🌙"
+              "emoji": "🌙",
+              "english": "moon",
+              "hanzi": "月亮"
             },
             {
               "id": "ball",
               "label": "qiú",
-              "emoji": "🏀"
+              "emoji": "🏀",
+              "english": "ball",
+              "hanzi": "球"
             }
           ],
           "answer_index": 3,
@@ -13188,12 +13873,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "sān (three)"
+              "reveal_label": "sān (three)",
+              "pinyin": "sān",
+              "english": "three",
+              "hanzi": "三",
+              "audio": "door_ep15_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "mén (door)"
+              "reveal_label": "mén (door)",
+              "pinyin": "mén",
+              "english": "door",
+              "hanzi": "門",
+              "audio": "door_ep15_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -13203,7 +13896,8 @@
           "pause_s": 224.74,
           "answer_start_s": 229.06,
           "resume_s": 231.8,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep15_q2",
@@ -13266,28 +13960,37 @@
           "prompt_zh": "升級！邊幅圖係 yún？",
           "prompt_audio": "e15_q2L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep15_q2L.mp3"
           },
           "options": [
             {
               "id": "heart",
               "label": "xīn",
-              "emoji": "❤️"
+              "emoji": "❤️",
+              "english": "heart",
+              "hanzi": "心"
             },
             {
               "id": "cloud",
               "label": "yún",
-              "emoji": "☁️"
+              "emoji": "☁️",
+              "english": "cloud",
+              "hanzi": "雲"
             },
             {
               "id": "door",
               "label": "mén",
-              "emoji": "🚪"
+              "emoji": "🚪",
+              "english": "door",
+              "hanzi": "門"
             },
             {
               "id": "rice",
               "label": "fàn",
-              "emoji": "🍚"
+              "emoji": "🍚",
+              "english": "meal / rice",
+              "hanzi": "飯"
             }
           ],
           "answer_index": 1,
@@ -13364,12 +14067,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "kùn (sleepy)"
+              "reveal_label": "kùn (sleepy)",
+              "pinyin": "kùn",
+              "english": "sleepy",
+              "hanzi": "困",
+              "audio": "door_ep15_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "chūntiān (spring)"
+              "reveal_label": "chūntiān (spring)",
+              "pinyin": "chūntiān",
+              "english": "spring",
+              "hanzi": "春天",
+              "audio": "door_ep15_q3L_B.mp3"
             }
           ],
           "answer_index": 0,
@@ -13379,7 +14090,8 @@
           "pause_s": 270.49,
           "answer_start_s": 274.82,
           "resume_s": 279.21,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep15_q4",
@@ -13479,28 +14191,37 @@
           "prompt_audio": "e15_q5a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "ch + ūn"
+            "text": "ch + ūn",
+            "audio": "stim_ep15_q5.mp3"
           },
           "options": [
             {
               "id": "spring",
               "label": "chūntiān",
-              "emoji": "🌸"
+              "emoji": "🌸",
+              "english": "spring",
+              "hanzi": "春天"
             },
             {
               "id": "sleepy",
               "label": "kùn",
-              "emoji": "😴"
+              "emoji": "😴",
+              "english": "sleepy",
+              "hanzi": "睏"
             },
             {
               "id": "cloud",
               "label": "yún",
-              "emoji": "☁️"
+              "emoji": "☁️",
+              "english": "cloud",
+              "hanzi": "雲"
             },
             {
               "id": "forest",
               "label": "sēnlín",
-              "emoji": "🌲"
+              "emoji": "🌲",
+              "english": "forest",
+              "hanzi": "森林"
             }
           ],
           "answer_index": 0,
@@ -13522,28 +14243,37 @@
           "prompt_zh": "升級！邊幅圖係 mén？",
           "prompt_audio": "e15_q5L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep15_q5L.mp3"
           },
           "options": [
             {
               "id": "cloud",
               "label": "yún",
-              "emoji": "☁️"
+              "emoji": "☁️",
+              "english": "cloud",
+              "hanzi": "雲"
             },
             {
               "id": "door",
               "label": "mén",
-              "emoji": "🚪"
+              "emoji": "🚪",
+              "english": "door",
+              "hanzi": "門"
             },
             {
               "id": "rice",
               "label": "fàn",
-              "emoji": "🍚"
+              "emoji": "🍚",
+              "english": "meal / rice",
+              "hanzi": "飯"
             },
             {
               "id": "spring",
               "label": "chūntiān",
-              "emoji": "🌸"
+              "emoji": "🌸",
+              "english": "spring",
+              "hanzi": "春天"
             }
           ],
           "answer_index": 1,
@@ -14035,28 +14765,37 @@
           "prompt_audio": "e16_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "mén"
+            "text": "mén",
+            "audio": "stim_ep16_R2.mp3"
           },
           "options": [
             {
               "id": "heart",
               "label": "xīn",
-              "emoji": "❤️"
+              "emoji": "❤️",
+              "english": "heart",
+              "hanzi": "心"
             },
             {
               "id": "cloud",
               "label": "yún",
-              "emoji": "☁️"
+              "emoji": "☁️",
+              "english": "cloud",
+              "hanzi": "雲"
             },
             {
               "id": "door",
               "label": "mén",
-              "emoji": "🚪"
+              "emoji": "🚪",
+              "english": "door",
+              "hanzi": "門"
             },
             {
               "id": "spring",
               "label": "chūntiān",
-              "emoji": "🌸"
+              "emoji": "🌸",
+              "english": "spring",
+              "hanzi": "春天"
             }
           ],
           "answer_index": 2,
@@ -14125,32 +14864,37 @@
           "prompt_zh": "升級！邊幅圖係 kāi？",
           "prompt_audio": "e16_q1L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep16_q1L.mp3"
           },
           "options": [
             {
               "id": "kai",
-              "label": "open",
+              "label": "kāi",
               "emoji": "🚪",
-              "reveal_label": "kāi (open)"
+              "english": "open",
+              "hanzi": "開"
             },
             {
               "id": "fei",
-              "label": "fly",
+              "label": "fēi",
               "emoji": "✈️",
-              "reveal_label": "fēi (fly)"
+              "english": "fly",
+              "hanzi": "飛"
             },
             {
               "id": "mao",
-              "label": "cat",
+              "label": "māo",
               "emoji": "🐱",
-              "reveal_label": "māo (cat)"
+              "english": "cat",
+              "hanzi": "貓"
             },
             {
               "id": "gou",
-              "label": "dog",
+              "label": "gǒu",
               "emoji": "🐶",
-              "reveal_label": "gǒu (dog)"
+              "english": "dog",
+              "hanzi": "狗"
             }
           ],
           "answer_index": 0,
@@ -14233,12 +14977,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "mǎi (buy)"
+              "reveal_label": "mǎi (buy)",
+              "pinyin": "mǎi",
+              "english": "buy",
+              "hanzi": "買",
+              "audio": "door_ep16_q2L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "māo (cat)"
+              "reveal_label": "māo (cat)",
+              "pinyin": "māo",
+              "english": "cat",
+              "hanzi": "貓",
+              "audio": "door_ep16_q2L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -14248,7 +15000,8 @@
           "pause_s": 146.44,
           "answer_start_s": 150.65,
           "resume_s": 154.6,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep16_q3",
@@ -14317,12 +15070,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "èr (two)"
+              "reveal_label": "èr (two)",
+              "pinyin": "èr",
+              "english": "two",
+              "hanzi": "二",
+              "audio": "door_ep16_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "ěrduo (ear)"
+              "reveal_label": "ěrduo (ear)",
+              "pinyin": "ěrduo",
+              "english": "ear",
+              "hanzi": "耳朵",
+              "audio": "door_ep16_q3L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -14332,7 +15093,8 @@
           "pause_s": 172.74,
           "answer_start_s": 177.03,
           "resume_s": 179.96,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep16_q4",
@@ -14389,28 +15151,37 @@
           "prompt_zh": "升級！邊幅圖係 qiú？",
           "prompt_audio": "e16_q4L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep16_q4L.mp3"
           },
           "options": [
             {
               "id": "ball",
               "label": "qiú",
-              "emoji": "🏀"
+              "emoji": "🏀",
+              "english": "ball",
+              "hanzi": "球"
             },
             {
               "id": "shoes",
               "label": "xiézi",
-              "emoji": "👟"
+              "emoji": "👟",
+              "english": "shoes",
+              "hanzi": "鞋子"
             },
             {
               "id": "drink",
               "label": "shuǐ",
-              "emoji": "🥤"
+              "emoji": "🥤",
+              "english": "water",
+              "hanzi": "水"
             },
             {
               "id": "ear",
               "label": "ěrduo",
-              "emoji": "👂"
+              "emoji": "👂",
+              "english": "ear",
+              "hanzi": "耳朵"
             }
           ],
           "answer_index": 0,
@@ -14576,12 +15347,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "sān (three)"
+              "reveal_label": "sān (three)",
+              "pinyin": "sān",
+              "english": "three",
+              "hanzi": "三",
+              "audio": "door_ep16_q6L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "fàn (meal)"
+              "reveal_label": "fàn (meal)",
+              "pinyin": "fàn",
+              "english": "meal",
+              "hanzi": "飯",
+              "audio": "door_ep16_q6L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -14591,7 +15370,8 @@
           "pause_s": 241.93,
           "answer_start_s": 246.27,
           "resume_s": 249.28,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep16_q7",
@@ -15203,28 +15983,37 @@
           "prompt_audio": "e17_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "chūntiān"
+            "text": "chūntiān",
+            "audio": "stim_ep17_R2.mp3"
           },
           "options": [
             {
               "id": "sleepy",
               "label": "kùn",
-              "emoji": "😴"
+              "emoji": "😴",
+              "english": "sleepy",
+              "hanzi": "睏"
             },
             {
               "id": "spring",
               "label": "chūntiān",
-              "emoji": "🌸"
+              "emoji": "🌸",
+              "english": "spring",
+              "hanzi": "春天"
             },
             {
               "id": "cloud",
               "label": "yún",
-              "emoji": "☁️"
+              "emoji": "☁️",
+              "english": "cloud",
+              "hanzi": "雲"
             },
             {
               "id": "heart",
               "label": "xīn",
-              "emoji": "❤️"
+              "emoji": "❤️",
+              "english": "heart",
+              "hanzi": "心"
             }
           ],
           "answer_index": 1,
@@ -15303,12 +16092,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "xīngxing (star)"
+              "reveal_label": "xīngxing (star)",
+              "pinyin": "xīngxing",
+              "english": "star",
+              "hanzi": "星星",
+              "audio": "door_ep17_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "xīn (heart)"
+              "reveal_label": "xīn (heart)",
+              "pinyin": "xīn",
+              "english": "heart",
+              "hanzi": "心",
+              "audio": "door_ep17_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -15318,7 +16115,8 @@
           "pause_s": 247.51,
           "answer_start_s": 251.81,
           "resume_s": 256.98,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep17_q2",
@@ -15381,28 +16179,37 @@
           "prompt_zh": "升級！邊幅圖係 fēng？",
           "prompt_audio": "e17_q2L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep17_q2L.mp3"
           },
           "options": [
             {
               "id": "kite",
               "label": "fēng",
-              "emoji": "🪁"
+              "emoji": "🪁",
+              "english": "kite",
+              "hanzi": "風箏"
             },
             {
               "id": "star",
               "label": "xīngxing",
-              "emoji": "⭐"
+              "emoji": "⭐",
+              "english": "star",
+              "hanzi": "星星"
             },
             {
               "id": "lolly",
               "label": "táng",
-              "emoji": "🍭"
+              "emoji": "🍭",
+              "english": "lolly",
+              "hanzi": "糖"
             },
             {
               "id": "dragon",
               "label": "lóng",
-              "emoji": "🐉"
+              "emoji": "🐉",
+              "english": "dragon",
+              "hanzi": "龍"
             }
           ],
           "answer_index": 0,
@@ -15479,12 +16286,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "chàng (sing)"
+              "reveal_label": "chàng (sing)",
+              "pinyin": "chàng",
+              "english": "sing",
+              "hanzi": "唱",
+              "audio": "door_ep17_q3L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "táng (candy)"
+              "reveal_label": "táng (candy)",
+              "pinyin": "táng",
+              "english": "candy",
+              "hanzi": "糖",
+              "audio": "door_ep17_q3L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -15494,7 +16309,8 @@
           "pause_s": 293.61,
           "answer_start_s": 297.93,
           "resume_s": 300.85,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep17_q4",
@@ -15594,28 +16410,37 @@
           "prompt_audio": "e17_q5a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "h + óng"
+            "text": "h + óng",
+            "audio": "stim_ep17_q5.mp3"
           },
           "options": [
             {
               "id": "red",
               "label": "hóng",
-              "emoji": "🔴"
+              "emoji": "🔴",
+              "english": "red",
+              "hanzi": "紅"
             },
             {
               "id": "star",
               "label": "xīngxing",
-              "emoji": "⭐"
+              "emoji": "⭐",
+              "english": "star",
+              "hanzi": "星星"
             },
             {
               "id": "kite",
               "label": "fēng",
-              "emoji": "🪁"
+              "emoji": "🪁",
+              "english": "kite",
+              "hanzi": "風箏"
             },
             {
               "id": "lolly",
               "label": "táng",
-              "emoji": "🍭"
+              "emoji": "🍭",
+              "english": "lolly",
+              "hanzi": "糖"
             }
           ],
           "answer_index": 0,
@@ -15637,28 +16462,37 @@
           "prompt_zh": "升級！邊幅圖係 tīng？",
           "prompt_audio": "e17_q5L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep17_q5L.mp3"
           },
           "options": [
             {
               "id": "sing",
               "label": "chàng",
-              "emoji": "🎤"
+              "emoji": "🎤",
+              "english": "sing",
+              "hanzi": "唱"
             },
             {
               "id": "ear",
               "label": "tīng",
-              "emoji": "👂"
+              "emoji": "👂",
+              "english": "listen",
+              "hanzi": "聽"
             },
             {
               "id": "star",
               "label": "xīngxing",
-              "emoji": "⭐"
+              "emoji": "⭐",
+              "english": "star",
+              "hanzi": "星星"
             },
             {
               "id": "cold",
               "label": "lěng",
-              "emoji": "🥶"
+              "emoji": "🥶",
+              "english": "cold",
+              "hanzi": "冷"
             }
           ],
           "answer_index": 1,
@@ -16144,28 +16978,37 @@
           "prompt_audio": "e18_R2a.mp3",
           "stimulus": {
             "kind": "text",
-            "text": "hóng"
+            "text": "hóng",
+            "audio": "stim_ep18_R2.mp3"
           },
           "options": [
             {
               "id": "red",
               "label": "hóng",
-              "emoji": "🔴"
+              "emoji": "🔴",
+              "english": "red",
+              "hanzi": "紅"
             },
             {
               "id": "dragon",
               "label": "lóng",
-              "emoji": "🐉"
+              "emoji": "🐉",
+              "english": "dragon",
+              "hanzi": "龍"
             },
             {
               "id": "star",
               "label": "xīngxing",
-              "emoji": "⭐"
+              "emoji": "⭐",
+              "english": "star",
+              "hanzi": "星星"
             },
             {
               "id": "kite",
               "label": "fēng",
-              "emoji": "🪁"
+              "emoji": "🪁",
+              "english": "kite",
+              "hanzi": "風箏"
             }
           ],
           "answer_index": 0,
@@ -16197,22 +17040,30 @@
             {
               "id": "gday",
               "label": "nǐ hǎo",
-              "emoji": "👋"
+              "emoji": "👋",
+              "english": "hello",
+              "hanzi": "你好"
             },
             {
               "id": "thanks",
               "label": "xièxie",
-              "emoji": "🙏"
+              "emoji": "🙏",
+              "english": "thanks",
+              "hanzi": "謝謝"
             },
             {
               "id": "sleepy",
               "label": "kùn",
-              "emoji": "😴"
+              "emoji": "😴",
+              "english": "sleepy",
+              "hanzi": "睏"
             },
             {
               "id": "eat",
               "label": "chī",
-              "emoji": "🍽️"
+              "emoji": "🍽️",
+              "english": "eat",
+              "hanzi": "吃飯"
             }
           ],
           "answer_index": 0,
@@ -16244,12 +17095,20 @@
             {
               "id": "A",
               "label": "Door A",
-              "reveal_label": "nǐ hǎo (hello)"
+              "reveal_label": "nǐ hǎo (hello)",
+              "pinyin": "nǐ hǎo",
+              "english": "hello",
+              "hanzi": "你好",
+              "audio": "door_ep18_q1L_A.mp3"
             },
             {
               "id": "B",
               "label": "Door B",
-              "reveal_label": "zàijiàn (goodbye)"
+              "reveal_label": "zàijiàn (goodbye)",
+              "pinyin": "zàijiàn",
+              "english": "goodbye",
+              "hanzi": "再見",
+              "audio": "door_ep18_q1L_B.mp3"
             }
           ],
           "answer_index": 1,
@@ -16259,7 +17118,8 @@
           "pause_s": 183.98,
           "answer_start_s": 188.68,
           "resume_s": 190.94,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "show_pinyin_before_answer": true
         },
         {
           "id": "ep18_q2",
@@ -16304,13 +17164,14 @@
             }
           ],
           "answer_index": 1,
-          "explanation_en": "It goes up, like tone two: ní hǎo!",
+          "explanation_en": "Two Tone 3s in a row! We write nǐ hǎo, but the first nǐ changes to Tone 2: ní hǎo!",
           "explanation_short": "First 3 becomes 2",
           "explanation_audio": "e18_q2x.mp3",
           "pause_s": 196.98,
           "answer_start_s": 203.48,
           "resume_s": 206.06,
-          "timing_source": "subs.srt"
+          "timing_source": "subs.srt",
+          "explanation_zh": "兩個第三聲連埋，第一個會變讀第二聲：nǐ hǎo → ní hǎo！"
         },
         {
           "id": "ep18_q2L",
@@ -16418,28 +17279,37 @@
           "prompt_zh": "升級！邊幅圖係 nǎinai？",
           "prompt_audio": "e18_q3L.mp3",
           "stimulus": {
-            "kind": "none"
+            "kind": "none",
+            "audio": "stim_ep18_q3L.mp3"
           },
           "options": [
             {
               "id": "mum",
               "label": "māma",
-              "emoji": "👩"
+              "emoji": "👩",
+              "english": "mum",
+              "hanzi": "媽媽"
             },
             {
               "id": "grandpa",
               "label": "yéye",
-              "emoji": "👴"
+              "emoji": "👴",
+              "english": "grandpa",
+              "hanzi": "爺爺"
             },
             {
               "id": "granny",
               "label": "nǎinai",
-              "emoji": "👵"
+              "emoji": "👵",
+              "english": "granny",
+              "hanzi": "奶奶"
             },
             {
               "id": "dad",
               "label": "bàba",
-              "emoji": "👨"
+              "emoji": "👨",
+              "english": "dad",
+              "hanzi": "爸爸"
             }
           ],
           "answer_index": 2,
